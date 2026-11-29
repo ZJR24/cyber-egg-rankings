@@ -1,0 +1,54 @@
+name: AA rankings mirror
+
+# 为什么存在：Artificial Analysis 在境外，国内云函数**连不上**（2026-11-20/21 连续 fetch failed，
+# 本机 curl 也是 000）。GitHub Actions 的 runner 在境外，能正常访问。
+# 这里每天抓一次，把 data/rankings.json 提交回仓库；云函数走 api.github.com 取这份文件。
+#
+# 时间：UTC 21:30 = 北京 05:30 —— 留足 3 小时给 08:30 的日更。
+
+on:
+  schedule:
+    - cron: '30 21 * * *'
+  workflow_dispatch:        # 手动补跑：仓库页面 → Actions → 选这个 workflow → Run workflow
+
+permissions:
+  contents: write           # 提交产物
+
+concurrency:
+  group: aa-mirror
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 抓 AA 模型榜
+        run: node scripts/sync-aa.mjs
+
+      - name: 提交产物
+        run: |
+          git config user.name  "rankings-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/rankings.json
+          if git diff --cached --quiet; then
+            echo "内容无变化，不提交"
+          else
+            git commit -m "chore: AA 模型榜 $(date -u +%F)"
+            git push
+          fi
+
+      - name: 产物自检
+        run: |
+          node -e "
+          const d=require('./data/rankings.json');
+          const n=(d.models||[]).length;
+          console.log('模型数:',n,'| fetchedAt:',d.meta&&d.meta.fetchedAt);
+          if(n<40) { console.error('模型数异常偏少，疑似抓歪'); process.exit(1); }
+          "
