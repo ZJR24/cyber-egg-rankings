@@ -1,0 +1,4243 @@
+{
+  "meta": {
+    "schemaVersion": 2,
+    "source": "Artificial Analysis",
+    "sourceUrls": [
+      "https://artificialanalysis.ai/leaderboards/models",
+      "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
+    ],
+    "fetchedAt": "2026-11-29T17:00:13.833Z",
+    "fx": {
+      "usdCny": 6.6544,
+      "rateDate": "2026-11-27",
+      "source": "frankfurter.app (ECB 参考汇率)"
+    },
+    "benchGroups": [
+      {
+        "label": "编程",
+        "benchmarks": [
+          "LiveCodeBench",
+          "SciCode"
+        ]
+      },
+      {
+        "label": "数学推理",
+        "benchmarks": [
+          "GPQA Diamond",
+          "HLE"
+        ]
+      },
+      {
+        "label": "Agent 任务",
+        "benchmarks": [
+          "Terminal-Bench",
+          "τ²-Bench",
+          "τ-Banking"
+        ]
+      },
+      {
+        "label": "指令遵循",
+        "benchmarks": [
+          "IFBench"
+        ]
+      },
+      {
+        "label": "多模态",
+        "benchmarks": [
+          "MMMU-Pro"
+        ]
+      },
+      {
+        "label": "自我批判",
+        "benchmarks": [
+          "CritPT"
+        ]
+      }
+    ],
+    "domainAxes": [
+      "工程",
+      "金融会计",
+      "法律",
+      "医疗健康",
+      "经济",
+      "战略运营"
+    ],
+    "benchmarkNotes": {
+      "GPQA Diamond": "研究生水平的理科选择题（物理/化学/生物），由领域专家出题，靠真推理而非记忆答案。",
+      "HLE": "Humanity's Last Exam：跨学科极限难题集，连人类专家正确率也很低，用来探模型上限。",
+      "LiveCodeBench": "持续更新的编程竞赛真题，写出可通过测试用例的代码；新题为模型没见过，抗数据污染。",
+      "SciCode": "科研编程题：把一个科学问题拆成若干子步骤依次实现，前一步出错会连带后续全部失分。",
+      "MMMU-Pro": "大学级多模态题集，图文与图表都要读懂，另去掉部分选项防止蒙对。",
+      "Terminal-Bench": "在真实终端环境里执行命令完成任务（脚本、调试、系统操作），只看最终结果对不对。",
+      "τ²-Bench": "客服/业务场景的 Agent 评测：需按规则多次调用工具，检查结束后业务状态是否正确。",
+      "τ-Banking": "银行业务版本：流程与合规规则更严格，考察长链路操作里的规则遵循与容错。",
+      "IFBench": "指令遵循：输出必须同时满足一批可程序化校验的硬性要求，如格式、长度、必含内容。",
+      "CritPT": "自我批判：给出一段有缺陷的代码，模型要主动找出问题，衡量\"知道自己不知道\"的能力。"
+    },
+    "methodology": {
+      "killLineNotes": [
+        "斩杀线：阶梯状的帕累托前沿，线上的模型不存在「更便宜且能力更强」的对手。",
+        "斩杀判定：只要有另一个模型 价格 ≤ 它 且 能力分 ≥ 它，就落进线下方「更贵且更弱」区。",
+        "分档视图（默认）：被斩杀的模型按价格归入对数档位，每档只画一个圆点，圆点钉在该档能力最高的模型上；旁边数字＝该档模型数，竖线＝这一档被斩杀模型的能力区间。",
+        "逐点视图：把每个被斩杀模型按真实报价与分数单独画出，位置精确，但上百个点在手机上会明显拥挤。",
+        "线上模型永远单独画出并把名字标在点上，不参与合并，所以前沿始终看得清。",
+        "点集只随范围切换：本页始终用当前范围的整张能力榜全集，搜索词与厂商筛选只影响高亮，不减少点位。",
+        "横轴：当前价格口径的每 100 万 token 报价，对数刻度；上行美元，下行按 {fx} 折算的人民币。",
+        "当前口径：{basis}。",
+        "纵轴：能力分，即 Artificial Analysis 智能指数（多基准加权、每 24 小时重算）。",
+        "0 价开源：源站报价为 $0 的托管开源模型钉在轴最左端（逐点视图里画成 ◆），并按 0 价参与判定与分档——对数轴画不下 0。",
+        "与性价比榜的分工：性价比是「能力 ÷ 每任务成本」的除法排序，斩杀线只看支配关系，所以最贵的旗舰也能在线上。",
+        "每任务成本没有作为横轴：该口径只有部分模型有值，作图会丢掉大半样本；要看划算程度请切上面的性价比榜。",
+        "用法：点档位圆点看这一档挤了哪些模型、各自报价（美元＋人民币）与被谁斩杀；点线上金点看该模型的全部价格并进详情页。"
+      ],
+      "killLine": "斩杀线：阶梯状的帕累托前沿，线上的模型不存在「更便宜且能力更强」的对手。斩杀判定：只要有另一个模型 价格 ≤ 它 且 能力分 ≥ 它，就落进线下方「更贵且更弱」区。分档视图（默认）：被斩杀的模型按价格归入对数档位，每档只画一个圆点，圆点钉在该档能力最高的模型上；旁边数字＝该档模型数，竖线＝这一档被斩杀模型的能力区间。逐点视图：把每个被斩杀模型按真实报价与分数单独画出，位置精确，但上百个点在手机上会明显拥挤。线上模型永远单独画出并把名字标在点上，不参与合并，所以前沿始终看得清。点集只随范围切换：本页始终用当前范围的整张能力榜全集，搜索词与厂商筛选只影响高亮，不减少点位。横轴：当前价格口径的每 100 万 token 报价，对数刻度；上行美元，下行按 {fx} 折算的人民币。当前口径：{basis}。纵轴：能力分，即 Artificial Analysis 智能指数（多基准加权、每 24 小时重算）。0 价开源：源站报价为 $0 的托管开源模型钉在轴最左端（逐点视图里画成 ◆），并按 0 价参与判定与分档——对数轴画不下 0。与性价比榜的分工：性价比是「能力 ÷ 每任务成本」的除法排序，斩杀线只看支配关系，所以最贵的旗舰也能在线上。每任务成本没有作为横轴：该口径只有部分模型有值，作图会丢掉大半样本；要看划算程度请切上面的性价比榜。用法：点档位圆点看这一档挤了哪些模型、各自报价（美元＋人民币）与被谁斩杀；点线上金点看该模型的全部价格并进详情页。该口径参考本地项目 llm-price-kill-line 的 computeFrontier 实现，但价格与能力分全部由本站同步脚本独立重算，两个项目不共用报价数据。",
+      "radar": "详情页有两张雷达图，半径都是分数的绝对刻度（0–100），虚线多边形是全样本同轴最高分，因此形状不会被放大。能力雷达图由本站按基准分组：编程＝LiveCodeBench＋SciCode，数学推理＝GPQA Diamond＋HLE，Agent 任务＝Terminal-Bench＋τ²-Bench＋τ-Banking，指令遵循＝IFBench，多模态＝MMMU-Pro，自我批判＝CritPT，组内取所覆盖基准的算术平均，属本站口径、非 Artificial Analysis 官方分。领域能力雷达图直接采用源站的分行业能力域，但只有部分模型有完整 6 个领域数据。",
+      "capability": "能力分直接采用 Artificial Analysis Intelligence Index。该指数由 GPQA、HLE、LiveCodeBench、SciCode、Terminal-Bench、τ²-Bench、MMMU-Pro 等多个基准加权合成，每 24 小时重算。本榜单不自建权重，避免主观加权导致结果无法追溯。",
+      "value": "性价比分 = 能力分 ÷ 完成一次智能指数评测任务的实际美元成本。该成本已按 input/output/reasoning/cache 命中加权，相比直接除以单价，不会低估输出很长的推理模型。该分值是相对指标，换成人民币计价只会整体等比缩放，排名不变。",
+      "boards": "总榜为中外模型同池排名；国内榜按厂商归属筛选（阿里、DeepSeek、智谱、月之暗面、MiniMax、小米、阶跃、腾讯、百度、字节等）；国外榜为其余厂商。三张榜各自独立计算准入线。",
+      "valueGate": "性价比榜默认只纳入能力分不低于该榜最高分 50% 的模型。不加此限定时，近乎免费的小参数模型会因分母极小而霸榜，失去选型参考价值。阈值随前沿自动漂移，不写死分数。",
+      "admission": "上榜前提：模型未被标记废弃，且官方 API 有可查的输入/输出单价。仅放出开源权重、没有服务定价的版本不参与排名。",
+      "currency": "美元为源站原始口径，人民币按同步时抓取的美/中间价折算，仅便于预算感知，实际账单以厂商结算货币与当日汇率为准。"
+    },
+    "valueGate": {
+      "all": 32.38,
+      "domestic": 23.27,
+      "overseas": 32.38
+    },
+    "counts": {
+      "scraped": 292,
+      "excludedNoPrice": 14,
+      "variants": 113,
+      "models": 81,
+      "all": 56,
+      "domestic": 16,
+      "overseas": 40,
+      "withCostPerTask": 112
+    },
+    "degraded": null
+  },
+  "models": [
+    {
+      "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
+      "displayName": "Apodex 1.1",
+      "aliases": [],
+      "variant": null,
+      "creator": "Apodex",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 13.72,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 3,
+        "cacheHit": 0.03,
+        "blended3To1": 0.975,
+        "cny": {
+          "input": 1.9963,
+          "output": 19.9632,
+          "cacheHit": 0.1996,
+          "blended3To1": 6.488
+        }
+      },
+      "costPerTask": 0.76424,
+      "costPerTaskCny": 5.0856,
+      "valueScore": 17.952475662095676
+    },
+    {
+      "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
+      "displayName": "Gemini 3.5 Flash-Lite",
+      "aliases": [],
+      "variant": null,
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 11.66,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 2.5,
+        "cacheHit": 0.03,
+        "blended3To1": 0.85,
+        "cny": {
+          "input": 1.9963,
+          "output": 16.636,
+          "cacheHit": 0.1996,
+          "blended3To1": 5.6562
+        }
+      },
+      "costPerTask": 0.6929,
+      "costPerTaskCny": 4.6108,
+      "valueScore": 16.82782508298456
+    },
+    {
+      "slug": "094ea3e3-ce41-419e-8bd1-723389663158",
+      "displayName": "Step 5 Preview",
+      "aliases": [
+        "阶跃"
+      ],
+      "variant": null,
+      "creator": "StepFun",
+      "creatorCn": "阶跃星辰",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 28.52,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1,
+        "output": 2.7,
+        "cacheHit": 0.1,
+        "blended3To1": 1.425,
+        "cny": {
+          "input": 6.6544,
+          "output": 17.9669,
+          "cacheHit": 0.6654,
+          "blended3To1": 9.4825
+        }
+      },
+      "costPerTask": 3.93759,
+      "costPerTaskCny": 26.2023,
+      "valueScore": 7.243009048682062
+    },
+    {
+      "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
+      "displayName": "Gemini 4 Neon",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 44.08,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 3,
+        "output": 15,
+        "cacheHit": 0.15,
+        "blended3To1": 6,
+        "cny": {
+          "input": 19.9632,
+          "output": 99.816,
+          "cacheHit": 0.9982,
+          "blended3To1": 39.9264
+        }
+      },
+      "costPerTask": 0.8819,
+      "costPerTaskCny": 5.8685,
+      "valueScore": 49.98299126885134
+    },
+    {
+      "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
+      "displayName": "ERNIE 5.5 Flash Preview",
+      "aliases": [
+        "文心",
+        "文心一言"
+      ],
+      "variant": null,
+      "creator": "Baidu",
+      "creatorCn": "百度",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1024000,
+      "releaseDate": null,
+      "capability": {
+        "score": 31.29,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.28,
+        "output": 1.13,
+        "cacheHit": 0.028,
+        "blended3To1": 0.4925,
+        "cny": {
+          "input": 1.8632,
+          "output": 7.5195,
+          "cacheHit": 0.1863,
+          "blended3To1": 3.2773
+        }
+      },
+      "costPerTask": 1.14321,
+      "costPerTaskCny": 7.6074,
+      "valueScore": 27.370299420054057
+    },
+    {
+      "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+      "displayName": "Gemini 4 Carbon",
+      "aliases": [],
+      "variant": "Medium",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 58.36,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.6176,
+          "output": 133.088,
+          "cacheHit": 1.3309,
+          "blended3To1": 53.2352
+        }
+      },
+      "costPerTask": 6.58578,
+      "costPerTaskCny": 43.8244,
+      "valueScore": 8.861516783129714
+    },
+    {
+      "slug": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
+      "displayName": "Inkling",
+      "aliases": [],
+      "variant": "Xhigh",
+      "creator": "Thinking Machines",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 12.53,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1,
+        "output": 4.05,
+        "cacheHit": 0.17,
+        "blended3To1": 1.7625,
+        "cny": {
+          "input": 6.6544,
+          "output": 26.9503,
+          "cacheHit": 1.1312,
+          "blended3To1": 11.7284
+        }
+      },
+      "costPerTask": 1.35196,
+      "costPerTaskCny": 8.9965,
+      "valueScore": 9.268025681233171
+    },
+    {
+      "slug": "127de816-57d3-4037-8484-480a613cd413",
+      "displayName": "MiMo-V2.6-Flash",
+      "aliases": [
+        "小米"
+      ],
+      "variant": null,
+      "creator": "Xiaomi",
+      "creatorCn": "小米",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 26.83,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.14,
+        "output": 0.28,
+        "cacheHit": 0.0028,
+        "blended3To1": 0.175,
+        "cny": {
+          "input": 0.9316,
+          "output": 1.8632,
+          "cacheHit": 0.0186,
+          "blended3To1": 1.1645
+        }
+      },
+      "costPerTask": 0.12853,
+      "costPerTaskCny": 0.8553,
+      "valueScore": 208.7450400684665
+    },
+    {
+      "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
+      "displayName": "Solar Pro 4",
+      "aliases": [],
+      "variant": null,
+      "creator": "Upstage",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 512000,
+      "releaseDate": null,
+      "capability": {
+        "score": 14.16,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cacheHit": 0.06,
+        "blended3To1": 0.525,
+        "cny": {
+          "input": 1.9963,
+          "output": 7.9853,
+          "cacheHit": 0.3993,
+          "blended3To1": 3.4936
+        }
+      },
+      "costPerTask": 1.33472,
+      "costPerTaskCny": 8.8818,
+      "valueScore": 10.608966674658356
+    },
+    {
+      "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
+      "displayName": "Quasar 1.2 358B",
+      "aliases": [],
+      "variant": "Max, Based on GLM-5.3",
+      "creator": "Multiverse Computing",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 23.08,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.11,
+        "output": 0.33,
+        "cacheHit": 0.006,
+        "blended3To1": 0.165,
+        "cny": {
+          "input": 0.732,
+          "output": 2.196,
+          "cacheHit": 0.0399,
+          "blended3To1": 1.098
+        }
+      },
+      "costPerTask": 0.13104,
+      "costPerTaskCny": 0.872,
+      "valueScore": 176.12942612942612
+    },
+    {
+      "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
+      "displayName": "GLM-5.3-Flash",
+      "aliases": [
+        "智谱"
+      ],
+      "variant": "Max",
+      "creator": "Z AI",
+      "creatorCn": "智谱",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 27.74,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cacheHit": 0.03,
+        "blended3To1": 0.2375,
+        "cny": {
+          "input": 0.9982,
+          "output": 3.3272,
+          "cacheHit": 0.1996,
+          "blended3To1": 1.5804
+        }
+      },
+      "costPerTask": 0.58331,
+      "costPerTaskCny": 3.8816,
+      "valueScore": 47.556187961804184
+    },
+    {
+      "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
+      "displayName": "North Mini Code",
+      "aliases": [],
+      "variant": null,
+      "creator": "Cohere",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 3.37,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cacheHit": null,
+        "blended3To1": 0,
+        "cny": {
+          "input": 0,
+          "output": 0,
+          "cacheHit": null,
+          "blended3To1": 0
+        }
+      },
+      "costPerTask": 0,
+      "costPerTaskCny": 0,
+      "valueScore": null
+    },
+    {
+      "slug": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
+      "displayName": "Grok 4.7",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "SpaceXAI",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 500000,
+      "releaseDate": null,
+      "capability": {
+        "score": 31.13,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 6,
+        "cacheHit": 0.5,
+        "blended3To1": 3,
+        "cny": {
+          "input": 13.3088,
+          "output": 39.9264,
+          "cacheHit": 3.3272,
+          "blended3To1": 19.9632
+        }
+      },
+      "costPerTask": 2.9222,
+      "costPerTaskCny": 19.4455,
+      "valueScore": 10.65293272192184
+    },
+    {
+      "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
+      "displayName": "MiMo-V2.6-Pro",
+      "aliases": [
+        "小米"
+      ],
+      "variant": null,
+      "creator": "Xiaomi",
+      "creatorCn": "小米",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 29.94,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.435,
+        "output": 0.87,
+        "cacheHit": 0.0036,
+        "blended3To1": 0.5437,
+        "cny": {
+          "input": 2.8947,
+          "output": 5.7893,
+          "cacheHit": 0.024,
+          "blended3To1": 3.618
+        }
+      },
+      "costPerTask": 0.25718,
+      "costPerTaskCny": 1.7114,
+      "valueScore": 116.4165176141224
+    },
+    {
+      "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
+      "displayName": "Claude Sonnet 5.5",
+      "aliases": [],
+      "variant": "High, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 41.48,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cacheHit": 0.1,
+        "blended3To1": 4,
+        "cny": {
+          "input": 13.3088,
+          "output": 66.544,
+          "cacheHit": 0.6654,
+          "blended3To1": 26.6176
+        }
+      },
+      "costPerTask": 1.63613,
+      "costPerTaskCny": 10.8875,
+      "valueScore": 25.352508663736987
+    },
+    {
+      "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
+      "displayName": "Grok 4.7",
+      "aliases": [],
+      "variant": "High",
+      "creator": "SpaceXAI",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 500000,
+      "releaseDate": null,
+      "capability": {
+        "score": 35.18,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 6,
+        "cacheHit": 0.5,
+        "blended3To1": 3,
+        "cny": {
+          "input": 13.3088,
+          "output": 39.9264,
+          "cacheHit": 3.3272,
+          "blended3To1": 19.9632
+        }
+      },
+      "costPerTask": 6.1836,
+      "costPerTaskCny": 41.1481,
+      "valueScore": 5.689242512452293
+    },
+    {
+      "slug": "277f939a-985b-4b37-859d-b3eabc7c0b26",
+      "displayName": "MiniMax-M3",
+      "aliases": [
+        "海螺"
+      ],
+      "variant": null,
+      "creator": "MiniMax",
+      "creatorCn": "稀宇科技",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 19.05,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cacheHit": 0.06,
+        "blended3To1": 0.525,
+        "cny": {
+          "input": 1.9963,
+          "output": 7.9853,
+          "cacheHit": 0.3993,
+          "blended3To1": 3.4936
+        }
+      },
+      "costPerTask": 1.29097,
+      "costPerTaskCny": 8.5906,
+      "valueScore": 14.7563460033928
+    },
+    {
+      "slug": "27b24366-fd1a-44b7-8011-e24d7501318d",
+      "displayName": "Mistral Large 4",
+      "aliases": [],
+      "variant": "Medium",
+      "creator": "Mistral",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 23.08,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.7,
+        "output": 2.1,
+        "cacheHit": 0.07,
+        "blended3To1": 1.05,
+        "cny": {
+          "input": 4.6581,
+          "output": 13.9742,
+          "cacheHit": 0.4658,
+          "blended3To1": 6.9871
+        }
+      },
+      "costPerTask": 1.4121,
+      "costPerTaskCny": 9.3967,
+      "valueScore": 16.344451526095884
+    },
+    {
+      "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
+      "displayName": "Nemotron 3.5 Lightning",
+      "aliases": [],
+      "variant": null,
+      "creator": "NVIDIA",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 5.53,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.06,
+        "output": 0.2,
+        "cacheHit": 0.035,
+        "blended3To1": 0.095,
+        "cny": {
+          "input": 0.3993,
+          "output": 1.3309,
+          "cacheHit": 0.2329,
+          "blended3To1": 0.6322
+        }
+      },
+      "costPerTask": 0.23772,
+      "costPerTaskCny": 1.5819,
+      "valueScore": 23.262661955241462
+    },
+    {
+      "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
+      "displayName": "LFM3-VL-2B",
+      "aliases": [],
+      "variant": null,
+      "creator": "Liquid AI",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 128000,
+      "releaseDate": null,
+      "capability": {
+        "score": 1.71,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.02,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6654,
+          "output": 3.3272,
+          "cacheHit": 0.1331,
+          "blended3To1": 1.3309
+        }
+      },
+      "costPerTask": 0.12373,
+      "costPerTaskCny": 0.8233,
+      "valueScore": 13.820415420674047
+    },
+    {
+      "slug": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
+      "displayName": "Command A+",
+      "aliases": [],
+      "variant": null,
+      "creator": "Cohere",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 192000,
+      "releaseDate": null,
+      "capability": {
+        "score": 6.24,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cacheHit": null,
+        "blended3To1": 0,
+        "cny": {
+          "input": 0,
+          "output": 0,
+          "cacheHit": null,
+          "blended3To1": 0
+        }
+      },
+      "costPerTask": 0,
+      "costPerTaskCny": 0,
+      "valueScore": null
+    },
+    {
+      "slug": "2f3c4dc9-a450-4303-8697-0237257cf08f",
+      "displayName": "Claude Opus 5.5",
+      "aliases": [],
+      "variant": "Max, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 59.12,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.6176,
+          "output": 133.088,
+          "cacheHit": 1.3309,
+          "blended3To1": 53.2352
+        }
+      },
+      "costPerTask": 10.03641,
+      "costPerTaskCny": 66.7863,
+      "valueScore": 5.890552498353495
+    },
+    {
+      "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
+      "displayName": "Muse Spark Open",
+      "aliases": [],
+      "variant": "Xhigh",
+      "creator": "Meta",
+      "creatorCn": "Meta",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1048576,
+      "releaseDate": null,
+      "capability": {
+        "score": 24.88,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.25,
+        "output": 4.25,
+        "cacheHit": 0.15,
+        "blended3To1": 2,
+        "cny": {
+          "input": 8.318,
+          "output": 28.2812,
+          "cacheHit": 0.9982,
+          "blended3To1": 13.3088
+        }
+      },
+      "costPerTask": 1.76568,
+      "costPerTaskCny": 11.7495,
+      "valueScore": 14.090888496216754
+    },
+    {
+      "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
+      "displayName": "Muse Wonder",
+      "aliases": [],
+      "variant": "High",
+      "creator": "Meta",
+      "creatorCn": "Meta",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1048576,
+      "releaseDate": null,
+      "capability": {
+        "score": 40.53,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.6176,
+          "output": 133.088,
+          "cacheHit": 1.3309,
+          "blended3To1": 53.2352
+        }
+      },
+      "costPerTask": 4.56055,
+      "costPerTaskCny": 30.3477,
+      "valueScore": 8.887085987435727
+    },
+    {
+      "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+      "displayName": "Mistral Small 4",
+      "aliases": [],
+      "variant": "Reasoning",
+      "creator": "Mistral",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 4.3,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cacheHit": 0.015,
+        "blended3To1": 0.2625,
+        "cny": {
+          "input": 0.9982,
+          "output": 3.9926,
+          "cacheHit": 0.0998,
+          "blended3To1": 1.7468
+        }
+      },
+      "costPerTask": 0.03991,
+      "costPerTaskCny": 0.2656,
+      "valueScore": 107.7424204460035
+    },
+    {
+      "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
+      "displayName": "Claude Haiku 5.5",
+      "aliases": [],
+      "variant": "Xhigh",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 34.59,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.01,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6654,
+          "output": 3.3272,
+          "cacheHit": 0.0665,
+          "blended3To1": 1.3309
+        }
+      },
+      "costPerTask": 0.24836,
+      "costPerTaskCny": 1.6527,
+      "valueScore": 139.27363504590113
+    },
+    {
+      "slug": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
+      "displayName": "Claude Haiku 5.5",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 18.62,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.01,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6654,
+          "output": 3.3272,
+          "cacheHit": 0.0665,
+          "blended3To1": 1.3309
+        }
+      },
+      "costPerTask": 0.04376,
+      "costPerTaskCny": 0.2912,
+      "valueScore": 425.5027422303474
+    },
+    {
+      "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
+      "displayName": "Claude Opus 5.5",
+      "aliases": [],
+      "variant": "Low, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 34.75,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.6176,
+          "output": 133.088,
+          "cacheHit": 1.3309,
+          "blended3To1": 53.2352
+        }
+      },
+      "costPerTask": 0.97553,
+      "costPerTaskCny": 6.4916,
+      "valueScore": 35.621662070874294
+    },
+    {
+      "slug": "539ed227-38f4-4bea-a015-117057c14b18",
+      "displayName": "Ling 3.1 Flash 1019",
+      "aliases": [],
+      "variant": null,
+      "creator": "InclusionAI",
+      "creatorCn": "蚂蚁",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1048576,
+      "releaseDate": null,
+      "capability": {
+        "score": 29.65,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 0.9,
+        "cacheHit": 0.06,
+        "blended3To1": 0.45,
+        "cny": {
+          "input": 1.9963,
+          "output": 5.989,
+          "cacheHit": 0.3993,
+          "blended3To1": 2.9945
+        }
+      },
+      "costPerTask": 3.18515,
+      "costPerTaskCny": 21.1953,
+      "valueScore": 9.308823760262467
+    },
+    {
+      "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
+      "displayName": "Muse Glimmer",
+      "aliases": [],
+      "variant": "High",
+      "creator": "Meta",
+      "creatorCn": "Meta",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 131072,
+      "releaseDate": null,
+      "capability": {
+        "score": 6.31,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cacheHit": 0.04,
+        "blended3To1": 0.525,
+        "cny": {
+          "input": 1.9963,
+          "output": 7.9853,
+          "cacheHit": 0.2662,
+          "blended3To1": 3.4936
+        }
+      },
+      "costPerTask": 0.14941,
+      "costPerTaskCny": 0.9942,
+      "valueScore": 42.23278227695603
+    },
+    {
+      "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
+      "displayName": "Claude Fable 5.2",
+      "aliases": [],
+      "variant": "Max, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 64.77,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cacheHit": 0.2,
+        "blended3To1": 16,
+        "cny": {
+          "input": 53.2352,
+          "output": 266.176,
+          "cacheHit": 1.3309,
+          "blended3To1": 106.4704
+        }
+      },
+      "costPerTask": 26.53856,
+      "costPerTaskCny": 176.5982,
+      "valueScore": 2.440599640673797
+    },
+    {
+      "slug": "59627802-1546-422c-9a65-65b61c022d36",
+      "displayName": "Grok 4.7",
+      "aliases": [],
+      "variant": "Xhigh",
+      "creator": "SpaceXAI",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 500000,
+      "releaseDate": null,
+      "capability": {
+        "score": 35.37,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 6,
+        "cacheHit": 0.5,
+        "blended3To1": 3,
+        "cny": {
+          "input": 13.3088,
+          "output": 39.9264,
+          "cacheHit": 3.3272,
+          "blended3To1": 19.9632
+        }
+      },
+      "costPerTask": 7.77154,
+      "costPerTaskCny": 51.7149,
+      "valueScore": 4.551221508221022
+    },
+    {
+      "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
+      "displayName": "Nemotron 3 Ultra",
+      "aliases": [],
+      "variant": "Reasoning",
+      "creator": "NVIDIA",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 262144,
+      "releaseDate": null,
+      "capability": {
+        "score": 11.76,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.55,
+        "output": 2.3,
+        "cacheHit": 0.11,
+        "blended3To1": 0.9875,
+        "cny": {
+          "input": 3.6599,
+          "output": 15.3051,
+          "cacheHit": 0.732,
+          "blended3To1": 6.5712
+        }
+      },
+      "costPerTask": 2.50444,
+      "costPerTaskCny": 16.6655,
+      "valueScore": 4.695660506939674
+    },
+    {
+      "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+      "displayName": "Kimi K3.1 Pro",
+      "aliases": [
+        "月之暗面"
+      ],
+      "variant": null,
+      "creator": "Kimi",
+      "creatorCn": "月之暗面",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 46.55,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cacheHit": 0.2,
+        "blended3To1": 4,
+        "cny": {
+          "input": 13.3088,
+          "output": 66.544,
+          "cacheHit": 1.3309,
+          "blended3To1": 26.6176
+        }
+      },
+      "costPerTask": 3.6812,
+      "costPerTaskCny": 24.4962,
+      "valueScore": 12.645333043572748
+    },
+    {
+      "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
+      "displayName": "Beam 1.0",
+      "aliases": [],
+      "variant": null,
+      "creator": "Reflection",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1048576,
+      "releaseDate": null,
+      "capability": {
+        "score": 17.66,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.4,
+        "output": 1.2,
+        "cacheHit": 0.04,
+        "blended3To1": 0.6,
+        "cny": {
+          "input": 2.6618,
+          "output": 7.9853,
+          "cacheHit": 0.2662,
+          "blended3To1": 3.9926
+        }
+      },
+      "costPerTask": 0.28441,
+      "costPerTaskCny": 1.8926,
+      "valueScore": 62.09345662951373
+    },
+    {
+      "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+      "displayName": "Gemma 4 26B A4B",
+      "aliases": [],
+      "variant": "Reasoning",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 3.97,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.095,
+        "output": 0.32,
+        "cacheHit": 0.05,
+        "blended3To1": 0.1512,
+        "cny": {
+          "input": 0.6322,
+          "output": 2.1294,
+          "cacheHit": 0.3327,
+          "blended3To1": 1.0061
+        }
+      },
+      "costPerTask": 0.19269,
+      "costPerTaskCny": 1.2822,
+      "valueScore": 20.60304115418548
+    },
+    {
+      "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
+      "displayName": "GPT-6 Luna",
+      "aliases": [],
+      "variant": "Max",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 27.86,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.01,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6654,
+          "output": 3.3272,
+          "cacheHit": 0.0665,
+          "blended3To1": 1.3309
+        }
+      },
+      "costPerTask": 0.15196,
+      "costPerTaskCny": 1.0112,
+      "valueScore": 183.33772045275072
+    },
+    {
+      "slug": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
+      "displayName": "GPT-6.2 Astra",
+      "aliases": [],
+      "variant": "Max",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 62.19,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cacheHit": 0.4,
+        "blended3To1": 16,
+        "cny": {
+          "input": 53.2352,
+          "output": 266.176,
+          "cacheHit": 2.6618,
+          "blended3To1": 106.4704
+        }
+      },
+      "costPerTask": 3.99791,
+      "costPerTaskCny": 26.6037,
+      "valueScore": 15.555627815533615
+    },
+    {
+      "slug": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
+      "displayName": "Muse Ember",
+      "aliases": [],
+      "variant": "Xhigh",
+      "creator": "Meta",
+      "creatorCn": "Meta",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1048576,
+      "releaseDate": null,
+      "capability": {
+        "score": 34.17,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.004,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6654,
+          "output": 3.3272,
+          "cacheHit": 0.0266,
+          "blended3To1": 1.3309
+        }
+      },
+      "costPerTask": 0.11623,
+      "costPerTaskCny": 0.7734,
+      "valueScore": 293.9860621182139
+    },
+    {
+      "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
+      "displayName": "Gemini 4 Neon",
+      "aliases": [],
+      "variant": "Xhigh",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 61.55,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 3,
+        "output": 15,
+        "cacheHit": 0.15,
+        "blended3To1": 6,
+        "cny": {
+          "input": 19.9632,
+          "output": 99.816,
+          "cacheHit": 0.9982,
+          "blended3To1": 39.9264
+        }
+      },
+      "costPerTask": 6.44484,
+      "costPerTaskCny": 42.8865,
+      "valueScore": 9.550275879618424
+    },
+    {
+      "slug": "7d064a11-6e78-4030-b535-cdf940615041",
+      "displayName": "Claude Haiku 5.5",
+      "aliases": [],
+      "variant": "Max",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 36.54,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.01,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6654,
+          "output": 3.3272,
+          "cacheHit": 0.0665,
+          "blended3To1": 1.3309
+        }
+      },
+      "costPerTask": 0.41101,
+      "costPerTaskCny": 2.735,
+      "valueScore": 88.90294640033089
+    },
+    {
+      "slug": "7e30585f-fad7-40df-a8cb-03c1d96df38a",
+      "displayName": "Qwen3.8 27B",
+      "aliases": [
+        "通义",
+        "通义千问"
+      ],
+      "variant": "Low",
+      "creator": "Alibaba",
+      "creatorCn": "阿里巴巴 · 通义千问",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 15.69,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.5,
+        "output": 3,
+        "cacheHit": 0.1,
+        "blended3To1": 1.125,
+        "cny": {
+          "input": 3.3272,
+          "output": 19.9632,
+          "cacheHit": 0.6654,
+          "blended3To1": 7.4862
+        }
+      },
+      "costPerTask": 1.9059,
+      "costPerTaskCny": 12.6826,
+      "valueScore": 8.232331182118685
+    },
+    {
+      "slug": "83173329-c09a-41f1-a028-a282a5f908d7",
+      "displayName": "DeepSeek V4 Pro 0813",
+      "aliases": [
+        "深度求索"
+      ],
+      "variant": "Max",
+      "creator": "DeepSeek",
+      "creatorCn": "深度求索",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 23.06,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.32,
+        "output": 3.96,
+        "cacheHit": 0.044,
+        "blended3To1": 1.98,
+        "cny": {
+          "input": 8.7838,
+          "output": 26.3514,
+          "cacheHit": 0.2928,
+          "blended3To1": 13.1757
+        }
+      },
+      "costPerTask": 1.76913,
+      "costPerTaskCny": 11.7725,
+      "valueScore": 13.03465545211488
+    },
+    {
+      "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
+      "displayName": "Gemini 4 Hydrogen",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 26.89,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cacheHit": 0.075,
+        "blended3To1": 3,
+        "cny": {
+          "input": 9.9816,
+          "output": 49.908,
+          "cacheHit": 0.4991,
+          "blended3To1": 19.9632
+        }
+      },
+      "costPerTask": 0.36737,
+      "costPerTaskCny": 2.4446,
+      "valueScore": 73.19596047581459
+    },
+    {
+      "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
+      "displayName": "Gemini 4 Carbon",
+      "aliases": [],
+      "variant": "High",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 60.13,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.6176,
+          "output": 133.088,
+          "cacheHit": 1.3309,
+          "blended3To1": 53.2352
+        }
+      },
+      "costPerTask": 7.75555,
+      "costPerTaskCny": 51.6085,
+      "valueScore": 7.753157416301874
+    },
+    {
+      "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
+      "displayName": "Qwen3.8-Flash-Next",
+      "aliases": [
+        "通义",
+        "通义千问"
+      ],
+      "variant": null,
+      "creator": "Alibaba",
+      "creatorCn": "阿里巴巴 · 通义千问",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 28.47,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.47,
+        "cacheHit": 0.016,
+        "blended3To1": 0.23,
+        "cny": {
+          "input": 0.9982,
+          "output": 3.1276,
+          "cacheHit": 0.1065,
+          "blended3To1": 1.5305
+        }
+      },
+      "costPerTask": 0.57155,
+      "costPerTaskCny": 3.8033,
+      "valueScore": 49.81191496806928
+    },
+    {
+      "slug": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
+      "displayName": "GPT-6.2 Sol",
+      "aliases": [],
+      "variant": "Max",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 57.26,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cacheHit": 0.1,
+        "blended3To1": 4,
+        "cny": {
+          "input": 13.3088,
+          "output": 66.544,
+          "cacheHit": 0.6654,
+          "blended3To1": 26.6176
+        }
+      },
+      "costPerTask": 1.01438,
+      "costPerTaskCny": 6.7501,
+      "valueScore": 56.4482738224334
+    },
+    {
+      "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
+      "displayName": "GPT-6.2 Sol",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 40.55,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cacheHit": 0.1,
+        "blended3To1": 4,
+        "cny": {
+          "input": 13.3088,
+          "output": 66.544,
+          "cacheHit": 0.6654,
+          "blended3To1": 26.6176
+        }
+      },
+      "costPerTask": 0.18358,
+      "costPerTaskCny": 1.2216,
+      "valueScore": 220.88462795511492
+    },
+    {
+      "slug": "b01dee41-c62b-48ed-8d16-984adc405e5c",
+      "displayName": "Qwen3.8 27B",
+      "aliases": [
+        "通义",
+        "通义千问"
+      ],
+      "variant": "Xhigh",
+      "creator": "Alibaba",
+      "creatorCn": "阿里巴巴 · 通义千问",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 20.11,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.5,
+        "output": 3,
+        "cacheHit": 0.1,
+        "blended3To1": 1.125,
+        "cny": {
+          "input": 3.3272,
+          "output": 19.9632,
+          "cacheHit": 0.6654,
+          "blended3To1": 7.4862
+        }
+      },
+      "costPerTask": 3.53229,
+      "costPerTaskCny": 23.5053,
+      "valueScore": 5.6931905364508575
+    },
+    {
+      "slug": "b0c462cf-f2d0-4126-9434-28db9502219f",
+      "displayName": "GPT-6.1 Terra",
+      "aliases": [],
+      "variant": "Max",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 51.39,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1,
+        "output": 5,
+        "cacheHit": 0.05,
+        "blended3To1": 2,
+        "cny": {
+          "input": 6.6544,
+          "output": 33.272,
+          "cacheHit": 0.3327,
+          "blended3To1": 13.3088
+        }
+      },
+      "costPerTask": 0.96111,
+      "costPerTaskCny": 6.3956,
+      "valueScore": 53.469425976215
+    },
+    {
+      "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
+      "displayName": "Claude Sonnet 5.5",
+      "aliases": [],
+      "variant": "Max, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 54.73,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cacheHit": 0.1,
+        "blended3To1": 4,
+        "cny": {
+          "input": 13.3088,
+          "output": 66.544,
+          "cacheHit": 0.6654,
+          "blended3To1": 26.6176
+        }
+      },
+      "costPerTask": 10.02062,
+      "costPerTaskCny": 66.6812,
+      "valueScore": 5.461737896457505
+    },
+    {
+      "slug": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
+      "displayName": "Inkling",
+      "aliases": [],
+      "variant": "High",
+      "creator": "Thinking Machines",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 11.03,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1,
+        "output": 4.05,
+        "cacheHit": 0.17,
+        "blended3To1": 1.7625,
+        "cny": {
+          "input": 6.6544,
+          "output": 26.9503,
+          "cacheHit": 1.1312,
+          "blended3To1": 11.7284
+        }
+      },
+      "costPerTask": 0.61696,
+      "costPerTaskCny": 4.1055,
+      "valueScore": 17.87798236514523
+    },
+    {
+      "slug": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
+      "displayName": "K2 Horizon 375B A23B",
+      "aliases": [],
+      "variant": null,
+      "creator": "Institute of Foundation Models",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 524288,
+      "releaseDate": null,
+      "capability": {
+        "score": 17.79,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cacheHit": null,
+        "blended3To1": 0,
+        "cny": {
+          "input": 0,
+          "output": 0,
+          "cacheHit": null,
+          "blended3To1": 0
+        }
+      },
+      "costPerTask": 0,
+      "costPerTaskCny": 0,
+      "valueScore": null
+    },
+    {
+      "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
+      "displayName": "Claude Sonnet 5.5",
+      "aliases": [],
+      "variant": "Low, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 25.6,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cacheHit": 0.1,
+        "blended3To1": 4,
+        "cny": {
+          "input": 13.3088,
+          "output": 66.544,
+          "cacheHit": 0.6654,
+          "blended3To1": 26.6176
+        }
+      },
+      "costPerTask": 0.51134,
+      "costPerTaskCny": 3.4027,
+      "valueScore": 50.06453631634529
+    },
+    {
+      "slug": "bf9708d8-933d-44f6-affa-b696a7a650c9",
+      "displayName": "GPT-6 Luna",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 9.67,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.01,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6654,
+          "output": 3.3272,
+          "cacheHit": 0.0665,
+          "blended3To1": 1.3309
+        }
+      },
+      "costPerTask": 0.00512,
+      "costPerTaskCny": 0.0341,
+      "valueScore": 1888.6718749999998
+    },
+    {
+      "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
+      "displayName": "DeepSeek V4.1 Flash 1017",
+      "aliases": [
+        "深度求索"
+      ],
+      "variant": "High",
+      "creator": "DeepSeek",
+      "creatorCn": "深度求索",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 28.74,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cacheHit": 0.006,
+        "blended3To1": 0.525,
+        "cny": {
+          "input": 1.9963,
+          "output": 7.9853,
+          "cacheHit": 0.0399,
+          "blended3To1": 3.4936
+        }
+      },
+      "costPerTask": 0.45619,
+      "costPerTaskCny": 3.0357,
+      "valueScore": 63.00006576207282
+    },
+    {
+      "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
+      "displayName": "GPT-6.1 Terra",
+      "aliases": [],
+      "variant": "Medium",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 38.11,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1,
+        "output": 5,
+        "cacheHit": 0.05,
+        "blended3To1": 2,
+        "cny": {
+          "input": 6.6544,
+          "output": 33.272,
+          "cacheHit": 0.3327,
+          "blended3To1": 13.3088
+        }
+      },
+      "costPerTask": 0.1688,
+      "costPerTaskCny": 1.1233,
+      "valueScore": 225.77014218009478
+    },
+    {
+      "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
+      "displayName": "LFM3-1.7B",
+      "aliases": [],
+      "variant": null,
+      "creator": "Liquid AI",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 262144,
+      "releaseDate": null,
+      "capability": {
+        "score": 5.99,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.08,
+        "output": 0.2,
+        "cacheHit": 0.02,
+        "blended3To1": 0.11,
+        "cny": {
+          "input": 0.5324,
+          "output": 1.3309,
+          "cacheHit": 0.1331,
+          "blended3To1": 0.732
+        }
+      },
+      "costPerTask": 0.17319,
+      "costPerTaskCny": 1.1525,
+      "valueScore": 34.58629251111496
+    },
+    {
+      "slug": "c955b262-a17f-4f1a-b097-6860b866295b",
+      "displayName": "GPT-6.1 Terra",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 29.42,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1,
+        "output": 5,
+        "cacheHit": 0.05,
+        "blended3To1": 2,
+        "cny": {
+          "input": 6.6544,
+          "output": 33.272,
+          "cacheHit": 0.3327,
+          "blended3To1": 13.3088
+        }
+      },
+      "costPerTask": 0.07134,
+      "costPerTaskCny": 0.4747,
+      "valueScore": 412.3913652929633
+    },
+    {
+      "slug": "cc1e488b-8ba4-464d-875d-690166b15ad3",
+      "displayName": "GLM-5.3",
+      "aliases": [
+        "智谱"
+      ],
+      "variant": "Low",
+      "creator": "Z AI",
+      "creatorCn": "智谱",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 23.11,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cacheHit": 0.26,
+        "blended3To1": 2.15,
+        "cny": {
+          "input": 9.3162,
+          "output": 29.2794,
+          "cacheHit": 1.7301,
+          "blended3To1": 14.307
+        }
+      },
+      "costPerTask": 1.57493,
+      "costPerTaskCny": 10.4802,
+      "valueScore": 14.673668036039697
+    },
+    {
+      "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
+      "displayName": "GPT-6.2 Astra",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 45.65,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cacheHit": 0.4,
+        "blended3To1": 16,
+        "cny": {
+          "input": 53.2352,
+          "output": 266.176,
+          "cacheHit": 2.6618,
+          "blended3To1": 106.4704
+        }
+      },
+      "costPerTask": 0.66171,
+      "costPerTaskCny": 4.4033,
+      "valueScore": 68.98792522404074
+    },
+    {
+      "slug": "cd26a386-4873-46ff-b853-d239050025a2",
+      "displayName": "Gemma 4 31B",
+      "aliases": [],
+      "variant": "Reasoning",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 4.38,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cacheHit": null,
+        "blended3To1": 0,
+        "cny": {
+          "input": 0,
+          "output": 0,
+          "cacheHit": null,
+          "blended3To1": 0
+        }
+      },
+      "costPerTask": null,
+      "costPerTaskCny": null,
+      "valueScore": null
+    },
+    {
+      "slug": "cd684ea4-b475-4269-b001-d469d06d8a7a",
+      "displayName": "GLM-5.3",
+      "aliases": [
+        "智谱"
+      ],
+      "variant": "Max",
+      "creator": "Z AI",
+      "creatorCn": "智谱",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 31.55,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cacheHit": 0.26,
+        "blended3To1": 2.15,
+        "cny": {
+          "input": 9.3162,
+          "output": 29.2794,
+          "cacheHit": 1.7301,
+          "blended3To1": 14.307
+        }
+      },
+      "costPerTask": 5.00926,
+      "costPerTaskCny": 33.3336,
+      "valueScore": 6.298335482686065
+    },
+    {
+      "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
+      "displayName": "Claude Fable 5.2",
+      "aliases": [],
+      "variant": "Low, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 53.89,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cacheHit": 0.2,
+        "blended3To1": 16,
+        "cny": {
+          "input": 53.2352,
+          "output": 266.176,
+          "cacheHit": 1.3309,
+          "blended3To1": 106.4704
+        }
+      },
+      "costPerTask": 3.09724,
+      "costPerTaskCny": 20.6103,
+      "valueScore": 17.3993620126306
+    },
+    {
+      "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
+      "displayName": "Tencent Hy4",
+      "aliases": [
+        "混元"
+      ],
+      "variant": null,
+      "creator": "Tencent",
+      "creatorCn": "腾讯",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1048576,
+      "releaseDate": null,
+      "capability": {
+        "score": 34.57,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.834,
+        "output": 2.501,
+        "cacheHit": 0.042,
+        "blended3To1": 1.2508,
+        "cny": {
+          "input": 5.5498,
+          "output": 16.6427,
+          "cacheHit": 0.2795,
+          "blended3To1": 8.3233
+        }
+      },
+      "costPerTask": 1.03111,
+      "costPerTaskCny": 6.8614,
+      "valueScore": 33.52697578337908
+    },
+    {
+      "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
+      "displayName": "Gemini 4 Argon",
+      "aliases": [],
+      "variant": "High",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 50.51,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.6176,
+          "output": 133.088,
+          "cacheHit": 1.3309,
+          "blended3To1": 53.2352
+        }
+      },
+      "costPerTask": 7.06165,
+      "costPerTaskCny": 46.991,
+      "valueScore": 7.152719265327508
+    },
+    {
+      "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
+      "displayName": "MiniMax-M3.1-Flash",
+      "aliases": [
+        "海螺"
+      ],
+      "variant": null,
+      "creator": "MiniMax",
+      "creatorCn": "稀宇科技",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 29.06,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cacheHit": 0.015,
+        "blended3To1": 0.2625,
+        "cny": {
+          "input": 0.9982,
+          "output": 3.9926,
+          "cacheHit": 0.0998,
+          "blended3To1": 1.7468
+        }
+      },
+      "costPerTask": 0.49203,
+      "costPerTaskCny": 3.2742,
+      "valueScore": 59.06143934312948
+    },
+    {
+      "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
+      "displayName": "Agnes 2.5 Pro Theta",
+      "aliases": [],
+      "variant": null,
+      "creator": "Sapiens AI",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 24.08,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.3,
+        "cacheHit": 0.01,
+        "blended3To1": 0.15,
+        "cny": {
+          "input": 0.6654,
+          "output": 1.9963,
+          "cacheHit": 0.0665,
+          "blended3To1": 0.9982
+        }
+      },
+      "costPerTask": 0.45148,
+      "costPerTaskCny": 3.0043,
+      "valueScore": 53.33569593337467
+    },
+    {
+      "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
+      "displayName": "Inkling 2 Mini",
+      "aliases": [],
+      "variant": null,
+      "creator": "Thinking Machines",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1024000,
+      "releaseDate": null,
+      "capability": {
+        "score": 20.13,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cacheHit": 0.015,
+        "blended3To1": 0.2375,
+        "cny": {
+          "input": 0.9982,
+          "output": 3.3272,
+          "cacheHit": 0.0998,
+          "blended3To1": 1.5804
+        }
+      },
+      "costPerTask": 0.58654,
+      "costPerTaskCny": 3.9031,
+      "valueScore": 34.319909980563985
+    },
+    {
+      "slug": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
+      "displayName": "Gemini 4 Hydrogen",
+      "aliases": [],
+      "variant": "Xhigh",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 54.07,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cacheHit": 0.075,
+        "blended3To1": 3,
+        "cny": {
+          "input": 9.9816,
+          "output": 49.908,
+          "cacheHit": 0.4991,
+          "blended3To1": 19.9632
+        }
+      },
+      "costPerTask": 3.16016,
+      "costPerTaskCny": 21.029,
+      "valueScore": 17.109893169966078
+    },
+    {
+      "slug": "dbf63365-127f-41ee-9e51-81173adb3502",
+      "displayName": "Muse Ember",
+      "aliases": [],
+      "variant": "Max",
+      "creator": "Meta",
+      "creatorCn": "Meta",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1048576,
+      "releaseDate": null,
+      "capability": {
+        "score": 36.09,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.004,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6654,
+          "output": 3.3272,
+          "cacheHit": 0.0266,
+          "blended3To1": 1.3309
+        }
+      },
+      "costPerTask": 0.13594,
+      "costPerTaskCny": 0.9046,
+      "valueScore": 265.4847726938355
+    },
+    {
+      "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
+      "displayName": "Mistral Medium 3.5",
+      "aliases": [],
+      "variant": null,
+      "creator": "Mistral",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 256000,
+      "releaseDate": null,
+      "capability": {
+        "score": 4.65,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cacheHit": 0.15,
+        "blended3To1": 3,
+        "cny": {
+          "input": 9.9816,
+          "output": 49.908,
+          "cacheHit": 0.9982,
+          "blended3To1": 19.9632
+        }
+      },
+      "costPerTask": 1.03908,
+      "costPerTaskCny": 6.9145,
+      "valueScore": 4.475112599607345
+    },
+    {
+      "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
+      "displayName": "Nemotron 3.5 Super VL",
+      "aliases": [],
+      "variant": null,
+      "creator": "NVIDIA",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 13.62,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cacheHit": 0.05,
+        "blended3To1": 0.2375,
+        "cny": {
+          "input": 0.9982,
+          "output": 3.3272,
+          "cacheHit": 0.3327,
+          "blended3To1": 1.5804
+        }
+      },
+      "costPerTask": 0.5453,
+      "costPerTaskCny": 3.6286,
+      "valueScore": 24.977076838437554
+    },
+    {
+      "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
+      "displayName": "Inkling 2 Small",
+      "aliases": [],
+      "variant": null,
+      "creator": "Thinking Machines",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1024000,
+      "releaseDate": null,
+      "capability": {
+        "score": 30.68,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1,
+        "cacheHit": 0.03,
+        "blended3To1": 0.475,
+        "cny": {
+          "input": 1.9963,
+          "output": 6.6544,
+          "cacheHit": 0.1996,
+          "blended3To1": 3.1608
+        }
+      },
+      "costPerTask": 1.17843,
+      "costPerTaskCny": 7.8417,
+      "valueScore": 26.034639308232137
+    },
+    {
+      "slug": "e94c7595-a320-4c88-8f07-d9fd50fc4595",
+      "displayName": "DeepSeek V4 Pro 0813",
+      "aliases": [
+        "深度求索"
+      ],
+      "variant": "High",
+      "creator": "DeepSeek",
+      "creatorCn": "深度求索",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 20.8,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.32,
+        "output": 3.96,
+        "cacheHit": 0.044,
+        "blended3To1": 1.98,
+        "cny": {
+          "input": 8.7838,
+          "output": 26.3514,
+          "cacheHit": 0.2928,
+          "blended3To1": 13.1757
+        }
+      },
+      "costPerTask": 0.84853,
+      "costPerTaskCny": 5.6465,
+      "valueScore": 24.512981273496518
+    },
+    {
+      "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
+      "displayName": "Mistral Large 4",
+      "aliases": [],
+      "variant": "High",
+      "creator": "Mistral",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 26.12,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.7,
+        "output": 2.1,
+        "cacheHit": 0.07,
+        "blended3To1": 1.05,
+        "cny": {
+          "input": 4.6581,
+          "output": 13.9742,
+          "cacheHit": 0.4658,
+          "blended3To1": 6.9871
+        }
+      },
+      "costPerTask": 2.06173,
+      "costPerTaskCny": 13.7196,
+      "valueScore": 12.668972173853998
+    },
+    {
+      "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
+      "displayName": "gpt-oss-120b",
+      "aliases": [],
+      "variant": "High",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 131072,
+      "releaseDate": null,
+      "capability": {
+        "score": 3.82,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cacheHit": 0.1,
+        "blended3To1": 0.2625,
+        "cny": {
+          "input": 0.9982,
+          "output": 3.9926,
+          "cacheHit": 0.6654,
+          "blended3To1": 1.7468
+        }
+      },
+      "costPerTask": 0.34534,
+      "costPerTaskCny": 2.298,
+      "valueScore": 11.061562518098107
+    },
+    {
+      "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
+      "displayName": "Gemini 4 Hydrogen",
+      "aliases": [],
+      "variant": "Medium",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 41.13,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cacheHit": 0.075,
+        "blended3To1": 3,
+        "cny": {
+          "input": 9.9816,
+          "output": 49.908,
+          "cacheHit": 0.4991,
+          "blended3To1": 19.9632
+        }
+      },
+      "costPerTask": 0.79799,
+      "costPerTaskCny": 5.3101,
+      "valueScore": 51.54199927317386
+    },
+    {
+      "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
+      "displayName": "DeepSeek V4.1 Flash 1017",
+      "aliases": [
+        "深度求索"
+      ],
+      "variant": "Max",
+      "creator": "DeepSeek",
+      "creatorCn": "深度求索",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": null,
+      "capability": {
+        "score": 32.4,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cacheHit": 0.006,
+        "blended3To1": 0.525,
+        "cny": {
+          "input": 1.9963,
+          "output": 7.9853,
+          "cacheHit": 0.0399,
+          "blended3To1": 3.4936
+        }
+      },
+      "costPerTask": 0.60211,
+      "costPerTaskCny": 4.0067,
+      "valueScore": 53.810765474747136
+    },
+    {
+      "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+      "displayName": "Qwen4 Max",
+      "aliases": [
+        "通义",
+        "通义千问"
+      ],
+      "variant": null,
+      "creator": "Alibaba",
+      "creatorCn": "阿里巴巴 · 通义千问",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 983616,
+      "releaseDate": null,
+      "capability": {
+        "score": 42.79,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 1.5,
+        "output": 4.5,
+        "cacheHit": 0.075,
+        "blended3To1": 2.25,
+        "cny": {
+          "input": 9.9816,
+          "output": 29.9448,
+          "cacheHit": 0.4991,
+          "blended3To1": 14.9724
+        }
+      },
+      "costPerTask": 3.26813,
+      "costPerTaskCny": 21.7474,
+      "valueScore": 13.093114410993442
+    },
+    {
+      "slug": "ff2f3f3d-783f-4e27-8a39-47237501a313",
+      "displayName": "Muse Wonder",
+      "aliases": [],
+      "variant": "Max",
+      "creator": "Meta",
+      "creatorCn": "Meta",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1048576,
+      "releaseDate": null,
+      "capability": {
+        "score": 43.73,
+        "benchmarks": {},
+        "domains": {},
+        "groups": {}
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.6176,
+          "output": 133.088,
+          "cacheHit": 1.3309,
+          "blended3To1": 53.2352
+        }
+      },
+      "costPerTask": 6.95204,
+      "costPerTaskCny": 46.2617,
+      "valueScore": 6.290239987111696
+    }
+  ],
+  "boards": {
+    "all_capability": [
+      {
+        "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
+        "rank": 1,
+        "value": 64.77
+      },
+      {
+        "slug": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
+        "rank": 2,
+        "value": 62.19
+      },
+      {
+        "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
+        "rank": 3,
+        "value": 61.55
+      },
+      {
+        "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
+        "rank": 4,
+        "value": 60.13
+      },
+      {
+        "slug": "2f3c4dc9-a450-4303-8697-0237257cf08f",
+        "rank": 5,
+        "value": 59.12
+      },
+      {
+        "slug": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
+        "rank": 6,
+        "value": 57.26
+      },
+      {
+        "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
+        "rank": 7,
+        "value": 54.73
+      },
+      {
+        "slug": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
+        "rank": 8,
+        "value": 54.07
+      },
+      {
+        "slug": "b0c462cf-f2d0-4126-9434-28db9502219f",
+        "rank": 9,
+        "value": 51.39
+      },
+      {
+        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
+        "rank": 10,
+        "value": 50.51
+      },
+      {
+        "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+        "rank": 11,
+        "value": 46.55
+      },
+      {
+        "slug": "ff2f3f3d-783f-4e27-8a39-47237501a313",
+        "rank": 12,
+        "value": 43.73
+      },
+      {
+        "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+        "rank": 13,
+        "value": 42.79
+      },
+      {
+        "slug": "7d064a11-6e78-4030-b535-cdf940615041",
+        "rank": 14,
+        "value": 36.54
+      },
+      {
+        "slug": "dbf63365-127f-41ee-9e51-81173adb3502",
+        "rank": 15,
+        "value": 36.09
+      },
+      {
+        "slug": "59627802-1546-422c-9a65-65b61c022d36",
+        "rank": 16,
+        "value": 35.37
+      },
+      {
+        "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
+        "rank": 17,
+        "value": 34.57
+      },
+      {
+        "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
+        "rank": 18,
+        "value": 32.4
+      },
+      {
+        "slug": "cd684ea4-b475-4269-b001-d469d06d8a7a",
+        "rank": 19,
+        "value": 31.55
+      },
+      {
+        "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
+        "rank": 20,
+        "value": 31.29
+      },
+      {
+        "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
+        "rank": 21,
+        "value": 30.68
+      },
+      {
+        "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
+        "rank": 22,
+        "value": 29.94
+      },
+      {
+        "slug": "539ed227-38f4-4bea-a015-117057c14b18",
+        "rank": 23,
+        "value": 29.65
+      },
+      {
+        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
+        "rank": 24,
+        "value": 29.06
+      },
+      {
+        "slug": "094ea3e3-ce41-419e-8bd1-723389663158",
+        "rank": 25,
+        "value": 28.52
+      },
+      {
+        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
+        "rank": 26,
+        "value": 28.47
+      },
+      {
+        "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
+        "rank": 27,
+        "value": 27.86
+      },
+      {
+        "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
+        "rank": 28,
+        "value": 27.74
+      },
+      {
+        "slug": "127de816-57d3-4037-8484-480a613cd413",
+        "rank": 29,
+        "value": 26.83
+      },
+      {
+        "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
+        "rank": 30,
+        "value": 26.12
+      },
+      {
+        "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
+        "rank": 31,
+        "value": 24.88
+      },
+      {
+        "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
+        "rank": 32,
+        "value": 24.08
+      },
+      {
+        "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
+        "rank": 33,
+        "value": 23.08
+      },
+      {
+        "slug": "83173329-c09a-41f1-a028-a282a5f908d7",
+        "rank": 34,
+        "value": 23.06
+      },
+      {
+        "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
+        "rank": 35,
+        "value": 20.13
+      },
+      {
+        "slug": "b01dee41-c62b-48ed-8d16-984adc405e5c",
+        "rank": 36,
+        "value": 20.11
+      },
+      {
+        "slug": "277f939a-985b-4b37-859d-b3eabc7c0b26",
+        "rank": 37,
+        "value": 19.05
+      },
+      {
+        "slug": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
+        "rank": 38,
+        "value": 17.79
+      },
+      {
+        "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "rank": 39,
+        "value": 17.66
+      },
+      {
+        "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
+        "rank": 40,
+        "value": 14.16
+      },
+      {
+        "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
+        "rank": 41,
+        "value": 13.72
+      },
+      {
+        "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
+        "rank": 42,
+        "value": 13.62
+      },
+      {
+        "slug": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
+        "rank": 43,
+        "value": 12.53
+      },
+      {
+        "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
+        "rank": 44,
+        "value": 11.76
+      },
+      {
+        "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
+        "rank": 45,
+        "value": 11.66
+      },
+      {
+        "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
+        "rank": 46,
+        "value": 6.31
+      },
+      {
+        "slug": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
+        "rank": 47,
+        "value": 6.24
+      },
+      {
+        "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
+        "rank": 48,
+        "value": 5.99
+      },
+      {
+        "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
+        "rank": 49,
+        "value": 5.53
+      },
+      {
+        "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
+        "rank": 50,
+        "value": 4.65
+      },
+      {
+        "slug": "cd26a386-4873-46ff-b853-d239050025a2",
+        "rank": 51,
+        "value": 4.38
+      },
+      {
+        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+        "rank": 52,
+        "value": 4.3
+      },
+      {
+        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "rank": 53,
+        "value": 3.97
+      },
+      {
+        "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
+        "rank": 54,
+        "value": 3.82
+      },
+      {
+        "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
+        "rank": 55,
+        "value": 3.37
+      },
+      {
+        "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
+        "rank": 56,
+        "value": 1.71
+      }
+    ],
+    "all_value": [
+      {
+        "slug": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
+        "rank": 1,
+        "value": 294
+      },
+      {
+        "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
+        "rank": 2,
+        "value": 226
+      },
+      {
+        "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
+        "rank": 3,
+        "value": 221
+      },
+      {
+        "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
+        "rank": 4,
+        "value": 139
+      },
+      {
+        "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
+        "rank": 5,
+        "value": 68.9879
+      },
+      {
+        "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
+        "rank": 6,
+        "value": 53.8108
+      },
+      {
+        "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
+        "rank": 7,
+        "value": 51.542
+      },
+      {
+        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
+        "rank": 8,
+        "value": 49.983
+      },
+      {
+        "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
+        "rank": 9,
+        "value": 35.6217
+      },
+      {
+        "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
+        "rank": 10,
+        "value": 33.527
+      },
+      {
+        "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
+        "rank": 11,
+        "value": 25.3525
+      },
+      {
+        "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
+        "rank": 12,
+        "value": 17.3994
+      },
+      {
+        "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+        "rank": 13,
+        "value": 13.0931
+      },
+      {
+        "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+        "rank": 14,
+        "value": 12.6453
+      },
+      {
+        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
+        "rank": 15,
+        "value": 8.8871
+      },
+      {
+        "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+        "rank": 16,
+        "value": 8.8615
+      },
+      {
+        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
+        "rank": 17,
+        "value": 7.1527
+      },
+      {
+        "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
+        "rank": 18,
+        "value": 5.6892
+      }
+    ],
+    "all_value_all": [
+      {
+        "slug": "bf9708d8-933d-44f6-affa-b696a7a650c9",
+        "rank": 1,
+        "value": 1889
+      },
+      {
+        "slug": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
+        "rank": 2,
+        "value": 426
+      },
+      {
+        "slug": "c955b262-a17f-4f1a-b097-6860b866295b",
+        "rank": 3,
+        "value": 412
+      },
+      {
+        "slug": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
+        "rank": 4,
+        "value": 294
+      },
+      {
+        "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
+        "rank": 5,
+        "value": 221
+      },
+      {
+        "slug": "127de816-57d3-4037-8484-480a613cd413",
+        "rank": 6,
+        "value": 209
+      },
+      {
+        "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
+        "rank": 7,
+        "value": 176
+      },
+      {
+        "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
+        "rank": 8,
+        "value": 116
+      },
+      {
+        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+        "rank": 9,
+        "value": 108
+      },
+      {
+        "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
+        "rank": 10,
+        "value": 73.196
+      },
+      {
+        "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
+        "rank": 11,
+        "value": 68.9879
+      },
+      {
+        "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
+        "rank": 12,
+        "value": 63.0001
+      },
+      {
+        "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "rank": 13,
+        "value": 62.0935
+      },
+      {
+        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
+        "rank": 14,
+        "value": 59.0614
+      },
+      {
+        "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
+        "rank": 15,
+        "value": 53.3357
+      },
+      {
+        "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
+        "rank": 16,
+        "value": 50.0645
+      },
+      {
+        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
+        "rank": 17,
+        "value": 49.983
+      },
+      {
+        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
+        "rank": 18,
+        "value": 49.8119
+      },
+      {
+        "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
+        "rank": 19,
+        "value": 47.5562
+      },
+      {
+        "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
+        "rank": 20,
+        "value": 42.2328
+      },
+      {
+        "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
+        "rank": 21,
+        "value": 35.6217
+      },
+      {
+        "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
+        "rank": 22,
+        "value": 34.5863
+      },
+      {
+        "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
+        "rank": 23,
+        "value": 34.3199
+      },
+      {
+        "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
+        "rank": 24,
+        "value": 33.527
+      },
+      {
+        "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
+        "rank": 25,
+        "value": 27.3703
+      },
+      {
+        "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
+        "rank": 26,
+        "value": 26.0346
+      },
+      {
+        "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
+        "rank": 27,
+        "value": 24.9771
+      },
+      {
+        "slug": "e94c7595-a320-4c88-8f07-d9fd50fc4595",
+        "rank": 28,
+        "value": 24.513
+      },
+      {
+        "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
+        "rank": 29,
+        "value": 23.2627
+      },
+      {
+        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "rank": 30,
+        "value": 20.603
+      },
+      {
+        "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
+        "rank": 31,
+        "value": 17.9525
+      },
+      {
+        "slug": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
+        "rank": 32,
+        "value": 17.878
+      },
+      {
+        "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
+        "rank": 33,
+        "value": 17.3994
+      },
+      {
+        "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
+        "rank": 34,
+        "value": 16.8278
+      },
+      {
+        "slug": "27b24366-fd1a-44b7-8011-e24d7501318d",
+        "rank": 35,
+        "value": 16.3445
+      },
+      {
+        "slug": "277f939a-985b-4b37-859d-b3eabc7c0b26",
+        "rank": 36,
+        "value": 14.7563
+      },
+      {
+        "slug": "cc1e488b-8ba4-464d-875d-690166b15ad3",
+        "rank": 37,
+        "value": 14.6737
+      },
+      {
+        "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
+        "rank": 38,
+        "value": 14.0909
+      },
+      {
+        "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
+        "rank": 39,
+        "value": 13.8204
+      },
+      {
+        "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+        "rank": 40,
+        "value": 13.0931
+      },
+      {
+        "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+        "rank": 41,
+        "value": 12.6453
+      },
+      {
+        "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
+        "rank": 42,
+        "value": 11.0616
+      },
+      {
+        "slug": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
+        "rank": 43,
+        "value": 10.6529
+      },
+      {
+        "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
+        "rank": 44,
+        "value": 10.609
+      },
+      {
+        "slug": "539ed227-38f4-4bea-a015-117057c14b18",
+        "rank": 45,
+        "value": 9.3088
+      },
+      {
+        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
+        "rank": 46,
+        "value": 8.8871
+      },
+      {
+        "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+        "rank": 47,
+        "value": 8.8615
+      },
+      {
+        "slug": "7e30585f-fad7-40df-a8cb-03c1d96df38a",
+        "rank": 48,
+        "value": 8.2323
+      },
+      {
+        "slug": "094ea3e3-ce41-419e-8bd1-723389663158",
+        "rank": 49,
+        "value": 7.243
+      },
+      {
+        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
+        "rank": 50,
+        "value": 7.1527
+      },
+      {
+        "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
+        "rank": 51,
+        "value": 4.6957
+      },
+      {
+        "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
+        "rank": 52,
+        "value": 4.4751
+      }
+    ],
+    "domestic_capability": [
+      {
+        "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+        "rank": 1,
+        "value": 46.55
+      },
+      {
+        "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+        "rank": 2,
+        "value": 42.79
+      },
+      {
+        "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
+        "rank": 3,
+        "value": 34.57
+      },
+      {
+        "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
+        "rank": 4,
+        "value": 32.4
+      },
+      {
+        "slug": "cd684ea4-b475-4269-b001-d469d06d8a7a",
+        "rank": 5,
+        "value": 31.55
+      },
+      {
+        "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
+        "rank": 6,
+        "value": 31.29
+      },
+      {
+        "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
+        "rank": 7,
+        "value": 29.94
+      },
+      {
+        "slug": "539ed227-38f4-4bea-a015-117057c14b18",
+        "rank": 8,
+        "value": 29.65
+      },
+      {
+        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
+        "rank": 9,
+        "value": 29.06
+      },
+      {
+        "slug": "094ea3e3-ce41-419e-8bd1-723389663158",
+        "rank": 10,
+        "value": 28.52
+      },
+      {
+        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
+        "rank": 11,
+        "value": 28.47
+      },
+      {
+        "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
+        "rank": 12,
+        "value": 27.74
+      },
+      {
+        "slug": "127de816-57d3-4037-8484-480a613cd413",
+        "rank": 13,
+        "value": 26.83
+      },
+      {
+        "slug": "83173329-c09a-41f1-a028-a282a5f908d7",
+        "rank": 14,
+        "value": 23.06
+      },
+      {
+        "slug": "b01dee41-c62b-48ed-8d16-984adc405e5c",
+        "rank": 15,
+        "value": 20.11
+      },
+      {
+        "slug": "277f939a-985b-4b37-859d-b3eabc7c0b26",
+        "rank": 16,
+        "value": 19.05
+      }
+    ],
+    "domestic_value": [
+      {
+        "slug": "127de816-57d3-4037-8484-480a613cd413",
+        "rank": 1,
+        "value": 209
+      },
+      {
+        "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
+        "rank": 2,
+        "value": 116
+      },
+      {
+        "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
+        "rank": 3,
+        "value": 63.0001
+      },
+      {
+        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
+        "rank": 4,
+        "value": 59.0614
+      },
+      {
+        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
+        "rank": 5,
+        "value": 49.8119
+      },
+      {
+        "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
+        "rank": 6,
+        "value": 47.5562
+      },
+      {
+        "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
+        "rank": 7,
+        "value": 33.527
+      },
+      {
+        "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
+        "rank": 8,
+        "value": 27.3703
+      },
+      {
+        "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+        "rank": 9,
+        "value": 13.0931
+      },
+      {
+        "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+        "rank": 10,
+        "value": 12.6453
+      },
+      {
+        "slug": "539ed227-38f4-4bea-a015-117057c14b18",
+        "rank": 11,
+        "value": 9.3088
+      },
+      {
+        "slug": "094ea3e3-ce41-419e-8bd1-723389663158",
+        "rank": 12,
+        "value": 7.243
+      },
+      {
+        "slug": "cd684ea4-b475-4269-b001-d469d06d8a7a",
+        "rank": 13,
+        "value": 6.2983
+      }
+    ],
+    "domestic_value_all": [
+      {
+        "slug": "127de816-57d3-4037-8484-480a613cd413",
+        "rank": 1,
+        "value": 209
+      },
+      {
+        "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
+        "rank": 2,
+        "value": 116
+      },
+      {
+        "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
+        "rank": 3,
+        "value": 63.0001
+      },
+      {
+        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
+        "rank": 4,
+        "value": 59.0614
+      },
+      {
+        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
+        "rank": 5,
+        "value": 49.8119
+      },
+      {
+        "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
+        "rank": 6,
+        "value": 47.5562
+      },
+      {
+        "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
+        "rank": 7,
+        "value": 33.527
+      },
+      {
+        "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
+        "rank": 8,
+        "value": 27.3703
+      },
+      {
+        "slug": "e94c7595-a320-4c88-8f07-d9fd50fc4595",
+        "rank": 9,
+        "value": 24.513
+      },
+      {
+        "slug": "277f939a-985b-4b37-859d-b3eabc7c0b26",
+        "rank": 10,
+        "value": 14.7563
+      },
+      {
+        "slug": "cc1e488b-8ba4-464d-875d-690166b15ad3",
+        "rank": 11,
+        "value": 14.6737
+      },
+      {
+        "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+        "rank": 12,
+        "value": 13.0931
+      },
+      {
+        "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+        "rank": 13,
+        "value": 12.6453
+      },
+      {
+        "slug": "539ed227-38f4-4bea-a015-117057c14b18",
+        "rank": 14,
+        "value": 9.3088
+      },
+      {
+        "slug": "7e30585f-fad7-40df-a8cb-03c1d96df38a",
+        "rank": 15,
+        "value": 8.2323
+      },
+      {
+        "slug": "094ea3e3-ce41-419e-8bd1-723389663158",
+        "rank": 16,
+        "value": 7.243
+      }
+    ],
+    "overseas_capability": [
+      {
+        "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
+        "rank": 1,
+        "value": 64.77
+      },
+      {
+        "slug": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
+        "rank": 2,
+        "value": 62.19
+      },
+      {
+        "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
+        "rank": 3,
+        "value": 61.55
+      },
+      {
+        "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
+        "rank": 4,
+        "value": 60.13
+      },
+      {
+        "slug": "2f3c4dc9-a450-4303-8697-0237257cf08f",
+        "rank": 5,
+        "value": 59.12
+      },
+      {
+        "slug": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
+        "rank": 6,
+        "value": 57.26
+      },
+      {
+        "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
+        "rank": 7,
+        "value": 54.73
+      },
+      {
+        "slug": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
+        "rank": 8,
+        "value": 54.07
+      },
+      {
+        "slug": "b0c462cf-f2d0-4126-9434-28db9502219f",
+        "rank": 9,
+        "value": 51.39
+      },
+      {
+        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
+        "rank": 10,
+        "value": 50.51
+      },
+      {
+        "slug": "ff2f3f3d-783f-4e27-8a39-47237501a313",
+        "rank": 11,
+        "value": 43.73
+      },
+      {
+        "slug": "7d064a11-6e78-4030-b535-cdf940615041",
+        "rank": 12,
+        "value": 36.54
+      },
+      {
+        "slug": "dbf63365-127f-41ee-9e51-81173adb3502",
+        "rank": 13,
+        "value": 36.09
+      },
+      {
+        "slug": "59627802-1546-422c-9a65-65b61c022d36",
+        "rank": 14,
+        "value": 35.37
+      },
+      {
+        "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
+        "rank": 15,
+        "value": 30.68
+      },
+      {
+        "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
+        "rank": 16,
+        "value": 27.86
+      },
+      {
+        "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
+        "rank": 17,
+        "value": 26.12
+      },
+      {
+        "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
+        "rank": 18,
+        "value": 24.88
+      },
+      {
+        "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
+        "rank": 19,
+        "value": 24.08
+      },
+      {
+        "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
+        "rank": 20,
+        "value": 23.08
+      },
+      {
+        "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
+        "rank": 21,
+        "value": 20.13
+      },
+      {
+        "slug": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
+        "rank": 22,
+        "value": 17.79
+      },
+      {
+        "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "rank": 23,
+        "value": 17.66
+      },
+      {
+        "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
+        "rank": 24,
+        "value": 14.16
+      },
+      {
+        "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
+        "rank": 25,
+        "value": 13.72
+      },
+      {
+        "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
+        "rank": 26,
+        "value": 13.62
+      },
+      {
+        "slug": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
+        "rank": 27,
+        "value": 12.53
+      },
+      {
+        "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
+        "rank": 28,
+        "value": 11.76
+      },
+      {
+        "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
+        "rank": 29,
+        "value": 11.66
+      },
+      {
+        "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
+        "rank": 30,
+        "value": 6.31
+      },
+      {
+        "slug": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
+        "rank": 31,
+        "value": 6.24
+      },
+      {
+        "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
+        "rank": 32,
+        "value": 5.99
+      },
+      {
+        "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
+        "rank": 33,
+        "value": 5.53
+      },
+      {
+        "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
+        "rank": 34,
+        "value": 4.65
+      },
+      {
+        "slug": "cd26a386-4873-46ff-b853-d239050025a2",
+        "rank": 35,
+        "value": 4.38
+      },
+      {
+        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+        "rank": 36,
+        "value": 4.3
+      },
+      {
+        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "rank": 37,
+        "value": 3.97
+      },
+      {
+        "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
+        "rank": 38,
+        "value": 3.82
+      },
+      {
+        "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
+        "rank": 39,
+        "value": 3.37
+      },
+      {
+        "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
+        "rank": 40,
+        "value": 1.71
+      }
+    ],
+    "overseas_value": [
+      {
+        "slug": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
+        "rank": 1,
+        "value": 294
+      },
+      {
+        "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
+        "rank": 2,
+        "value": 226
+      },
+      {
+        "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
+        "rank": 3,
+        "value": 221
+      },
+      {
+        "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
+        "rank": 4,
+        "value": 139
+      },
+      {
+        "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
+        "rank": 5,
+        "value": 68.9879
+      },
+      {
+        "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
+        "rank": 6,
+        "value": 51.542
+      },
+      {
+        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
+        "rank": 7,
+        "value": 49.983
+      },
+      {
+        "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
+        "rank": 8,
+        "value": 35.6217
+      },
+      {
+        "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
+        "rank": 9,
+        "value": 25.3525
+      },
+      {
+        "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
+        "rank": 10,
+        "value": 17.3994
+      },
+      {
+        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
+        "rank": 11,
+        "value": 8.8871
+      },
+      {
+        "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+        "rank": 12,
+        "value": 8.8615
+      },
+      {
+        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
+        "rank": 13,
+        "value": 7.1527
+      },
+      {
+        "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
+        "rank": 14,
+        "value": 5.6892
+      }
+    ],
+    "overseas_value_all": [
+      {
+        "slug": "bf9708d8-933d-44f6-affa-b696a7a650c9",
+        "rank": 1,
+        "value": 1889
+      },
+      {
+        "slug": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
+        "rank": 2,
+        "value": 426
+      },
+      {
+        "slug": "c955b262-a17f-4f1a-b097-6860b866295b",
+        "rank": 3,
+        "value": 412
+      },
+      {
+        "slug": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
+        "rank": 4,
+        "value": 294
+      },
+      {
+        "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
+        "rank": 5,
+        "value": 221
+      },
+      {
+        "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
+        "rank": 6,
+        "value": 176
+      },
+      {
+        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+        "rank": 7,
+        "value": 108
+      },
+      {
+        "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
+        "rank": 8,
+        "value": 73.196
+      },
+      {
+        "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
+        "rank": 9,
+        "value": 68.9879
+      },
+      {
+        "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "rank": 10,
+        "value": 62.0935
+      },
+      {
+        "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
+        "rank": 11,
+        "value": 53.3357
+      },
+      {
+        "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
+        "rank": 12,
+        "value": 50.0645
+      },
+      {
+        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
+        "rank": 13,
+        "value": 49.983
+      },
+      {
+        "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
+        "rank": 14,
+        "value": 42.2328
+      },
+      {
+        "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
+        "rank": 15,
+        "value": 35.6217
+      },
+      {
+        "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
+        "rank": 16,
+        "value": 34.5863
+      },
+      {
+        "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
+        "rank": 17,
+        "value": 34.3199
+      },
+      {
+        "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
+        "rank": 18,
+        "value": 26.0346
+      },
+      {
+        "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
+        "rank": 19,
+        "value": 24.9771
+      },
+      {
+        "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
+        "rank": 20,
+        "value": 23.2627
+      },
+      {
+        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "rank": 21,
+        "value": 20.603
+      },
+      {
+        "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
+        "rank": 22,
+        "value": 17.9525
+      },
+      {
+        "slug": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
+        "rank": 23,
+        "value": 17.878
+      },
+      {
+        "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
+        "rank": 24,
+        "value": 17.3994
+      },
+      {
+        "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
+        "rank": 25,
+        "value": 16.8278
+      },
+      {
+        "slug": "27b24366-fd1a-44b7-8011-e24d7501318d",
+        "rank": 26,
+        "value": 16.3445
+      },
+      {
+        "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
+        "rank": 27,
+        "value": 14.0909
+      },
+      {
+        "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
+        "rank": 28,
+        "value": 13.8204
+      },
+      {
+        "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
+        "rank": 29,
+        "value": 11.0616
+      },
+      {
+        "slug": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
+        "rank": 30,
+        "value": 10.6529
+      },
+      {
+        "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
+        "rank": 31,
+        "value": 10.609
+      },
+      {
+        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
+        "rank": 32,
+        "value": 8.8871
+      },
+      {
+        "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+        "rank": 33,
+        "value": 8.8615
+      },
+      {
+        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
+        "rank": 34,
+        "value": 7.1527
+      },
+      {
+        "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
+        "rank": 35,
+        "value": 4.6957
+      },
+      {
+        "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
+        "rank": 36,
+        "value": 4.4751
+      }
+    ]
+  }
+}
