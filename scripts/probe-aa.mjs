@@ -1,40 +1,63 @@
-// 临时诊断 v8（用完即删）：详情页那 28 行是按什么选的？抓多页能否覆盖发布集？耗时多少？
-import { flightFrom, arraysUnder } from './lib-flight.mjs';
+// 临时验证（用完即删）：在 runner 上用**真实的 sync-aa.mjs**跑一遍，写到临时路径，逐项核对产出
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 
-const LB_URL = 'https://artificialanalysis.ai/leaderboards/models';
-const UA = { 'user-agent': 'Mozilla/5.0 (model-rankings sync)' };
-const grab = async (url) => {
-  const t0 = Date.now();
-  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
-  const text = await res.text();
-  return { status: res.status, text, flight: flightFrom(text), ms: Date.now() - t0 };
-};
-
-const lb = await grab(LB_URL);
-const base = ['"initialModels":', '"models":']
-  .flatMap((k) => arraysUnder(lb.flight, k))
-  .find((a) => a?.[0] && 'modelCreatorName' in a[0]);
-const byName = new Map();
-for (const r of base) if (r && r.name) byName.set(r.name, r);
-
-const slugs = ['claude-sonnet-5-5', 'qwen3-5-omni-plus', 'deepseek-v4-1-flash', 'gemini-3-5-pro', 'grok-5'];
-const union = new Set();
-for (const s of slugs) {
-  const d = await grab(`https://artificialanalysis.ai/models/${s}`);
-  if (d.status !== 200) { console.log(`${s}: HTTP ${d.status} (${d.ms}ms)`); continue; }
-  const arr = arraysUnder(d.flight, '"initialModels":').find((a) => a?.[0] && 'gpqa' in a[0]) || [];
-  const withDom = arr.filter((r) => r.capabilities && Object.keys(r.capabilities).length).length;
-  const names = arr.map((r) => r.name);
-  for (const n of names) union.add(n);
-  const creators = [...new Set(arr.map((r) => (byName.get(r.name) || {}).modelCreatorName).filter(Boolean))];
-  console.log(`\n${s}: ${d.status} ${d.ms}ms  ${(d.text.length / 1024).toFixed(0)}KB  行=${arr.length} 带领域=${withDom}`);
-  console.log('  含厂商:', creators.join(', '));
-  console.log('  前 6 个名字:', names.slice(0, 6).join(' | '));
-}
-console.log('\n多页并集 =', union.size, '个模型（发布集 113）');
-
-// 并发耗时估算
-const targets = base.filter((r) => r.release && r.release.slug).map((r) => r.release.slug).slice(0, 12);
+const OUT = '/tmp/rankings-test.json';
 const t0 = Date.now();
-await Promise.all(targets.map((s) => grab(`https://artificialanalysis.ai/models/${s}`).catch(() => null)));
-console.log(`12 个详情页并发（不设上限）耗时 ${Date.now() - t0}ms`);
+execFileSync(process.execPath, ['scripts/sync-aa.mjs'], {
+  stdio: 'inherit', env: { ...process.env, OUT_JSON: OUT }, timeout: 300000,
+});
+console.log(`\n[verify] sync-aa.mjs 用时 ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+
+const d = JSON.parse(readFileSync(OUT, 'utf8'));
+const ms = d.models || [];
+const has = (m, k) => Object.keys((m.capability && m.capability[k]) || {}).length > 0;
+const n = ms.length;
+const cnt = (f) => ms.filter(f).length;
+
+console.log('\n========== 产出核对 ==========');
+console.log('meta.fetchedAt :', d.meta.fetchedAt);
+console.log('meta.source    :', d.meta.source);
+console.log('meta.degraded  :', JSON.stringify(d.meta.degraded));
+console.log('counts         :', JSON.stringify(d.meta.counts));
+console.log('completeness   :', JSON.stringify(d.meta.completeness));
+console.log('\n模型数:', n);
+console.log('  benchmarks 非空 :', cnt((m) => has(m, 'benchmarks')), '/', n);
+console.log('  groups 非空     :', cnt((m) => has(m, 'groups')), '/', n);
+console.log('  domains 非空    :', cnt((m) => has(m, 'domains')), '/', n);
+console.log('  releaseDate     :', cnt((m) => m.releaseDate), '/', n);
+console.log('  capability.score:', cnt((m) => m.capability.score != null), '/', n);
+console.log('  price.input     :', cnt((m) => m.price && m.price.input != null), '/', n);
+
+console.log('\n---------- 逐基准覆盖 ----------');
+for (const label of Object.keys(d.meta.benchmarkNotes || {})) {
+  console.log(`  ${label}: ${cnt((m) => m.capability.benchmarks[label] != null)}`);
+}
+console.log('\n---------- 六个雷达组 ----------');
+for (const g of d.meta.benchGroups || []) {
+  console.log(`  ${g.label}: ${cnt((m) => m.capability.groups[g.label] != null)}`);
+}
+const axes = (d.meta.benchGroups || []).map((g) => g.label);
+for (const k of [6, 5, 4, 3]) {
+  console.log(`  ≥${k} 轴可画: ${cnt((m) => axes.filter((a) => m.capability.groups[a] != null).length >= k)}`);
+}
+
+console.log('\n---------- 榜首与样例 ----------');
+console.log('all_capability 前三:', (d.boards.all_capability || []).slice(0, 3).map((b) => `${b.slug.slice(0, 8)}#${b.rank}=${b.value}`).join(' '));
+console.log('all_value 长度:', (d.boards.all_value || []).length);
+const withRadar = ms.find((m) => axes.filter((a) => m.capability.groups[a] != null).length >= 5);
+if (withRadar) console.log('\n五轴以上样例:', JSON.stringify({
+  name: withRadar.displayName, score: withRadar.capability.score,
+  groups: withRadar.capability.groups, domains: withRadar.capability.domains,
+  releaseDate: withRadar.releaseDate,
+}, null, 1));
+
+// 断言
+const fail = [];
+if (!cnt((m) => has(m, 'benchmarks'))) fail.push('benchmarks 全空');
+if (!cnt((m) => has(m, 'groups'))) fail.push('groups 全空');
+if (!cnt((m) => has(m, 'domains'))) fail.push('domains 全空');
+if (!cnt((m) => m.releaseDate)) fail.push('releaseDate 全空');
+if (n < 40) fail.push('模型数 ' + n + ' < 40');
+if (fail.length) { console.error('\n✗ 断言失败: ' + fail.join('; ')); process.exit(1); }
+console.log('\n✓ 全部断言通过');
