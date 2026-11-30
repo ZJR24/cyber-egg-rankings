@@ -9,11 +9,13 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: probe
-        run: node scripts/probe-aa.mjs
+      - name: 跑真实的 sync-aa.mjs（写临时路径，不动仓库里那份产物）
+        run: |
+          cp scripts/sync-aa-test.mjs scripts/sync-aa.mjs
+          node scripts/probe-aa.mjs
