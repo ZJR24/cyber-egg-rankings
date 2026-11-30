@@ -48,7 +48,27 @@ jobs:
         run: |
           node -e "
           const d=require('./data/rankings.json');
-          const n=(d.models||[]).length;
+          const ms=d.models||[];
+          const n=ms.length;
+          const pct=(a,b)=>b?Math.round(a/b*100):0;
+          const has=(m,k)=>Object.keys((m.capability&&m.capability[k])||{}).length>0;
+          const bench=ms.filter(m=>has(m,'benchmarks')).length;
+          const groups=ms.filter(m=>has(m,'groups')).length;
+          const dom=ms.filter(m=>has(m,'domains')).length;
+          const date=ms.filter(m=>m.releaseDate).length;
           console.log('模型数:',n,'| fetchedAt:',d.meta&&d.meta.fetchedAt);
-          if(n<40) { console.error('模型数异常偏少，疑似抓歪'); process.exit(1); }
+          console.log('分项: benchmarks',bench+'/'+n,'· groups',groups+'/'+n,'· domains',dom+'/'+n,'· releaseDate',date+'/'+n);
+          let bad=[];
+          if(n<40) bad.push('模型数异常偏少，疑似抓歪（'+n+' < 40）');
+          // 🔴 2026-11-30（OPS-039）：原来只查条数 ≥ 40 ⇒ 分项全空也照样 success。
+          //    分项是详情页雷达图 / 基准明细 / 发布日期的唯一来源，全空就等于"榜只剩分数和价格"。
+          //    ⚠️ 判据按**比例**，不写死数字：模型数本身每天在动（75 → 81 → 113）。
+          if(!bench) bad.push('能力分项全空（benchmarks 0/'+n+'）—— 源站可能又改了分项字段');
+          else if(pct(bench,n)<50) bad.push('能力分项覆盖偏低（'+bench+'/'+n+' = '+pct(bench,n)+'%），疑似字段部分失效');
+          if(!groups) bad.push('本站分组雷达（groups）全空');
+          if(!dom) bad.push('领域分全空（domains 0/'+n+'）—— 详情页没取到 capabilities');
+          if(!date) bad.push('发布日期全空（releaseDate 0/'+n+'）');
+          if(d.meta&&d.meta.degraded) console.log('⚠️ meta.degraded:',d.meta.degraded);
+          if(bad.length){ console.error('产物自检失败：'); bad.forEach(x=>console.error('  - '+x)); process.exit(1); }
+          console.log('产物自检通过');
           "
