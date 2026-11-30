@@ -1,4 +1,4 @@
-// 临时诊断 v4（用完即删）：确定 scores 新键 ↔ 老扁平字段 的数值映射 + releaseDate / 领域分来源
+// 临时诊断 v5（用完即删）：逐模型精确对表，确定 scores 新键 ↔ 老扁平字段
 import { flightFrom, arraysUnder } from './lib-flight.mjs';
 
 const LB_URL = 'https://artificialanalysis.ai/leaderboards/models';
@@ -13,79 +13,73 @@ const base = ['"initialModels":', '"models":']
   .flatMap((k) => arraysUnder(lb.flight, k))
   .find((a) => a?.[0] && 'modelCreatorName' in a[0]);
 
-// ---------- ① releaseDate 在列表页哪里 ----------
-console.log('=== 列表页 "releases" 数组 ===');
-for (const a of arraysUnder(lb.flight, '"releases":')) {
-  if (!a) continue;
-  console.log(' len', a.length, 'keys', Object.keys(a[0] || {}).join(','));
-  console.log(' sample', JSON.stringify(a[0]).slice(0, 300));
-}
+// ---------- 精确对表：同一个模型（按 name 唯一匹配） ----------
+const byName = new Map();
+for (const r of base) if (r && r.name) byName.set(r.name, r);
 
-// ---------- ② 领域分还在不在 ----------
-const DOMAIN_KEYS = ['engineering', 'financeAndAccounting', 'legal', 'healthcareAndMedical', 'economics', 'strategyAndOps'];
-console.log('\n=== 列表页里这些领域键出现次数 ===');
-for (const k of DOMAIN_KEYS) console.log(`  ${k}: ${(lb.flight.match(new RegExp(k, 'g')) || []).length}`);
-console.log('  顶层 capabilities 对象样本:',
-  JSON.stringify((base.find((r) => r && r.capabilities && Object.keys(r.capabilities).length) || {}).capabilities));
+const FLAT = ['gpqa', 'hle', 'lcr', 'livecodebench', 'scicode', 'mmmuPro', 'terminalBench40', 'terminalBench41',
+  'terminalBench21', 'tau2', 'tauBanking', 'ifbench', 'critpt', 'critptAgenticHard', 'hleDiamond',
+  'frontierCode', 'frontierCode20', 'terminalBenchScience', 'automationBenchPartialScore',
+  'omniscience', 'intelligenceIndex'];
 
-// ---------- ③ 用详情页的 28 行扁平字段，反查 scores 新键的数值对应 ----------
-const pick = base.find((r) => r && r.release && r.release.slug && r.intelligenceIndex != null);
-const d = await grab(`https://artificialanalysis.ai/models/${pick.release.slug}`);
-const flatArr = arraysUnder(d.flight, '"initialModels":').find((a) => a?.[0] && 'gpqa' in a[0]);
-console.log(`\n=== 详情 ${pick.release.slug}：扁平行 ${flatArr ? flatArr.length : 0} 条 ===`);
-
-const bySlug = new Map();
-for (const r of base) {
-  const s = (r && r.release && r.release.slug) || r.id;
-  if (s) bySlug.set(s, r);
-}
-const CAND = {
-  'GPQA Diamond': { flat: 'gpqa', score: ['gpqa-diamond', 'gpqa'] },
-  HLE: { flat: 'hle', score: ['humanitys-last-exam', 'hle-diamond', 'hle'] },
-  LiveCodeBench: { flat: 'lcr', score: ['livecodebench', 'lcr'] },
-  SciCode: { flat: 'scicode', score: ['scicode'] },
-  'MMMU-Pro': { flat: 'mmmuPro', score: ['mmmu-pro', 'mmmuPro'] },
-  'Terminal-Bench': { flat: 'terminalBench40', score: ['terminalbench-4-0', 'terminalbench-hard', 'terminalBench40'] },
-  'τ²-Bench': { flat: 'tau2', score: ['tau2-bench', 'tau2'] },
-  'τ-Banking': { flat: 'tauBanking', score: ['tau3-banking', 'tauBanking'] },
-  IFBench: { flat: 'ifbench', score: ['ifbench'] },
-  CritPT: { flat: 'critpt', score: ['critpt'] },
-};
-
-const rows = [];
-for (const fr of (flatArr || [])) {
-  const sl = fr.slug || (fr.release && fr.release.slug);
-  const lr = bySlug.get(sl);
-  if (lr) rows.push({ flat: fr, score: lr.scores || {} });
-}
-console.log('可对上的行:', rows.length);
-for (const [label, c] of Object.entries(CAND)) {
-  const hits = [];
-  for (const { flat, score } of rows) {
-    const fv = flat[c.flat];
-    if (fv == null) continue;
-    for (const sk of c.score) {
-      const sv = score[sk];
-      if (sv != null) hits.push({ sk, diff: Math.abs(sv - fv), fv, sv });
+for (const slug of ['claude-sonnet-5-5', 'qwen3-5-omni-plus', 'gpt-6-1', 'deepseek-v4-1-flash']) {
+  const d = await grab(`https://artificialanalysis.ai/models/${slug}`);
+  if (d.status !== 200) { console.log(`\n${slug}: HTTP ${d.status}`); continue; }
+  const arr = arraysUnder(d.flight, '"initialModels":').find((a) => a?.[0] && 'gpqa' in a[0]);
+  if (!arr) { console.log(`\n${slug}: 详情没有扁平行`); continue; }
+  let compared = 0;
+  const hits = new Map();   // "<flat> == <score>" -> count
+  for (const fr of arr) {
+    const lr = byName.get(fr.name);
+    if (!lr || !lr.scores) continue;
+    compared++;
+    for (const f of FLAT) {
+      const fv = fr[f];
+      if (fv == null || typeof fv !== 'number') continue;
+      for (const [sk, sv] of Object.entries(lr.scores)) {
+        if (sv == null) continue;
+        if (Math.abs(sv - fv) < 5e-9) hits.set(`${f} == ${sk}`, (hits.get(`${f} == ${sk}`) || 0) + 1);
+      }
     }
   }
-  if (!hits.length) { console.log(`  ${label}: 无对照样本`); continue; }
-  const per = new Map();
-  for (const h of hits) {
-    const cur = per.get(h.sk) || { n: 0, maxDiff: 0 };
-    cur.n++; cur.maxDiff = Math.max(cur.maxDiff, h.diff);
-    per.set(h.sk, cur);
-  }
-  console.log(`  ${label}（扁平 ${c.flat}）→ ` + [...per.entries()]
-    .map(([k, v]) => `${k}: n=${v.n} maxDiff=${v.maxDiff.toExponential(2)}`).join(' | '));
+  console.log(`\n=== ${slug}：对上 ${compared} 个模型 ===`);
+  [...hits.entries()].sort((a, b) => b[1] - a[1]).slice(0, 24)
+    .forEach(([k, n]) => console.log(`  ${k}  ×${n}`));
+  // 特别核对 lcr vs livecodebench
+  const sample = arr.find((x) => x.lcr != null && x.livecodebench != null);
+  if (sample) console.log('  lcr≠livecodebench 样本:', sample.name, sample.lcr, sample.livecodebench);
+  else console.log('  没有 lcr 与 livecodebench 同时非空的样本');
 }
 
-// ---------- ④ 有分模型的 scores 键并集 vs 覆盖 ----------
-const scored = base.filter((r) => r && r.intelligenceIndex != null);
-console.log('\n=== 128 个有分模型：每个模型 scores 里非空键数分布 ===');
-const dist = new Map();
-for (const r of scored) {
-  const n = Object.values(r.scores || {}).filter((v) => v != null).length;
-  dist.set(n, (dist.get(n) || 0) + 1);
+// ---------- releaseDate 覆盖度 ----------
+const rels = arraysUnder(lb.flight, '"releases":').find((a) => a?.[0] && 'releaseDate' in a[0]) || [];
+const relMap = new Map();
+for (const r of rels) if (r && r.slug) relMap.set(r.slug, r);
+let hit = 0; const miss = [];
+for (const r of base) {
+  const s = (r && r.release && r.release.slug) || r.id;
+  const it = relMap.get(s);
+  if (it && it.releaseDate) hit++; else if (r && r.intelligenceIndex != null) miss.push(s);
 }
-console.log([...dist.entries()].sort((a, b) => a[0] - b[0]).map(([k, v]) => `${k}个键:${v}行`).join('  '));
+console.log(`\n=== releaseDate：列表 ${base.length} 行，releases 表 ${rels.length} 条，命中 ${hit} ===`);
+console.log('  有分但缺 releaseDate 的（前 10）:', miss.slice(0, 10).join(', ') || '（无）');
+
+// ---------- 领域分还在不在 ----------
+const DOM = ['engineering', 'financeAndAccounting', 'legal', 'healthcareAndMedical', 'economics', 'strategyAndOps'];
+const d2 = await grab('https://artificialanalysis.ai/models/claude-sonnet-5-5');
+for (const k of DOM) {
+  const re = new RegExp(`"${k}"\\s*:\\s*(-?[0-9.]+)`, 'g');
+  const m = [...d2.flight.matchAll(re)];
+  console.log(`  领域 ${k} 带数值出现 ${m.length} 次${m[0] ? '，例 ' + m[0][0] : ''}`);
+}
+const capObjs = [...d2.flight.matchAll(/"capabilities"\s*:\s*(\{[^}]{0,200})/g)].slice(0, 3);
+console.log('  详情里 capabilities 对象样本:', capObjs.map((m) => m[1]).join(' | '));
+
+// ---------- 每任务成本 ----------
+const arr2 = arraysUnder(d2.flight, '"initialModels":').find((a) => a?.[0] && 'gpqa' in a[0]);
+console.log('\n=== 每任务成本 ===');
+console.log('  扁平行有 intelligenceIndexCostPerTask：', arr2.filter((x) => x.intelligenceIndexCostPerTask != null).length, '/', arr2.length);
+for (const e of arraysUnder(d2.flight, '"evaluations":').slice(0, 1)) {
+  console.log('  evaluations 样本:', JSON.stringify(e && e[0]));
+}
+console.log('  列表行有 intelligenceIndexCostPerTask：', base.filter((x) => x && x.intelligenceIndexCostPerTask != null).length, '/', base.length);
