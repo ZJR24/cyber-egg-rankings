@@ -418,8 +418,9 @@ async function main() {
     + ` ⇒ ${inlineBench ? '列表页可取分项' : '必须抓详情页'}`);
 
   // releaseDate 表：列表页 `"releases":`（按 release.slug 取）。抓不到就空表，不影响主流程。
+  // ⚠️ 键名就是带引号的 `"releases":`（arraysUnder 按源码原文匹配），别写成 `releases`。
   const releaseDates = new Map();
-  for (const rel of ['"releases":'].flatMap((k) => arraysUnder(lbFlight, k))) {
+  for (const rel of arraysUnder(lbFlight, '"releases":')) {
     if (!Array.isArray(rel)) continue;
     for (const it of rel) {
       if (it && it.slug && it.releaseDate && !releaseDates.has(it.slug)) releaseDates.set(it.slug, it.releaseDate);
