@@ -6,7 +6,7 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-11-30T02:51:04.943Z",
+    "fetchedAt": "2026-11-30T06:46:20.022Z",
     "fx": {
       "usdCny": 6.6544,
       "rateDate": "2026-11-27",
@@ -112,7 +112,21 @@
       "all": 56,
       "domestic": 16,
       "overseas": 40,
-      "withCostPerTask": 112
+      "withCostPerTask": 112,
+      "withBenchmarks": 81,
+      "withDomains": 44,
+      "withReleaseDate": 81
+    },
+    "completeness": {
+      "models": 81,
+      "benchmarks": 81,
+      "domains": 44,
+      "groups": 81,
+      "releaseDates": 81,
+      "benchmarkPct": 100,
+      "domainPct": 54,
+      "groupPct": 100,
+      "releaseDatePct": 100
     },
     "degraded": null
   },
@@ -128,12 +142,26 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-30",
       "capability": {
         "score": 13.72,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.8636,
+          "HLE": 0.3406,
+          "SciCode": 0.4549,
+          "MMMU-Pro": 0.7919,
+          "Terminal-Bench": 0,
+          "τ-Banking": 0.2515,
+          "CritPT": 0.0457
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4549,
+          "数学推理": 0.6021,
+          "Agent 任务": 0.1258,
+          "多模态": 0.7919,
+          "自我批判": 0.0457
+        }
       },
       "price": {
         "input": 0.3,
@@ -162,12 +190,26 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-07-21",
       "capability": {
         "score": 11.66,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.8384,
+          "HLE": 0.1881,
+          "SciCode": 0.4132,
+          "MMMU-Pro": 0.7902,
+          "Terminal-Bench": 0.0101,
+          "τ-Banking": 0.1753,
+          "CritPT": 0
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4132,
+          "数学推理": 0.5132,
+          "Agent 任务": 0.0927,
+          "多模态": 0.7902,
+          "自我批判": 0
+        }
       },
       "price": {
         "input": 0.3,
@@ -198,12 +240,31 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-18",
       "capability": {
         "score": 28.52,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4648,
+          "SciCode": 0.5891,
+          "MMMU-Pro": 0.7636,
+          "Terminal-Bench": 0.3333,
+          "CritPT": 0.2086
+        },
+        "domains": {
+          "工程": 36.98,
+          "金融会计": 40.53,
+          "法律": 38.62,
+          "医疗健康": 39.91,
+          "经济": 38.56,
+          "战略运营": 44.24
+        },
+        "groups": {
+          "编程": 0.5891,
+          "数学推理": 0.4648,
+          "Agent 任务": 0.3333,
+          "多模态": 0.7636,
+          "自我批判": 0.2086
+        }
       },
       "price": {
         "input": 1,
@@ -232,12 +293,23 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-18",
       "capability": {
         "score": 44.08,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.3283
+        },
+        "domains": {
+          "工程": 51.96,
+          "金融会计": 54.64,
+          "法律": 54.54,
+          "医疗健康": 50.72,
+          "经济": 50.97,
+          "战略运营": 55
+        },
+        "groups": {
+          "Agent 任务": 0.3283
+        }
       },
       "price": {
         "input": 3,
@@ -269,12 +341,22 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1024000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-23",
       "capability": {
         "score": 31.29,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.303
+        },
+        "domains": {
+          "工程": 35.81,
+          "金融会计": 43.26,
+          "法律": 37.79,
+          "经济": 37.3,
+          "战略运营": 49.46
+        },
+        "groups": {
+          "Agent 任务": 0.303
+        }
       },
       "price": {
         "input": 0.28,
@@ -303,12 +385,25 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-28",
       "capability": {
         "score": 58.36,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "MMMU-Pro": 0.8925,
+          "Terminal-Bench": 0.6061
+        },
+        "domains": {
+          "工程": 63.97,
+          "金融会计": 59.61,
+          "法律": 59.46,
+          "医疗健康": 54.8,
+          "经济": 57.51,
+          "战略运营": 57.78
+        },
+        "groups": {
+          "Agent 任务": 0.6061,
+          "多模态": 0.8925
+        }
       },
       "price": {
         "input": 4,
@@ -337,12 +432,33 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-07-15",
       "capability": {
         "score": 12.53,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.8717,
+          "HLE": 0.3188,
+          "SciCode": 0.4699,
+          "MMMU-Pro": 0.7347,
+          "Terminal-Bench": 0.0101,
+          "τ-Banking": 0.2907,
+          "CritPT": 0.0543
+        },
+        "domains": {
+          "工程": 22,
+          "金融会计": 23.22,
+          "法律": 23.11,
+          "医疗健康": 17.57,
+          "经济": 24.71,
+          "战略运营": 18.94
+        },
+        "groups": {
+          "编程": 0.4699,
+          "数学推理": 0.5953,
+          "Agent 任务": 0.1504,
+          "多模态": 0.7347,
+          "自我批判": 0.0543
+        }
       },
       "price": {
         "input": 1,
@@ -373,12 +489,31 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-21",
       "capability": {
         "score": 26.83,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.3508,
+          "SciCode": 0.5127,
+          "MMMU-Pro": 0.7306,
+          "Terminal-Bench": 0.2273,
+          "CritPT": 0.12
+        },
+        "domains": {
+          "工程": 31.06,
+          "金融会计": 36.93,
+          "法律": 33.8,
+          "医疗健康": 35.05,
+          "经济": 32.15,
+          "战略运营": 45.72
+        },
+        "groups": {
+          "编程": 0.5127,
+          "数学推理": 0.3508,
+          "Agent 任务": 0.2273,
+          "多模态": 0.7306,
+          "自我批判": 0.12
+        }
       },
       "price": {
         "input": 0.14,
@@ -407,12 +542,24 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 512000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-06",
       "capability": {
         "score": 14.16,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.8909,
+          "HLE": 0.2984,
+          "SciCode": 0.4803,
+          "Terminal-Bench": 0,
+          "τ-Banking": 0.233,
+          "CritPT": 0.0629
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4803,
+          "数学推理": 0.5947,
+          "Agent 任务": 0.1165,
+          "自我批判": 0.0629
+        }
       },
       "price": {
         "input": 0.3,
@@ -441,12 +588,16 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-07",
       "capability": {
         "score": 23.08,
-        "benchmarks": {},
+        "benchmarks": {
+          "Terminal-Bench": 0.2879
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0.2879
+        }
       },
       "price": {
         "input": 0.11,
@@ -477,12 +628,31 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-26",
       "capability": {
         "score": 27.74,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.9121,
+          "HLE": 0.3985,
+          "SciCode": 0.5162,
+          "Terminal-Bench": 0.3283,
+          "τ-Banking": 0.4722,
+          "CritPT": 0.1543
+        },
+        "domains": {
+          "工程": 34.42,
+          "金融会计": 38.78,
+          "法律": 34.79,
+          "医疗健康": 36.59,
+          "经济": 35.27,
+          "战略运营": 44.5
+        },
+        "groups": {
+          "编程": 0.5162,
+          "数学推理": 0.6553,
+          "Agent 任务": 0.4002,
+          "自我批判": 0.1543
+        }
       },
       "price": {
         "input": 0.15,
@@ -511,12 +681,27 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-06-09",
       "capability": {
         "score": 3.37,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.7566,
+          "HLE": 0.1108,
+          "SciCode": 0.3877,
+          "Terminal-Bench": 0.0051,
+          "τ²-Bench": 0.3743,
+          "τ-Banking": 0.0639,
+          "IFBench": 0.5755,
+          "CritPT": 0.0029
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.3877,
+          "数学推理": 0.4337,
+          "Agent 任务": 0.1478,
+          "指令遵循": 0.5755,
+          "自我批判": 0.0029
+        }
       },
       "price": {
         "input": 0,
@@ -545,12 +730,31 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 500000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-21",
       "capability": {
         "score": 31.13,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.3916,
+          "SciCode": 0.5486,
+          "MMMU-Pro": 0.7815,
+          "Terminal-Bench": 0.1616,
+          "CritPT": 0.1343
+        },
+        "domains": {
+          "工程": 37.69,
+          "金融会计": 45.3,
+          "法律": 44.4,
+          "医疗健康": 42.9,
+          "经济": 41.31,
+          "战略运营": 49.26
+        },
+        "groups": {
+          "编程": 0.5486,
+          "数学推理": 0.3916,
+          "Agent 任务": 0.1616,
+          "多模态": 0.7815,
+          "自我批判": 0.1343
+        }
       },
       "price": {
         "input": 2,
@@ -581,12 +785,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-21",
       "capability": {
         "score": 29.94,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4935,
+          "SciCode": 0.6088,
+          "Terminal-Bench": 0.3485,
+          "CritPT": 0.2657
+        },
+        "domains": {
+          "工程": 34.31,
+          "金融会计": 38.93,
+          "法律": 34.97,
+          "医疗健康": 35.78,
+          "经济": 36.06,
+          "战略运营": 46.87
+        },
+        "groups": {
+          "编程": 0.6088,
+          "数学推理": 0.4935,
+          "Agent 任务": 0.3485,
+          "自我批判": 0.2657
+        }
       },
       "price": {
         "input": 0.435,
@@ -615,12 +836,22 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-28",
       "capability": {
         "score": 41.48,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.4583,
+          "SciCode": 0.537,
+          "Terminal-Bench": 0.4394,
+          "CritPT": 0.2457
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.537,
+          "数学推理": 0.4583,
+          "Agent 任务": 0.4394,
+          "自我批判": 0.2457
+        }
       },
       "price": {
         "input": 2,
@@ -649,12 +880,29 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 500000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-21",
       "capability": {
         "score": 35.18,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4231,
+          "SciCode": 0.5775,
+          "Terminal-Bench": 0.2475,
+          "CritPT": 0.18
+        },
+        "domains": {
+          "工程": 41.65,
+          "金融会计": 50.62,
+          "法律": 46.62,
+          "医疗健康": 46.36,
+          "经济": 45.54,
+          "战略运营": 53.15
+        },
+        "groups": {
+          "编程": 0.5775,
+          "数学推理": 0.4231,
+          "Agent 任务": 0.2475,
+          "自我批判": 0.18
+        }
       },
       "price": {
         "input": 2,
@@ -685,12 +933,36 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-06-01",
       "capability": {
         "score": 19.05,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.9293,
+          "HLE": 0.3897,
+          "SciCode": 0.4711,
+          "MMMU-Pro": 0.7855,
+          "Terminal-Bench": 0.0202,
+          "τ²-Bench": 0.8889,
+          "τ-Banking": 0.1526,
+          "IFBench": 0.8286,
+          "CritPT": 0.0371
+        },
+        "domains": {
+          "工程": 26.33,
+          "金融会计": 25.09,
+          "法律": 23.51,
+          "医疗健康": 21.67,
+          "经济": 27.43,
+          "战略运营": 27.88
+        },
+        "groups": {
+          "编程": 0.4711,
+          "数学推理": 0.6595,
+          "Agent 任务": 0.3539,
+          "指令遵循": 0.8286,
+          "多模态": 0.7855,
+          "自我批判": 0.0371
+        }
       },
       "price": {
         "input": 0.3,
@@ -719,12 +991,24 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-29",
       "capability": {
         "score": 23.08,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.2323,
+          "CritPT": 0.1114
+        },
+        "domains": {
+          "工程": 30.82,
+          "金融会计": 34.6,
+          "法律": 31.27,
+          "经济": 32.12,
+          "战略运营": 38.97
+        },
+        "groups": {
+          "Agent 任务": 0.2323,
+          "自我批判": 0.1114
+        }
       },
       "price": {
         "input": 0.7,
@@ -753,12 +1037,24 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-11",
       "capability": {
         "score": 5.53,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.7434,
+          "HLE": 0.1057,
+          "SciCode": 0.3206,
+          "Terminal-Bench": 0.0051,
+          "τ-Banking": 0.0887,
+          "CritPT": 0
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.3206,
+          "数学推理": 0.4245,
+          "Agent 任务": 0.0469,
+          "自我批判": 0
+        }
       },
       "price": {
         "input": 0.06,
@@ -787,12 +1083,18 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 128000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-27",
       "capability": {
         "score": 1.71,
-        "benchmarks": {},
+        "benchmarks": {
+          "MMMU-Pro": 0.4746,
+          "Terminal-Bench": 0
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0,
+          "多模态": 0.4746
+        }
       },
       "price": {
         "input": 0.1,
@@ -821,12 +1123,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 192000,
-      "releaseDate": null,
+      "releaseDate": "2026-05-20",
       "capability": {
         "score": 6.24,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.7606,
+          "HLE": 0.1196,
+          "SciCode": 0.3854,
+          "MMMU-Pro": 0.6324,
+          "Terminal-Bench": 0.0051,
+          "τ²-Bench": 0.807,
+          "τ-Banking": 0.0598,
+          "IFBench": 0.7395,
+          "CritPT": 0.0029
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.3854,
+          "数学推理": 0.4401,
+          "Agent 任务": 0.2906,
+          "指令遵循": 0.7395,
+          "多模态": 0.6324,
+          "自我批判": 0.0029
+        }
       },
       "price": {
         "input": 0,
@@ -855,12 +1174,31 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-22",
       "capability": {
         "score": 59.12,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.6135,
+          "SciCode": 0.669,
+          "MMMU-Pro": 0.8769,
+          "Terminal-Bench": 0.596,
+          "CritPT": 0.3171
+        },
+        "domains": {
+          "工程": 65.27,
+          "金融会计": 59.4,
+          "法律": 58.04,
+          "医疗健康": 57.92,
+          "经济": 60.33,
+          "战略运营": 61.44
+        },
+        "groups": {
+          "编程": 0.669,
+          "数学推理": 0.6135,
+          "Agent 任务": 0.596,
+          "多模态": 0.8769,
+          "自我批判": 0.3171
+        }
       },
       "price": {
         "input": 4,
@@ -889,12 +1227,32 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-10-15",
       "capability": {
         "score": 24.88,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.8899,
+          "HLE": 0.4388,
+          "SciCode": 0.5845,
+          "MMMU-Pro": 0.8092,
+          "Terminal-Bench": 0.0808,
+          "CritPT": 0.1486
+        },
+        "domains": {
+          "工程": 35.1,
+          "金融会计": 42.04,
+          "法律": 39.57,
+          "医疗健康": 39.1,
+          "经济": 39.56,
+          "战略运营": 43.39
+        },
+        "groups": {
+          "编程": 0.5845,
+          "数学推理": 0.6643,
+          "Agent 任务": 0.0808,
+          "多模态": 0.8092,
+          "自我批判": 0.1486
+        }
       },
       "price": {
         "input": 1.25,
@@ -923,12 +1281,18 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-10-12",
       "capability": {
         "score": 40.53,
-        "benchmarks": {},
+        "benchmarks": {
+          "MMMU-Pro": 0.8382,
+          "Terminal-Bench": 0.3838
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0.3838,
+          "多模态": 0.8382
+        }
       },
       "price": {
         "input": 4,
@@ -957,12 +1321,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-03-16",
       "capability": {
         "score": 4.3,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.7687,
+          "HLE": 0.0987,
+          "SciCode": 0.3877,
+          "MMMU-Pro": 0.5682,
+          "Terminal-Bench": 0,
+          "τ²-Bench": 0.4123,
+          "τ-Banking": 0.0495,
+          "IFBench": 0.4816,
+          "CritPT": 0.0029
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.3877,
+          "数学推理": 0.4337,
+          "Agent 任务": 0.1539,
+          "指令遵循": 0.4816,
+          "多模态": 0.5682,
+          "自我批判": 0.0029
+        }
       },
       "price": {
         "input": 0.15,
@@ -991,12 +1372,22 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-07",
       "capability": {
         "score": 34.59,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.4268,
+          "SciCode": 0.5174,
+          "Terminal-Bench": 0.2929,
+          "CritPT": 0.2257
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.5174,
+          "数学推理": 0.4268,
+          "Agent 任务": 0.2929,
+          "自我批判": 0.2257
+        }
       },
       "price": {
         "input": 0.1,
@@ -1025,12 +1416,22 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-07",
       "capability": {
         "score": 18.62,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.2702,
+          "SciCode": 0.4919,
+          "Terminal-Bench": 0.1263,
+          "CritPT": 0.0914
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4919,
+          "数学推理": 0.2702,
+          "Agent 任务": 0.1263,
+          "自我批判": 0.0914
+        }
       },
       "price": {
         "input": 0.1,
@@ -1059,12 +1460,24 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-22",
       "capability": {
         "score": 34.75,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.4833,
+          "SciCode": 0.5856,
+          "MMMU-Pro": 0.8468,
+          "Terminal-Bench": 0.3131,
+          "CritPT": 0.1771
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.5856,
+          "数学推理": 0.4833,
+          "Agent 任务": 0.3131,
+          "多模态": 0.8468,
+          "自我批判": 0.1771
+        }
       },
       "price": {
         "input": 4,
@@ -1093,12 +1506,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-10-22",
       "capability": {
         "score": 29.65,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4347,
+          "SciCode": 0.5683,
+          "Terminal-Bench": 0.3283,
+          "CritPT": 0.26
+        },
+        "domains": {
+          "工程": 35.51,
+          "金融会计": 42.58,
+          "法律": 35.52,
+          "医疗健康": 38.32,
+          "经济": 36.48,
+          "战略运营": 47.58
+        },
+        "groups": {
+          "编程": 0.5683,
+          "数学推理": 0.4347,
+          "Agent 任务": 0.3283,
+          "自我批判": 0.26
+        }
       },
       "price": {
         "input": 0.3,
@@ -1127,12 +1557,26 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 131072,
-      "releaseDate": null,
+      "releaseDate": "2026-08-10",
       "capability": {
         "score": 6.31,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.8354,
+          "HLE": 0.2196,
+          "SciCode": 0.4491,
+          "MMMU-Pro": 0.7434,
+          "Terminal-Bench": 0.0051,
+          "τ-Banking": 0.2351,
+          "CritPT": 0.0257
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4491,
+          "数学推理": 0.5275,
+          "Agent 任务": 0.1201,
+          "多模态": 0.7434,
+          "自我批判": 0.0257
+        }
       },
       "price": {
         "input": 0.3,
@@ -1161,12 +1605,29 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-09",
       "capability": {
         "score": 64.77,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.7428,
+          "SciCode": 0.6771,
+          "Terminal-Bench": 0.596,
+          "CritPT": 0.3543
+        },
+        "domains": {
+          "工程": 72.79,
+          "金融会计": 64.75,
+          "法律": 63.3,
+          "医疗健康": 65.42,
+          "经济": 66.52,
+          "战略运营": 67.35
+        },
+        "groups": {
+          "编程": 0.6771,
+          "数学推理": 0.7428,
+          "Agent 任务": 0.596,
+          "自我批判": 0.3543
+        }
       },
       "price": {
         "input": 8,
@@ -1195,12 +1656,29 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 500000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-21",
       "capability": {
         "score": 35.37,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4314,
+          "SciCode": 0.5741,
+          "Terminal-Bench": 0.2576,
+          "CritPT": 0.1771
+        },
+        "domains": {
+          "工程": 41.67,
+          "金融会计": 51.69,
+          "法律": 47.2,
+          "医疗健康": 46.6,
+          "经济": 45.69,
+          "战略运营": 54.83
+        },
+        "groups": {
+          "编程": 0.5741,
+          "数学推理": 0.4314,
+          "Agent 任务": 0.2576,
+          "自我批判": 0.1771
+        }
       },
       "price": {
         "input": 2,
@@ -1229,12 +1707,34 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 262144,
-      "releaseDate": null,
+      "releaseDate": "2026-06-04",
       "capability": {
         "score": 11.76,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.8667,
+          "HLE": 0.2841,
+          "SciCode": 0.4028,
+          "Terminal-Bench": 0.0051,
+          "τ²-Bench": 0.8333,
+          "τ-Banking": 0.1423,
+          "IFBench": 0.8136,
+          "CritPT": 0.0314
+        },
+        "domains": {
+          "工程": 22.85,
+          "金融会计": 24.2,
+          "法律": 22.64,
+          "医疗健康": 18.02,
+          "经济": 24.08,
+          "战略运营": 15.3
+        },
+        "groups": {
+          "编程": 0.4028,
+          "数学推理": 0.5754,
+          "Agent 任务": 0.3269,
+          "指令遵循": 0.8136,
+          "自我批判": 0.0314
+        }
       },
       "price": {
         "input": 0.55,
@@ -1265,12 +1765,31 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-23",
       "capability": {
         "score": 46.55,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.5246,
+          "SciCode": 0.6076,
+          "MMMU-Pro": 0.8387,
+          "Terminal-Bench": 0.6717,
+          "CritPT": 0.2457
+        },
+        "domains": {
+          "工程": 50.97,
+          "金融会计": 53.34,
+          "法律": 49.23,
+          "医疗健康": 51.62,
+          "经济": 49.94,
+          "战略运营": 57.62
+        },
+        "groups": {
+          "编程": 0.6076,
+          "数学推理": 0.5246,
+          "Agent 任务": 0.6717,
+          "多模态": 0.8387,
+          "自我批判": 0.2457
+        }
       },
       "price": {
         "input": 2,
@@ -1299,12 +1818,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-10-16",
       "capability": {
         "score": 17.66,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.3466,
+          "SciCode": 0.485,
+          "Terminal-Bench": 0.0303,
+          "CritPT": 0.1314
+        },
+        "domains": {
+          "工程": 25.19,
+          "金融会计": 30.24,
+          "法律": 28.14,
+          "医疗健康": 30.68,
+          "经济": 27.15,
+          "战略运营": 34.49
+        },
+        "groups": {
+          "编程": 0.485,
+          "数学推理": 0.3466,
+          "Agent 任务": 0.0303,
+          "自我批判": 0.1314
+        }
       },
       "price": {
         "input": 0.4,
@@ -1333,12 +1869,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-04-02",
       "capability": {
         "score": 3.97,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.7919,
+          "HLE": 0.1932,
+          "SciCode": 0.4005,
+          "MMMU-Pro": 0.6925,
+          "Terminal-Bench": 0,
+          "τ²-Bench": 0.4357,
+          "τ-Banking": 0.1196,
+          "IFBench": 0.7245,
+          "CritPT": 0
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4005,
+          "数学推理": 0.4926,
+          "Agent 任务": 0.1851,
+          "指令遵循": 0.7245,
+          "多模态": 0.6925,
+          "自我批判": 0
+        }
       },
       "price": {
         "input": 0.095,
@@ -1367,12 +1920,24 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-22",
       "capability": {
         "score": 27.86,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.3851,
+          "SciCode": 0.5463,
+          "MMMU-Pro": 0.7965,
+          "Terminal-Bench": 0.1263,
+          "CritPT": 0.1943
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.5463,
+          "数学推理": 0.3851,
+          "Agent 任务": 0.1263,
+          "多模态": 0.7965,
+          "自我批判": 0.1943
+        }
       },
       "price": {
         "input": 0.1,
@@ -1401,12 +1966,25 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-17",
       "capability": {
         "score": 62.19,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "MMMU-Pro": 0.8948,
+          "Terminal-Bench": 0.6414
+        },
+        "domains": {
+          "工程": 66.65,
+          "金融会计": 60.9,
+          "法律": 58.75,
+          "医疗健康": 57.01,
+          "经济": 61.08,
+          "战略运营": 63.28
+        },
+        "groups": {
+          "Agent 任务": 0.6414,
+          "多模态": 0.8948
+        }
       },
       "price": {
         "input": 8,
@@ -1435,12 +2013,16 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-11-09",
       "capability": {
         "score": 34.17,
-        "benchmarks": {},
+        "benchmarks": {
+          "Terminal-Bench": 0.3535
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0.3535
+        }
       },
       "price": {
         "input": 0.1,
@@ -1469,12 +2051,23 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-18",
       "capability": {
         "score": 61.55,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.6364
+        },
+        "domains": {
+          "工程": 66.95,
+          "金融会计": 65.05,
+          "法律": 63.76,
+          "医疗健康": 60.11,
+          "经济": 61.93,
+          "战略运营": 63.77
+        },
+        "groups": {
+          "Agent 任务": 0.6364
+        }
       },
       "price": {
         "input": 3,
@@ -1503,12 +2096,22 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-07",
       "capability": {
         "score": 36.54,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.4439,
+          "SciCode": 0.5498,
+          "Terminal-Bench": 0.3283,
+          "CritPT": 0.1886
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.5498,
+          "数学推理": 0.4439,
+          "Agent 任务": 0.3283,
+          "自我批判": 0.1886
+        }
       },
       "price": {
         "input": 0.1,
@@ -1540,12 +2143,26 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-14",
       "capability": {
         "score": 15.69,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.8455,
+          "HLE": 0.1404,
+          "SciCode": 0.4005,
+          "MMMU-Pro": 0.7376,
+          "Terminal-Bench": 0.0253,
+          "τ-Banking": 0.3216,
+          "CritPT": 0
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4005,
+          "数学推理": 0.4929,
+          "Agent 任务": 0.1734,
+          "多模态": 0.7376,
+          "自我批判": 0
+        }
       },
       "price": {
         "input": 0.5,
@@ -1576,12 +2193,30 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-13",
       "capability": {
         "score": 23.06,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.9283,
+          "HLE": 0.4101,
+          "SciCode": 0.5104,
+          "Terminal-Bench": 0.1414,
+          "τ-Banking": 0.3959,
+          "CritPT": 0.18
+        },
+        "domains": {
+          "工程": 29.85,
+          "金融会计": 30.39,
+          "法律": 27.52,
+          "经济": 29.31,
+          "战略运营": 41.09
+        },
+        "groups": {
+          "编程": 0.5104,
+          "数学推理": 0.6692,
+          "Agent 任务": 0.2686,
+          "自我批判": 0.18
+        }
       },
       "price": {
         "input": 1.32,
@@ -1610,12 +2245,16 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-12",
       "capability": {
         "score": 26.89,
-        "benchmarks": {},
+        "benchmarks": {
+          "Terminal-Bench": 0.0657
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0.0657
+        }
       },
       "price": {
         "input": 1.5,
@@ -1644,12 +2283,23 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-28",
       "capability": {
         "score": 60.13,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.6515
+        },
+        "domains": {
+          "工程": 65.39,
+          "金融会计": 62.62,
+          "法律": 61.96,
+          "医疗健康": 56.79,
+          "经济": 59.61,
+          "战略运营": 60.94
+        },
+        "groups": {
+          "Agent 任务": 0.6515
+        }
       },
       "price": {
         "input": 4,
@@ -1681,12 +2331,33 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-26",
       "capability": {
         "score": 28.47,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.9232,
+          "HLE": 0.3804,
+          "SciCode": 0.5058,
+          "MMMU-Pro": 0.7861,
+          "Terminal-Bench": 0.2525,
+          "τ-Banking": 0.4536,
+          "CritPT": 0.1114
+        },
+        "domains": {
+          "工程": 32.89,
+          "金融会计": 39,
+          "法律": 35.06,
+          "医疗健康": 36.41,
+          "经济": 36.06,
+          "战略运营": 44.46
+        },
+        "groups": {
+          "编程": 0.5058,
+          "数学推理": 0.6518,
+          "Agent 任务": 0.353,
+          "多模态": 0.7861,
+          "自我批判": 0.1114
+        }
       },
       "price": {
         "input": 0.15,
@@ -1715,12 +2386,23 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-17",
       "capability": {
         "score": 57.26,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.601
+        },
+        "domains": {
+          "工程": 61.16,
+          "金融会计": 57.21,
+          "法律": 55.03,
+          "医疗健康": 53.29,
+          "经济": 57.35,
+          "战略运营": 59.4
+        },
+        "groups": {
+          "Agent 任务": 0.601
+        }
       },
       "price": {
         "input": 2,
@@ -1749,12 +2431,16 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-17",
       "capability": {
         "score": 40.55,
-        "benchmarks": {},
+        "benchmarks": {
+          "Terminal-Bench": 0.3788
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0.3788
+        }
       },
       "price": {
         "input": 2,
@@ -1786,12 +2472,26 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-14",
       "capability": {
         "score": 20.11,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.9051,
+          "HLE": 0.3392,
+          "SciCode": 0.4664,
+          "MMMU-Pro": 0.763,
+          "Terminal-Bench": 0.0556,
+          "τ-Banking": 0.4804,
+          "CritPT": 0.0543
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4664,
+          "数学推理": 0.6221,
+          "Agent 任务": 0.268,
+          "多模态": 0.763,
+          "自我批判": 0.0543
+        }
       },
       "price": {
         "input": 0.5,
@@ -1820,12 +2520,31 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-26",
       "capability": {
         "score": 51.39,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4625,
+          "SciCode": 0.5509,
+          "MMMU-Pro": 0.8468,
+          "Terminal-Bench": 0.5556,
+          "CritPT": 0.28
+        },
+        "domains": {
+          "工程": 54.79,
+          "金融会计": 48.99,
+          "法律": 46.38,
+          "医疗健康": 44.72,
+          "经济": 48.5,
+          "战略运营": 50.02
+        },
+        "groups": {
+          "编程": 0.5509,
+          "数学推理": 0.4625,
+          "Agent 任务": 0.5556,
+          "多模态": 0.8468,
+          "自我批判": 0.28
+        }
       },
       "price": {
         "input": 1,
@@ -1854,12 +2573,29 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-28",
       "capability": {
         "score": 54.73,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.5496,
+          "SciCode": 0.61,
+          "Terminal-Bench": 0.6364,
+          "CritPT": 0.3143
+        },
+        "domains": {
+          "工程": 58.63,
+          "金融会计": 55.76,
+          "法律": 52.17,
+          "医疗健康": 54.22,
+          "经济": 54.06,
+          "战略运营": 58.06
+        },
+        "groups": {
+          "编程": 0.61,
+          "数学推理": 0.5496,
+          "Agent 任务": 0.6364,
+          "自我批判": 0.3143
+        }
       },
       "price": {
         "input": 2,
@@ -1888,12 +2624,24 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-07-15",
       "capability": {
         "score": 11.03,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "MMMU-Pro": 0.6983,
+          "Terminal-Bench": 0.0051
+        },
+        "domains": {
+          "工程": 20.2,
+          "金融会计": 21.88,
+          "法律": 21.69,
+          "经济": 23.85,
+          "战略运营": 17.62
+        },
+        "groups": {
+          "Agent 任务": 0.0051,
+          "多模态": 0.6983
+        }
       },
       "price": {
         "input": 1,
@@ -1922,12 +2670,31 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 524288,
-      "releaseDate": null,
+      "releaseDate": "2026-09-03",
       "capability": {
         "score": 17.79,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.8727,
+          "HLE": 0.3197,
+          "SciCode": 0.4294,
+          "Terminal-Bench": 0.0152,
+          "τ-Banking": 0.3423,
+          "CritPT": 0.0457
+        },
+        "domains": {
+          "工程": 26.58,
+          "金融会计": 32.22,
+          "法律": 28.88,
+          "医疗健康": 29.47,
+          "经济": 30.12,
+          "战略运营": 32.92
+        },
+        "groups": {
+          "编程": 0.4294,
+          "数学推理": 0.5962,
+          "Agent 任务": 0.1787,
+          "自我批判": 0.0457
+        }
       },
       "price": {
         "input": 0,
@@ -1956,12 +2723,22 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-28",
       "capability": {
         "score": 25.6,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.3624,
+          "SciCode": 0.4907,
+          "Terminal-Bench": 0.2071,
+          "CritPT": 0.1143
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4907,
+          "数学推理": 0.3624,
+          "Agent 任务": 0.2071,
+          "自我批判": 0.1143
+        }
       },
       "price": {
         "input": 2,
@@ -1990,12 +2767,24 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-22",
       "capability": {
         "score": 9.67,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.2025,
+          "SciCode": 0.4688,
+          "MMMU-Pro": 0.7595,
+          "Terminal-Bench": 0,
+          "CritPT": 0.0257
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4688,
+          "数学推理": 0.2025,
+          "Agent 任务": 0,
+          "多模态": 0.7595,
+          "自我批判": 0.0257
+        }
       },
       "price": {
         "input": 0.1,
@@ -2026,12 +2815,24 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-17",
       "capability": {
         "score": 28.74,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "MMMU-Pro": 0.7971,
+          "Terminal-Bench": 0.2879
+        },
+        "domains": {
+          "工程": 34.43,
+          "金融会计": 39.47,
+          "法律": 33.9,
+          "经济": 35.34,
+          "战略运营": 48.45
+        },
+        "groups": {
+          "Agent 任务": 0.2879,
+          "多模态": 0.7971
+        }
       },
       "price": {
         "input": 0.3,
@@ -2060,12 +2861,24 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-26",
       "capability": {
         "score": 38.11,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.4022,
+          "SciCode": 0.5162,
+          "MMMU-Pro": 0.8277,
+          "Terminal-Bench": 0.3232,
+          "CritPT": 0.2143
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.5162,
+          "数学推理": 0.4022,
+          "Agent 任务": 0.3232,
+          "多模态": 0.8277,
+          "自我批判": 0.2143
+        }
       },
       "price": {
         "input": 1,
@@ -2094,12 +2907,16 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 262144,
-      "releaseDate": null,
+      "releaseDate": "2026-10-27",
       "capability": {
         "score": 5.99,
-        "benchmarks": {},
+        "benchmarks": {
+          "Terminal-Bench": 0
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0
+        }
       },
       "price": {
         "input": 0.08,
@@ -2128,12 +2945,24 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-26",
       "capability": {
         "score": 29.42,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.3582,
+          "SciCode": 0.5243,
+          "MMMU-Pro": 0.8249,
+          "Terminal-Bench": 0.1515,
+          "CritPT": 0.1514
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.5243,
+          "数学推理": 0.3582,
+          "Agent 任务": 0.1515,
+          "多模态": 0.8249,
+          "自我批判": 0.1514
+        }
       },
       "price": {
         "input": 1,
@@ -2164,12 +2993,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-18",
       "capability": {
         "score": 23.11,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.3656,
+          "SciCode": 0.4201,
+          "Terminal-Bench": 0.3485,
+          "CritPT": 0.1457
+        },
+        "domains": {
+          "工程": 28.35,
+          "金融会计": 31.19,
+          "法律": 27.65,
+          "医疗健康": 31,
+          "经济": 28.64,
+          "战略运营": 37.96
+        },
+        "groups": {
+          "编程": 0.4201,
+          "数学推理": 0.3656,
+          "Agent 任务": 0.3485,
+          "自我批判": 0.1457
+        }
       },
       "price": {
         "input": 1.4,
@@ -2198,12 +3044,25 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-17",
       "capability": {
         "score": 45.65,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "MMMU-Pro": 0.8509,
+          "Terminal-Bench": 0.5101
+        },
+        "domains": {
+          "工程": 50.55,
+          "金融会计": 45.09,
+          "法律": 45.62,
+          "医疗健康": 41.91,
+          "经济": 43.56,
+          "战略运营": 48.59
+        },
+        "groups": {
+          "Agent 任务": 0.5101,
+          "多模态": 0.8509
+        }
       },
       "price": {
         "input": 8,
@@ -2232,12 +3091,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-04-02",
       "capability": {
         "score": 4.38,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.8566,
+          "HLE": 0.2363,
+          "SciCode": 0.4549,
+          "MMMU-Pro": 0.7341,
+          "Terminal-Bench": 0,
+          "τ²-Bench": 0.5994,
+          "τ-Banking": 0.1485,
+          "IFBench": 0.7558,
+          "CritPT": 0.0143
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4549,
+          "数学推理": 0.5464,
+          "Agent 任务": 0.2493,
+          "指令遵循": 0.7558,
+          "多模态": 0.7341,
+          "自我批判": 0.0143
+        }
       },
       "price": {
         "input": 0,
@@ -2268,12 +3144,31 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-18",
       "capability": {
         "score": 31.55,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "GPQA Diamond": 0.9172,
+          "HLE": 0.4226,
+          "SciCode": 0.5903,
+          "Terminal-Bench": 0.4192,
+          "τ-Banking": 0.5031,
+          "CritPT": 0.1914
+        },
+        "domains": {
+          "工程": 37.51,
+          "金融会计": 42.13,
+          "法律": 35.81,
+          "医疗健康": 39.34,
+          "经济": 37.31,
+          "战略运营": 47.4
+        },
+        "groups": {
+          "编程": 0.5903,
+          "数学推理": 0.6699,
+          "Agent 任务": 0.4612,
+          "自我批判": 0.1914
+        }
       },
       "price": {
         "input": 1.4,
@@ -2302,12 +3197,28 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-09",
       "capability": {
         "score": 53.89,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.5973,
+          "SciCode": 0.5775,
+          "Terminal-Bench": 0.5455,
+          "CritPT": 0.2943
+        },
+        "domains": {
+          "工程": 61.54,
+          "金融会计": 58.3,
+          "法律": 57.11,
+          "经济": 58.43,
+          "战略运营": 61.23
+        },
+        "groups": {
+          "编程": 0.5775,
+          "数学推理": 0.5973,
+          "Agent 任务": 0.5455,
+          "自我批判": 0.2943
+        }
       },
       "price": {
         "input": 8,
@@ -2338,12 +3249,23 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-11-03",
       "capability": {
         "score": 34.57,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.3737
+        },
+        "domains": {
+          "工程": 41.11,
+          "金融会计": 38.04,
+          "法律": 35.35,
+          "医疗健康": 42.9,
+          "经济": 38.35,
+          "战略运营": 48.73
+        },
+        "groups": {
+          "Agent 任务": 0.3737
+        }
       },
       "price": {
         "input": 0.834,
@@ -2372,12 +3294,29 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-30",
       "capability": {
         "score": 50.51,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.5709,
+          "SciCode": 0.6181,
+          "Terminal-Bench": 0.5707,
+          "CritPT": 0.2714
+        },
+        "domains": {
+          "工程": 57.38,
+          "金融会计": 55.92,
+          "法律": 54.58,
+          "医疗健康": 51.28,
+          "经济": 52.58,
+          "战略运营": 57.2
+        },
+        "groups": {
+          "编程": 0.6181,
+          "数学推理": 0.5709,
+          "Agent 任务": 0.5707,
+          "自我批判": 0.2714
+        }
       },
       "price": {
         "input": 4,
@@ -2408,12 +3347,31 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-19",
       "capability": {
         "score": 29.06,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4796,
+          "SciCode": 0.5336,
+          "MMMU-Pro": 0.7913,
+          "Terminal-Bench": 0.2576,
+          "CritPT": 0.2229
+        },
+        "domains": {
+          "工程": 34.28,
+          "金融会计": 39.14,
+          "法律": 33,
+          "医疗健康": 36.76,
+          "经济": 37.44,
+          "战略运营": 50.79
+        },
+        "groups": {
+          "编程": 0.5336,
+          "数学推理": 0.4796,
+          "Agent 任务": 0.2576,
+          "多模态": 0.7913,
+          "自我批判": 0.2229
+        }
       },
       "price": {
         "input": 0.15,
@@ -2442,12 +3400,24 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-07",
       "capability": {
         "score": 24.08,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.3716,
+          "SciCode": 0.5602,
+          "MMMU-Pro": 0.7844,
+          "Terminal-Bench": 0.101,
+          "CritPT": 0.1514
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.5602,
+          "数学推理": 0.3716,
+          "Agent 任务": 0.101,
+          "多模态": 0.7844,
+          "自我批判": 0.1514
+        }
       },
       "price": {
         "input": 0.1,
@@ -2476,12 +3446,16 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1024000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-20",
       "capability": {
         "score": 20.13,
-        "benchmarks": {},
+        "benchmarks": {
+          "Terminal-Bench": 0.0556
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0.0556
+        }
       },
       "price": {
         "input": 0.15,
@@ -2510,12 +3484,23 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-12",
       "capability": {
         "score": 54.07,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.5354
+        },
+        "domains": {
+          "工程": 60.22,
+          "金融会计": 58.05,
+          "法律": 56.74,
+          "医疗健康": 53.34,
+          "经济": 55.05,
+          "战略运营": 57.74
+        },
+        "groups": {
+          "Agent 任务": 0.5354
+        }
       },
       "price": {
         "input": 1.5,
@@ -2544,12 +3529,16 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-11-09",
       "capability": {
         "score": 36.09,
-        "benchmarks": {},
+        "benchmarks": {
+          "Terminal-Bench": 0.4091
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0.4091
+        }
       },
       "price": {
         "input": 0.1,
@@ -2578,12 +3567,29 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-04-29",
       "capability": {
         "score": 4.65,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.7485,
+          "HLE": 0.1376,
+          "SciCode": 0.4016,
+          "MMMU-Pro": 0.6486,
+          "Terminal-Bench": 0,
+          "τ²-Bench": 0.9415,
+          "τ-Banking": 0.1505,
+          "IFBench": 0.6878,
+          "CritPT": 0
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.4016,
+          "数学推理": 0.4431,
+          "Agent 任务": 0.364,
+          "指令遵循": 0.6878,
+          "多模态": 0.6486,
+          "自我批判": 0
+        }
       },
       "price": {
         "input": 1.5,
@@ -2612,12 +3618,22 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-15",
       "capability": {
         "score": 13.62,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.3072,
+          "SciCode": 0.478,
+          "Terminal-Bench": 0,
+          "CritPT": 0.1057
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.478,
+          "数学推理": 0.3072,
+          "Agent 任务": 0,
+          "自我批判": 0.1057
+        }
       },
       "price": {
         "input": 0.15,
@@ -2646,12 +3662,30 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1024000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-05",
       "capability": {
         "score": 30.68,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4411,
+          "SciCode": 0.5231,
+          "MMMU-Pro": 0.8156,
+          "Terminal-Bench": 0.1313,
+          "τ-Banking": 0.4041
+        },
+        "domains": {
+          "工程": 38.91,
+          "金融会计": 44.34,
+          "法律": 41.58,
+          "医疗健康": 40.76,
+          "经济": 43.39,
+          "战略运营": 43.46
+        },
+        "groups": {
+          "编程": 0.5231,
+          "数学推理": 0.4411,
+          "Agent 任务": 0.2677,
+          "多模态": 0.8156
+        }
       },
       "price": {
         "input": 0.3,
@@ -2682,12 +3716,28 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-13",
       "capability": {
         "score": 20.8,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4147,
+          "SciCode": 0.5174,
+          "Terminal-Bench": 0.0606,
+          "CritPT": 0.1857
+        },
+        "domains": {
+          "工程": 28.67,
+          "金融会计": 27.96,
+          "法律": 26.33,
+          "经济": 28.49,
+          "战略运营": 36.63
+        },
+        "groups": {
+          "编程": 0.5174,
+          "数学推理": 0.4147,
+          "Agent 任务": 0.0606,
+          "自我批判": 0.1857
+        }
       },
       "price": {
         "input": 1.32,
@@ -2716,12 +3766,25 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-29",
       "capability": {
         "score": 26.12,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.2475,
+          "CritPT": 0.1
+        },
+        "domains": {
+          "工程": 33.44,
+          "金融会计": 39.05,
+          "法律": 34.57,
+          "医疗健康": 36.7,
+          "经济": 35.61,
+          "战略运营": 43.29
+        },
+        "groups": {
+          "Agent 任务": 0.2475,
+          "自我批判": 0.1
+        }
       },
       "price": {
         "input": 0.7,
@@ -2750,12 +3813,28 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 131072,
-      "releaseDate": null,
+      "releaseDate": "2025-08-05",
       "capability": {
         "score": 3.82,
-        "benchmarks": {},
+        "benchmarks": {
+          "GPQA Diamond": 0.7818,
+          "HLE": 0.196,
+          "LiveCodeBench": 0.8783,
+          "SciCode": 0.3403,
+          "Terminal-Bench": 0,
+          "τ²-Bench": 0.6579,
+          "τ-Banking": 0.1278,
+          "IFBench": 0.6898,
+          "CritPT": 0.0114
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.6093,
+          "数学推理": 0.4889,
+          "Agent 任务": 0.2619,
+          "指令遵循": 0.6898,
+          "自我批判": 0.0114
+        }
       },
       "price": {
         "input": 0.15,
@@ -2784,12 +3863,16 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-12",
       "capability": {
         "score": 41.13,
-        "benchmarks": {},
+        "benchmarks": {
+          "Terminal-Bench": 0.2929
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "Agent 任务": 0.2929
+        }
       },
       "price": {
         "input": 1.5,
@@ -2820,12 +3903,31 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-17",
       "capability": {
         "score": 32.4,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "HLE": 0.4333,
+          "SciCode": 0.559,
+          "MMMU-Pro": 0.8064,
+          "Terminal-Bench": 0.3384,
+          "CritPT": 0.24
+        },
+        "domains": {
+          "工程": 37.47,
+          "金融会计": 42.16,
+          "法律": 37.73,
+          "医疗健康": 41.32,
+          "经济": 38.49,
+          "战略运营": 49.22
+        },
+        "groups": {
+          "编程": 0.559,
+          "数学推理": 0.4333,
+          "Agent 任务": 0.3384,
+          "多模态": 0.8064,
+          "自我批判": 0.24
+        }
       },
       "price": {
         "input": 0.3,
@@ -2857,12 +3959,23 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 983616,
-      "releaseDate": null,
+      "releaseDate": "2026-11-16",
       "capability": {
         "score": 42.79,
-        "benchmarks": {},
-        "domains": {},
-        "groups": {}
+        "benchmarks": {
+          "Terminal-Bench": 0.4848
+        },
+        "domains": {
+          "工程": 49.98,
+          "金融会计": 54.11,
+          "法律": 49.57,
+          "医疗健康": 48.23,
+          "经济": 51.32,
+          "战略运营": 56.85
+        },
+        "groups": {
+          "Agent 任务": 0.4848
+        }
       },
       "price": {
         "input": 1.5,
@@ -2891,12 +4004,22 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-10-12",
       "capability": {
         "score": 43.73,
-        "benchmarks": {},
+        "benchmarks": {
+          "HLE": 0.5009,
+          "SciCode": 0.603,
+          "Terminal-Bench": 0.5202,
+          "CritPT": 0.2829
+        },
         "domains": {},
-        "groups": {}
+        "groups": {
+          "编程": 0.603,
+          "数学推理": 0.5009,
+          "Agent 任务": 0.5202,
+          "自我批判": 0.2829
+        }
       },
       "price": {
         "input": 4,
