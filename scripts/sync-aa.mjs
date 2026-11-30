@@ -17,6 +17,27 @@ const LB_URL = 'https://artificialanalysis.ai/leaderboards/models';
 //    直接并进了列表页数据。
 //    ⇒ ① 唯一键统一走 keyOf()；② 列表页已含详情指标时**不再请求详情页**。
 //    ⚠️ 判据必须是"字段存在"而不是"slug 存不存在" —— 上一轮就是被"旧 key 还在"骗过（见下面 main 的注释）。
+//
+// 🔴🔴 2026-11-30（OPS-039）：上面那条「列表页已含详情指标 ⇒ 跳过详情页」把口径切掉了。
+//
+//    病历：11-30 线上那份（81 模型）`capability.benchmarks` / `domains` / `groups` 全空、
+//    `releaseDate` 全 null，而 `capability.score` 81/81 有值 ⇒ 只抓到「总分 + 价格」这一层。
+//    查实**不是抓歪，是源站第三次改版**（在 GitHub Action runner 上逐字段实测确认）：
+//      ① 列表行把分项收进了 `scores` 对象，**键名换成 kebab 命名空间**
+//         （`gpqa` → `scores["gpqa-diamond"]`、`lcr` → `scores["artificial-analysis-long-context-reasoning"]` …）；
+//      ② 列表行**根本没有** `gpqa` / `hle` / `capabilities` / `releaseDate` 这些扁平字段；
+//      ③ `releaseDate` 搬到了**列表页**另一个数组 `"releases":`（541 条，按 `release.slug` 对得上）；
+//      ④ 领域分 `capabilities` 只留在**详情页**，而且详情页一次只回它自己周边 28 个模型。
+//
+//    ⇒ 「列表页有 price1mInputTokens + intelligenceIndex」**不再等于**「分项也在列表页」。
+//       判据改成盯**分项字段本身**（`scores` 里有已知基准键），并且：
+//         · 分项从 `scores` 取（列表页），取不到再退回详情页的扁平字段；
+//         · 领域分**必须**靠详情页，而且是**多页合并**（每页只覆盖自己周边的一圈模型）；
+//         · `releaseDate` 从列表页 `releases:` 表补；
+//         · 最后加一道**完整性守卫**写进 `meta.degraded`，Action 自检也补一条 ——
+//           这个缺口当初之所以全链路静默，就是因为没有任何一处检查"分项是不是全空"。
+//    ⚠️ 别再把它简化回「有 price + 有分 ⇒ 跳过详情页」：源站下次只要再挪一次字段，
+//       整张榜就会静默退化成"只剩分数和价格"，而 Action 依然 success（这正是 OPS-039）。
 const keyOf = (r) => (r && (r.slug || r.id)) || null;
 const SCHEMA_VERSION = 2;
 
@@ -39,6 +60,46 @@ const BENCHMARKS = [
   ['ifbench', 'IFBench'],
   ['critpt', 'CritPT'],
 ];
+
+// 🔴 2026-11-30：每个基准现在有**两套字段名**，按优先级「列表页 scores → 详情页扁平字段」取第一个非空。
+//
+//    实测对表（GitHub Action runner 上，把详情页 28 行扁平字段与列表页 scores 逐模型做数值相等比对，
+//    三个不同详情页各对上 26~28 个模型，命中次数记在注释里）：
+//      terminalBench40 == scores["terminalbench-4-0"]   ×28  ← 完全相等
+//      terminalBench41 == scores["terminalbench-4-1"]   ×28
+//      hleDiamond      == scores["hle-diamond"]         ×28
+//      critptAgenticHard == scores["critpt-v2-hard"]    ×28
+//      terminalBenchScience == scores["terminal-bench-science"] ×28
+//      hle             == scores["humanitys-last-exam"] ×13
+//      lcr             == scores["artificial-analysis-long-context-reasoning"] ×13
+//      scicode         == scores["scicode"]             ×13
+//      critpt          == scores["critpt"]              ×13
+//      mmmuPro         == scores["mmmu-pro"]            ×8
+//      gpqa            == scores["gpqa-diamond"]        ×6
+//      tau2            == scores["tau2-bench"]          ×5
+//      ifbench         == scores["ifbench"]             ×5
+//      tauBanking      == scores["tau3-banking"]        ×2
+//      livecodebench   == scores["livecodebench"]       ×2
+//
+//    ⚠️ `lcr` 是**长上下文推理**（artificial-analysis-long-context-reasoning），
+//       **不是** LiveCodeBench —— 实测样本 "Nova 2.0 Pro Preview (Non-reasoning)" 的 lcr=0.3
+//       而 livecodebench=0.473，两者不同。所以 LiveCodeBench 只认 `livecodebench`。
+//       （历史遗留：本站把它当 LiveCodeBench 登记过；这次按源站实际含义纠正。）
+//    ⚠️ `terminalBench40/41` 是同一基准的两个版本（4.0 / 4.1），优先取 4.0 以保持与历史数据可比；
+//       4.0 没分时才用 4.1。两者的数值在部分模型上相同、部分不同，**不能互相替代**。
+//    ⚠️ 顺序不能反：列表页 scores 覆盖 293 行、详情页扁平字段只覆盖一页 28 行。
+const BENCH_SOURCES = {
+  'GPQA Diamond': { score: ['gpqa-diamond', 'gpqa'], flat: ['gpqa'] },
+  'HLE': { score: ['humanitys-last-exam', 'hle'], flat: ['hle'] },
+  'LiveCodeBench': { score: ['livecodebench'], flat: ['livecodebench'] },
+  'SciCode': { score: ['scicode'], flat: ['scicode'] },
+  'MMMU-Pro': { score: ['mmmu-pro'], flat: ['mmmuPro'] },
+  'Terminal-Bench': { score: ['terminalbench-4-0', 'terminalbench-4-1'], flat: ['terminalBench40', 'terminalBench41'] },
+  'τ²-Bench': { score: ['tau2-bench'], flat: ['tau2'] },
+  'τ-Banking': { score: ['tau3-banking'], flat: ['tauBanking'] },
+  'IFBench': { score: ['ifbench'], flat: ['ifbench'] },
+  'CritPT': { score: ['critpt'], flat: ['critpt'] },
+};
 
 const DOMAINS = [
   ['engineering', '工程'],
@@ -205,7 +266,7 @@ async function getFx() {
   return { usdCny: FX_FALLBACK, rateDate: null, source: '内置常量（实时汇率抓取失败）', failed: true };
 }
 
-function buildModel(base, extra, fx) {
+function buildModel(base, extra, fx, releaseDates) {
   const cny = (v) => (v == null ? null : Number((v * fx.usdCny).toFixed(4)));
   const q = (v, d) => (v == null ? null : Number(v.toFixed(d)));
   const score = q(num(extra?.intelligenceIndex ?? base.intelligenceIndex), 2);
@@ -220,14 +281,22 @@ function buildModel(base, extra, fx) {
   const blended = q(num(extra?.price1mBlended0To3To1)
     ?? (input != null && output != null ? (3 * input + output) / 4 : null), 4);
 
+  // 🔴 2026-11-30：分项从两处取 —— 列表页 `scores`（kebab 键，覆盖面最广）+ 详情页扁平字段。
+  //    优先级：scores[列表键] → 扁平[详情键]。两处都没有就**不写这个键**（不编 0）。
   const benchmarks = {};
-  for (const [key, label] of BENCHMARKS) {
-    const v = num(extra?.[key]);
+  for (const [, label] of BENCHMARKS) {
+    const src = BENCH_SOURCES[label];
+    if (!src) continue;
+    let v = null;
+    for (const k of src.score) { v = num(base?.scores?.[k]); if (v != null) break; }
+    if (v == null) for (const k of src.flat) { v = num(extra?.[k]); if (v != null) break; }
     if (v != null) benchmarks[label] = q(v, 4);
   }
+  // 领域分只有详情页有（列表行的 `capabilities` 恒为空对象，实测 293/293 全空）。
+  const domainSrc = extra?.capabilities && typeof extra.capabilities === 'object' ? extra.capabilities : null;
   const domains = {};
   for (const [key, label] of DOMAINS) {
-    const v = num(extra?.capabilities?.[key]);
+    const v = num(domainSrc?.[key]);
     if (v != null) domains[label] = q(v, 2);
   }
   const groups = {};
@@ -251,8 +320,14 @@ function buildModel(base, extra, fx) {
     isReasoning: Boolean(base.isReasoning),
     isOpenWeights: Boolean(base.isOpenWeights ?? extra?.isOpenWeights),
     contextWindowTokens: num(base.contextWindowTokens ?? extra?.contextWindowTokens),
-    releaseDate: extra?.releaseDate ?? null,
-    releaseGroup: extra?.release?.slug ?? extra?.release?.name ?? base.slug,
+    // 🔴 2026-11-30：`releaseDate` 已经不是列表行的字段，搬到了列表页的 `"releases":` 数组
+    //    （按 `release.slug` 对得上，541 条，实测 293/293 全命中）。
+    //    顺序：详情页扁平字段（老形态）→ 列表页 releases 表（新形态）→ null。
+    //    ⚠️ 别只留一边：详情页那条路在 source 再变一次时会整列变 null（就是 OPS-039 的成因）。
+    releaseDate: extra?.releaseDate
+      ?? (releaseDates && (releaseDates.get(extra?.release?.slug) ?? releaseDates.get(base.release?.slug)))
+      ?? null,
+    releaseGroup: extra?.release?.slug ?? extra?.release?.name ?? base.release?.slug ?? base.slug,
     speedTokensPerSecond: num(extra?.medianOutputTokensPerSecond ?? extra?.timescaleData?.medianOutputSpeed),
     capability: {
       score,
@@ -328,38 +403,125 @@ async function main() {
   if (!base) throw new Error('leaderboard: vendor array not found'
     + '（已试 "initialModels": 与 "models":，都没有含 modelCreatorName 的数组）');
 
+  // 🔴 2026-11-30（OPS-039）：判据从「列表页有没有 price / intelligenceIndex」改成
+  //    **「列表页 scores 里有没有已知的分项键」**。前者在 11-17 之后一直为真，但分项
+  //    从 11-27/11-30 那版起就**不在列表行里了**（扁平字段全无，只在 scores 里），
+  //    于是老判据跳过详情页 ⇒ 六个维度全空、releaseDate 全 null，而且不报错。
+  //
+  //    ⚠️ 判据盯的必须是**我们真正要用的那些分项**（BENCH_SOURCES 的 score 键），
+  //       不能盯 `price1mInputTokens` —— 价格和分项是两条独立的搬家路线，混为一谈就又回到老坑。
+  const KNOWN_SCORE_KEYS = [...new Set(Object.values(BENCH_SOURCES).flatMap((s) => s.score))];
+  const scoreRows = base.filter((r) => r && r.scores && typeof r.scores === 'object');
+  const rowsWithBench = scoreRows.filter((r) => KNOWN_SCORE_KEYS.some((k) => num(r.scores[k]) != null));
+  const inlineBench = rowsWithBench.length >= Math.max(1, Math.floor(scoreRows.length * 0.5));
+  console.log(`[sync] 列表页 scores 覆盖 ${scoreRows.length}/${base.length} 行，其中带分项 ${rowsWithBench.length} 行`
+    + ` ⇒ ${inlineBench ? '列表页可取分项' : '必须抓详情页'}`);
+
+  // releaseDate 表：列表页 `"releases":`（按 release.slug 取）。抓不到就空表，不影响主流程。
+  const releaseDates = new Map();
+  for (const rel of ['"releases":'].flatMap((k) => arraysUnder(lbFlight, k))) {
+    if (!Array.isArray(rel)) continue;
+    for (const it of rel) {
+      if (it && it.slug && it.releaseDate && !releaseDates.has(it.slug)) releaseDates.set(it.slug, it.releaseDate);
+    }
+  }
+  if (!releaseDates.size) console.warn('[sync] WARN 列表页没有 "releases": 表 —— 本轮 releaseDate 只能靠详情页');
+
   const pick = base.find((r) => keyOf(r) && !r.deprecated) ?? base.find((r) => keyOf(r));
   if (!pick) throw new Error('leaderboard: no usable slug/id for detail page');
   const detailUrl = `https://artificialanalysis.ai/models/${keyOf(pick)}`;
 
-  // 🔴 2026-11-17：列表页已自带详情指标 ⇒ 跳过详情页请求（少一次网络，也不会因它挂掉）
-  const inlineDetail = !!base[0] && 'price1mInputTokens' in base[0] && 'intelligenceIndex' in base[0];
-  let extras = new Map();
+  // 详情页的用途**只看领域分**（`capabilities`）：列表行里它恒为空对象（实测 293/293）。
+  // ⚠️ 详情页一次只回它自己周边 28 个模型 ⇒ 要多页合并，单页覆盖不了发布集。
+  //    实测（runner 上）：单页 28 行、5 页并集 63 个模型；12 页并发 278ms，代价可接受。
+  //    上限 `AA_DETAIL_PAGES`（默认 12），既够覆盖大头，也不会把 Action 拖成跑不完。
+  //
+  //    🔴 关键坑（本地实测抓到，第一版就是这么丢的）：**详情页的 `slug` 是 release slug
+  //       （`claude-sonnet-5-5`），列表页的 `slug` 是 UUID id（`0121d27b-…`）** ——
+  //       两边用同一个 `keyOf()` 去对会一个都对不上，领域分就静默变成 0/81。
+  //       唯一两边都同名的是 `id`（UUID）。所以合并表按 `id` 建键，查的时候也按 `id`。
+  //       ⚠️ 老格式（没有 id）退回 slug，别写死成只用 id。
+  const idOf = (r) => (r && (r.id || r.slug)) || null;
+  const DETAIL_PAGES = Math.max(1, Number(process.env.AA_DETAIL_PAGES || 12));
+  const extras = new Map();
   let degraded = null;
-  if (inlineDetail) {
-    console.log('[sync] 列表页已含详情指标，跳过详情页');
-  } else try {
-    const dtFlight = await getFlight(detailUrl);
-    const full = arraysUnder(dtFlight, '"models":').find((a) => a?.[0] && 'price1mBlended0To3To1' in a[0]);
-    if (!full) throw new Error('metric array not found');
-    for (const r of full) {
-      const k = keyOf(r);
-      if (k && !extras.has(k)) extras.set(k, r);
+  let domainPages = 0;
+  {
+    // 挑种子：按能力分从高到低，尽量分散到不同厂商（同一个厂商的详情页覆盖圈大多重叠）。
+    const seeds = [];
+    const seenCreator = new Set();
+    const ordered = base
+      .filter((r) => r && r.release?.slug && !r.deprecated)
+      .slice()
+      .sort((a, b) => (num(b.intelligenceIndex) ?? -1) - (num(a.intelligenceIndex) ?? -1));
+    for (const r of ordered) {
+      const c = (r.modelCreatorName || '').trim().toLowerCase();
+      if (seenCreator.has(c)) continue;
+      seenCreator.add(c);
+      seeds.push(r.release.slug);
+      if (seeds.length >= DETAIL_PAGES) break;
     }
-  } catch (err) {
-    degraded = `详情页抓取失败（${err.message}），本轮无每任务成本，性价比榜回退为按单价口径`;
-    console.warn('[sync] WARN', degraded);
+    // 不够就按原顺序补满
+    for (const r of ordered) {
+      if (seeds.length >= DETAIL_PAGES) break;
+      if (!seeds.includes(r.release.slug)) seeds.push(r.release.slug);
+    }
+
+    let merged = 0;
+    const errs = [];
+    // 串行小批（每批 4 个并发）：源站压力可控，且比全串行快得多。
+    for (let i = 0; i < seeds.length; i += 4) {
+      const batch = seeds.slice(i, i + 4);
+      const got = await Promise.all(batch.map(async (slug) => {
+        try {
+          const flight = await getFlight(`https://artificialanalysis.ai/models/${slug}`);
+          return { slug, rows: arraysUnder(flight, '"initialModels":').find((a) => a?.[0] && 'gpqa' in a[0]) || [] };
+        } catch (err) {
+          return { slug, rows: [], err: err.message };
+        }
+      }));
+      for (const g of got) {
+        if (g.err) { errs.push(`${g.slug}: ${g.err}`); continue; }
+        let useful = 0;
+        for (const r of g.rows) {
+          const k = idOf(r);
+          if (!k) continue;
+          const hasDom = !!(r.capabilities && Object.keys(r.capabilities).length);
+          if (hasDom) useful++;
+          // 合并而不是覆盖：先到先得，后面的页只补前面没有的字段。
+          if (!extras.has(k)) extras.set(k, r);
+          else {
+            const cur = extras.get(k);
+            if (!cur.capabilities || !Object.keys(cur.capabilities).length) {
+              if (hasDom) cur.capabilities = r.capabilities;
+            }
+            if (cur.releaseDate == null && r.releaseDate != null) cur.releaseDate = r.releaseDate;
+          }
+        }
+        if (useful) domainPages++;
+        merged += g.rows.length;
+      }
+    }
+    console.log(`[sync] 详情页 ${seeds.length} 页（并发 4）→ ${extras.size} 个模型，其中 ${domainPages} 页带领域分，合计 ${merged} 行`);
+    if (!extras.size) {
+      degraded = `详情页全部抓取失败（${errs.slice(0, 2).join('；') || '无行可用'}），本轮无领域分`;
+      console.warn('[sync] WARN', degraded);
+    } else if (errs.length) {
+      console.warn(`[sync] WARN ${errs.length}/${seeds.length} 个详情页失败：${errs.slice(0, 3).join('；')}`);
+    }
   }
 
   const fx = await getFx();
 
   const scored = base
     .filter((r) => keyOf(r) && r.name)
-    // ⚠️ inlineDetail 时 extra 传 r 自身：buildModel 里全是 `extra?.X ?? base.X`，
-    //    取到同一份就够了；详情页那份仍是老的"覆盖 base"语义。
-    .map((r) => ({ r, extra: inlineDetail ? r : extras.get(keyOf(r)) }))
+    // ⚠️ extra 一律传**详情页合并出来的那份**（哪怕 inlineBench 为真）：
+    //    列表行的 `capabilities` 是空对象，传 r 自身等于让领域分永远为空。
+    //    buildModel 里分项优先取 base.scores，取不到才用 extra 的扁平字段。
+    //    ⚠️ 查表必须用 `idOf()`（id 优先）—— 详情页行与列表行的 `slug` 不是同一套命名。
+    .map((r) => ({ r, extra: extras.get(idOf(r)) }))
     .filter(({ extra }) => extra?.deprecated !== true && !extra?.deprecatedTo)
-    .map(({ r, extra }) => buildModel(r, extra, fx))
+    .map(({ r, extra }) => buildModel(r, extra, fx, releaseDates))
     .filter((m) => m.capability.score != null);
 
   // A ranking for model selection only makes sense for models you can actually
@@ -417,6 +579,49 @@ async function main() {
     },
   }));
 
+  // 🔴🔴 2026-11-30（OPS-039 的**根治**）：完整性守卫。
+  //
+  //    这个缺口之所以全链路静默，是因为**没有任何一处**检查"分项是不是全空"：
+  //      · `sync-aa.mjs` 自己只算、不说；
+  //      · `meta.degraded` 一直是 `null` ⇒ 客户端不会出现「本次降级」提示；
+  //      · Action 的「产物自检」只断言 `models.length ≥ 40` ⇒ 字段全空照样 success。
+  //    ⇒ 在这里量一遍真实产出，**按比例**判，而不是写死某个数字（模型数本身每天在动）。
+  //
+  //    ⚠️ 判据必须打在**最终发布集**上（`models`），不是中间集：
+  //       中间集里有分项的模型可能恰好都被 `dedupeByRelease` / "只发上过榜的" 过滤掉。
+  const pct = (n, d) => (d ? Math.round((n / d) * 100) : 0);
+  const benchOk = models.filter((m) => Object.keys(m.capability.benchmarks || {}).length).length;
+  const domainOk = models.filter((m) => Object.keys(m.capability.domains || {}).length).length;
+  const groupsOk = models.filter((m) => Object.keys(m.capability.groups || {}).length).length;
+  const dateOk = models.filter((m) => m.releaseDate).length;
+  const completeness = {
+    models: models.length,
+    benchmarks: benchOk, domains: domainOk, groups: groupsOk, releaseDates: dateOk,
+    benchmarkPct: pct(benchOk, models.length),
+    domainPct: pct(domainOk, models.length),
+    groupPct: pct(groupsOk, models.length),
+    releaseDatePct: pct(dateOk, models.length),
+  };
+  console.log(`[sync] 分项完整性：benchmarks ${benchOk}/${models.length}（${completeness.benchmarkPct}%）`
+    + ` · domains ${domainOk}/${models.length}（${completeness.domainPct}%）`
+    + ` · groups ${groupsOk}/${models.length}（${completeness.groupPct}%）`
+    + ` · releaseDate ${dateOk}/${models.length}（${completeness.releaseDatePct}%）`);
+  // 门槛：能力分项（benchmarks/groups）是详情页雷达图与基准明细的唯一来源，
+  // 低于 50% 就说明"口径被切掉了一半"，必须让它变成**用户可见/可告警**的状态。
+  // 领域分只在详情页有、且只有部分模型被源站评测过 ⇒ 门槛放低到 5%（全空才是异常）。
+  const guardNotes = [];
+  if (!benchOk) {
+    guardNotes.push(`能力分项全空（0/${models.length}）：源站可能又改了分项字段，本轮榜单只剩总分与价格`);
+  } else if (completeness.benchmarkPct < 50) {
+    guardNotes.push(`能力分项覆盖偏低（${benchOk}/${models.length} = ${completeness.benchmarkPct}%，正常应在 90% 以上）：疑似分项字段部分失效`);
+  }
+  if (!domainOk) {
+    guardNotes.push(`领域分全空（0/${models.length}）：详情页没取到 capabilities，领域雷达图本轮无数据`);
+  }
+  if (!dateOk) {
+    guardNotes.push(`发布日期全空（0/${models.length}）：列表页 "releases": 表与详情页都没给 releaseDate`);
+  }
+
   const out = {
     meta: {
       schemaVersion: SCHEMA_VERSION,
@@ -462,8 +667,15 @@ async function main() {
         domestic: capability.domestic.length,
         overseas: capability.overseas.length,
         withCostPerTask: joined.filter((m) => m.costPerTask != null).length,
+        withBenchmarks: benchOk,
+        withDomains: domainOk,
+        withReleaseDate: dateOk,
       },
-      degraded: [degraded, fx.failed ? '实时汇率抓取失败，人民币价格为内置常量估算' : null].filter(Boolean).join('；') || null,
+      // 🔴 2026-11-30（OPS-039）：分项完整性也进 `counts`，让下游（云函数闸门 / 探活文件）
+      //    不必再解析它的兄弟字段就能判"这轮口径全不全"。
+      completeness,
+      degraded: [degraded, fx.failed ? '实时汇率抓取失败，人民币价格为内置常量估算' : null]
+        .concat(guardNotes).filter(Boolean).join('；') || null,
     },
     models,
     boards,
@@ -477,6 +689,7 @@ async function main() {
   console.log(`[sync] ok  scraped=${out.meta.counts.scraped} variants=${out.meta.counts.variants} all=${out.meta.counts.all} cn=${out.meta.counts.domestic} overseas=${out.meta.counts.overseas} costPerTask=${out.meta.counts.withCostPerTask}`);
   console.log(`[sync] fx 1USD=${fx.usdCny}CNY (${fx.rateDate ?? 'fallback'}) | gate ` + Object.entries(out.meta.valueGate).map(([k, v]) => `${k}=${v}`).join(' '));
   console.log(`[sync] boards ` + Object.entries(out.boards).map(([k, v]) => `${k}=${v.length}`).join(' '));
+  if (out.meta.degraded) console.warn(`[sync] ⚠️ degraded: ${out.meta.degraded}`);
   console.log(`[sync] wrote ${OUT}`);
 }
 
