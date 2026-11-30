@@ -435,6 +435,13 @@ async function main() {
   // ⚠️ 详情页一次只回它自己周边 28 个模型 ⇒ 要多页合并，单页覆盖不了发布集。
   //    实测（runner 上）：单页 28 行、5 页并集 63 个模型；12 页并发 278ms，代价可接受。
   //    上限 `AA_DETAIL_PAGES`（默认 12），既够覆盖大头，也不会把 Action 拖成跑不完。
+  //
+  //    🔴 关键坑（本地实测抓到，第一版就是这么丢的）：**详情页的 `slug` 是 release slug
+  //       （`claude-sonnet-5-5`），列表页的 `slug` 是 UUID id（`0121d27b-…`）** ——
+  //       两边用同一个 `keyOf()` 去对会一个都对不上，领域分就静默变成 0/81。
+  //       唯一两边都同名的是 `id`（UUID）。所以合并表按 `id` 建键，查的时候也按 `id`。
+  //       ⚠️ 老格式（没有 id）退回 slug，别写死成只用 id。
+  const idOf = (r) => (r && (r.id || r.slug)) || null;
   const DETAIL_PAGES = Math.max(1, Number(process.env.AA_DETAIL_PAGES || 12));
   const extras = new Map();
   let degraded = null;
@@ -477,14 +484,17 @@ async function main() {
         if (g.err) { errs.push(`${g.slug}: ${g.err}`); continue; }
         let useful = 0;
         for (const r of g.rows) {
-          const k = r?.slug || keyOf(r);
+          const k = idOf(r);
           if (!k) continue;
-          if (r.capabilities && Object.keys(r.capabilities).length) useful++;
+          const hasDom = !!(r.capabilities && Object.keys(r.capabilities).length);
+          if (hasDom) useful++;
           // 合并而不是覆盖：先到先得，后面的页只补前面没有的字段。
           if (!extras.has(k)) extras.set(k, r);
           else {
             const cur = extras.get(k);
-            if ((!cur.capabilities || !Object.keys(cur.capabilities).length) && r.capabilities) cur.capabilities = r.capabilities;
+            if (!cur.capabilities || !Object.keys(cur.capabilities).length) {
+              if (hasDom) cur.capabilities = r.capabilities;
+            }
             if (cur.releaseDate == null && r.releaseDate != null) cur.releaseDate = r.releaseDate;
           }
         }
@@ -508,7 +518,8 @@ async function main() {
     // ⚠️ extra 一律传**详情页合并出来的那份**（哪怕 inlineBench 为真）：
     //    列表行的 `capabilities` 是空对象，传 r 自身等于让领域分永远为空。
     //    buildModel 里分项优先取 base.scores，取不到才用 extra 的扁平字段。
-    .map((r) => ({ r, extra: extras.get(keyOf(r)) }))
+    //    ⚠️ 查表必须用 `idOf()`（id 优先）—— 详情页行与列表行的 `slug` 不是同一套命名。
+    .map((r) => ({ r, extra: extras.get(idOf(r)) }))
     .filter(({ extra }) => extra?.deprecated !== true && !extra?.deprecatedTo)
     .map(({ r, extra }) => buildModel(r, extra, fx, releaseDates))
     .filter((m) => m.capability.score != null);
