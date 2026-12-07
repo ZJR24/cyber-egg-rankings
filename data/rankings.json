@@ -6,7 +6,7 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-12-06T02:32:45.481Z",
+    "fetchedAt": "2026-12-07T02:45:13.457Z",
     "fx": {
       "usdCny": 6.6706,
       "rateDate": "2026-12-04",
@@ -105,8 +105,8 @@
       "overseas": 32.38
     },
     "counts": {
-      "scraped": 293,
-      "excludedNoPrice": 15,
+      "scraped": 294,
+      "excludedNoPrice": 16,
       "variants": 112,
       "models": 82,
       "all": 59,
