@@ -6,10 +6,10 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-12-11T11:00:54.392Z",
+    "fetchedAt": "2026-12-12T11:19:53.188Z",
     "fx": {
-      "usdCny": 6.6722,
-      "rateDate": "2026-12-10",
+      "usdCny": 6.6806,
+      "rateDate": "2026-12-11",
       "source": "frankfurter.app (ECB 参考汇率)"
     },
     "benchGroups": [
@@ -105,14 +105,14 @@
       "overseas": 32.38
     },
     "counts": {
-      "scraped": 298,
-      "excludedNoPrice": 16,
-      "variants": 121,
+      "scraped": 301,
+      "excludedNoPrice": 18,
+      "variants": 122,
       "models": 86,
       "all": 60,
       "domestic": 17,
       "overseas": 43,
-      "withCostPerTask": 120,
+      "withCostPerTask": 121,
       "withBenchmarks": 86,
       "withDomains": 38,
       "withReleaseDate": 86
@@ -170,14 +170,14 @@
         "cacheHit": 0.05,
         "blended3To1": 1.375,
         "cny": {
-          "input": 5.3378,
-          "output": 20.6838,
-          "cacheHit": 0.3336,
-          "blended3To1": 9.1743
+          "input": 5.3445,
+          "output": 20.7099,
+          "cacheHit": 0.334,
+          "blended3To1": 9.1858
         }
       },
       "costPerTask": 1.73728,
-      "costPerTaskCny": 11.5915,
+      "costPerTaskCny": 11.6061,
       "valueScore": 26.881101491987476
     },
     {
@@ -218,14 +218,14 @@
         "cacheHit": 0.03,
         "blended3To1": 0.975,
         "cny": {
-          "input": 2.0017,
-          "output": 20.0166,
-          "cacheHit": 0.2002,
-          "blended3To1": 6.5054
+          "input": 2.0042,
+          "output": 20.0418,
+          "cacheHit": 0.2004,
+          "blended3To1": 6.5136
         }
       },
       "costPerTask": 0.76424,
-      "costPerTaskCny": 5.0992,
+      "costPerTaskCny": 5.1056,
       "valueScore": 17.952475662095676
     },
     {
@@ -266,14 +266,14 @@
         "cacheHit": 0.03,
         "blended3To1": 0.85,
         "cny": {
-          "input": 2.0017,
-          "output": 16.6805,
-          "cacheHit": 0.2002,
-          "blended3To1": 5.6714
+          "input": 2.0042,
+          "output": 16.7015,
+          "cacheHit": 0.2004,
+          "blended3To1": 5.6785
         }
       },
       "costPerTask": 0.6929,
-      "costPerTaskCny": 4.6232,
+      "costPerTaskCny": 4.629,
       "valueScore": 16.82782508298456
     },
     {
@@ -311,14 +311,14 @@
         "cacheHit": 0.15,
         "blended3To1": 6,
         "cny": {
-          "input": 20.0166,
-          "output": 100.083,
-          "cacheHit": 1.0008,
-          "blended3To1": 40.0332
+          "input": 20.0418,
+          "output": 100.209,
+          "cacheHit": 1.0021,
+          "blended3To1": 40.0836
         }
       },
       "costPerTask": 0.8819,
-      "costPerTaskCny": 5.8842,
+      "costPerTaskCny": 5.8916,
       "valueScore": 49.98299126885134
     },
     {
@@ -352,15 +352,61 @@
         "cacheHit": 0.028,
         "blended3To1": 0.4925,
         "cny": {
-          "input": 1.8682,
-          "output": 7.5396,
-          "cacheHit": 0.1868,
-          "blended3To1": 3.2861
+          "input": 1.8706,
+          "output": 7.5491,
+          "cacheHit": 0.1871,
+          "blended3To1": 3.2902
         }
       },
       "costPerTask": 1.14321,
-      "costPerTaskCny": 7.6277,
+      "costPerTaskCny": 7.6373,
       "valueScore": 27.370299420054057
+    },
+    {
+      "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
+      "displayName": "GPT-6.3 Astra",
+      "aliases": [],
+      "variant": "Low",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": "2026-12-11",
+      "capability": {
+        "score": 43.24,
+        "benchmarks": {
+          "MMMU-Pro": 0.8555,
+          "Terminal-Bench": 0.4848
+        },
+        "domains": {
+          "工程": 48.84,
+          "金融会计": 46.87,
+          "法律": 46.25,
+          "经济": 46.19,
+          "战略运营": 50.03
+        },
+        "groups": {
+          "Agent 任务": 0.4848,
+          "多模态": 0.8555
+        }
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cacheHit": 0.4,
+        "blended3To1": 16,
+        "cny": {
+          "input": 53.4448,
+          "output": 267.224,
+          "cacheHit": 2.6722,
+          "blended3To1": 106.8896
+        }
+      },
+      "costPerTask": 0.3854,
+      "costPerTaskCny": 2.5747,
+      "valueScore": 112.1951219512195
     },
     {
       "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
@@ -392,14 +438,14 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.6888,
-          "output": 133.444,
-          "cacheHit": 1.3344,
-          "blended3To1": 53.3776
+          "input": 26.7224,
+          "output": 133.612,
+          "cacheHit": 1.3361,
+          "blended3To1": 53.4448
         }
       },
       "costPerTask": 6.58578,
-      "costPerTaskCny": 43.9416,
+      "costPerTaskCny": 43.997,
       "valueScore": 8.861516783129714
     },
     {
@@ -440,14 +486,14 @@
         "cacheHit": 0.17,
         "blended3To1": 1.7625,
         "cny": {
-          "input": 6.6722,
-          "output": 27.0224,
-          "cacheHit": 1.1343,
-          "blended3To1": 11.7598
+          "input": 6.6806,
+          "output": 27.0564,
+          "cacheHit": 1.1357,
+          "blended3To1": 11.7746
         }
       },
       "costPerTask": 1.35196,
-      "costPerTaskCny": 9.0205,
+      "costPerTaskCny": 9.0319,
       "valueScore": 9.268025681233171
     },
     {
@@ -488,14 +534,14 @@
         "cacheHit": 0.0028,
         "blended3To1": 0.175,
         "cny": {
-          "input": 0.9341,
-          "output": 1.8682,
+          "input": 0.9353,
+          "output": 1.8706,
           "cacheHit": 0.0187,
-          "blended3To1": 1.1676
+          "blended3To1": 1.1691
         }
       },
       "costPerTask": 0.12853,
-      "costPerTaskCny": 0.8576,
+      "costPerTaskCny": 0.8587,
       "valueScore": 208.7450400684665
     },
     {
@@ -534,14 +580,14 @@
         "cacheHit": 0.06,
         "blended3To1": 0.525,
         "cny": {
-          "input": 2.0017,
-          "output": 8.0066,
-          "cacheHit": 0.4003,
-          "blended3To1": 3.5029
+          "input": 2.0042,
+          "output": 8.0167,
+          "cacheHit": 0.4008,
+          "blended3To1": 3.5073
         }
       },
       "costPerTask": 1.33472,
-      "costPerTaskCny": 8.9055,
+      "costPerTaskCny": 8.9167,
       "valueScore": 10.608966674658356
     },
     {
@@ -583,14 +629,14 @@
         "cacheHit": 0.1,
         "blended3To1": 1.425,
         "cny": {
-          "input": 6.6722,
-          "output": 18.0149,
-          "cacheHit": 0.6672,
-          "blended3To1": 9.5079
+          "input": 6.6806,
+          "output": 18.0376,
+          "cacheHit": 0.6681,
+          "blended3To1": 9.5199
         }
       },
       "costPerTask": 1.47787,
-      "costPerTaskCny": 9.8606,
+      "costPerTaskCny": 9.8731,
       "valueScore": 27.336639893901356
     },
     {
@@ -621,14 +667,14 @@
         "cacheHit": 0.006,
         "blended3To1": 0.165,
         "cny": {
-          "input": 0.7339,
-          "output": 2.2018,
-          "cacheHit": 0.04,
-          "blended3To1": 1.1009
+          "input": 0.7349,
+          "output": 2.2046,
+          "cacheHit": 0.0401,
+          "blended3To1": 1.1023
         }
       },
       "costPerTask": 0.13104,
-      "costPerTaskCny": 0.8743,
+      "costPerTaskCny": 0.8754,
       "valueScore": 176.12942612942612
     },
     {
@@ -669,15 +715,61 @@
         "cacheHit": 0.03,
         "blended3To1": 0.2375,
         "cny": {
-          "input": 1.0008,
-          "output": 3.3361,
-          "cacheHit": 0.2002,
-          "blended3To1": 1.5846
+          "input": 1.0021,
+          "output": 3.3403,
+          "cacheHit": 0.2004,
+          "blended3To1": 1.5866
         }
       },
       "costPerTask": 0.58331,
-      "costPerTaskCny": 3.892,
+      "costPerTaskCny": 3.8969,
       "valueScore": 47.556187961804184
+    },
+    {
+      "slug": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+      "displayName": "GPT-6.3 Astra",
+      "aliases": [],
+      "variant": "Max",
+      "creator": "OpenAI",
+      "creatorCn": "OpenAI",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": "2026-12-11",
+      "capability": {
+        "score": 64.03,
+        "benchmarks": {
+          "MMMU-Pro": 0.885,
+          "Terminal-Bench": 0.6616
+        },
+        "domains": {
+          "工程": 68.3,
+          "金融会计": 60.74,
+          "法律": 58.09,
+          "经济": 62.11,
+          "战略运营": 63.42
+        },
+        "groups": {
+          "Agent 任务": 0.6616,
+          "多模态": 0.885
+        }
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cacheHit": 0.4,
+        "blended3To1": 16,
+        "cny": {
+          "input": 53.4448,
+          "output": 267.224,
+          "cacheHit": 2.6722,
+          "blended3To1": 106.8896
+        }
+      },
+      "costPerTask": 6.13094,
+      "costPerTaskCny": 40.9584,
+      "valueScore": 10.443749245629546
     },
     {
       "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
@@ -771,14 +863,14 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.3444,
-          "output": 40.0332,
-          "cacheHit": 3.3361,
-          "blended3To1": 20.0166
+          "input": 13.3612,
+          "output": 40.0836,
+          "cacheHit": 3.3403,
+          "blended3To1": 20.0418
         }
       },
       "costPerTask": 3.71876,
-      "costPerTaskCny": 24.8123,
+      "costPerTaskCny": 24.8435,
       "valueScore": 8.37106992653465
     },
     {
@@ -817,14 +909,14 @@
         "cacheHit": 0.0036,
         "blended3To1": 0.5437,
         "cny": {
-          "input": 2.9024,
-          "output": 5.8048,
-          "cacheHit": 0.024,
-          "blended3To1": 3.6277
+          "input": 2.9061,
+          "output": 5.8121,
+          "cacheHit": 0.0241,
+          "blended3To1": 3.6322
         }
       },
       "costPerTask": 0.25718,
-      "costPerTaskCny": 1.716,
+      "costPerTaskCny": 1.7181,
       "valueScore": 116.4165176141224
     },
     {
@@ -861,14 +953,14 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.3444,
-          "output": 66.722,
-          "cacheHit": 0.6672,
-          "blended3To1": 26.6888
+          "input": 13.3612,
+          "output": 66.806,
+          "cacheHit": 0.6681,
+          "blended3To1": 26.7224
         }
       },
       "costPerTask": 1.63613,
-      "costPerTaskCny": 10.9166,
+      "costPerTaskCny": 10.9303,
       "valueScore": 25.352508663736987
     },
     {
@@ -912,14 +1004,14 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.3444,
-          "output": 40.0332,
-          "cacheHit": 3.3361,
-          "blended3To1": 20.0166
+          "input": 13.3612,
+          "output": 40.0836,
+          "cacheHit": 3.3403,
+          "blended3To1": 20.0418
         }
       },
       "costPerTask": 9.39099,
-      "costPerTaskCny": 62.6586,
+      "costPerTaskCny": 62.7374,
       "valueScore": 3.74614391027996
     },
     {
@@ -952,14 +1044,14 @@
         "cacheHit": 0.07,
         "blended3To1": 1.05,
         "cny": {
-          "input": 4.6705,
-          "output": 14.0116,
-          "cacheHit": 0.4671,
-          "blended3To1": 7.0058
+          "input": 4.6764,
+          "output": 14.0293,
+          "cacheHit": 0.4676,
+          "blended3To1": 7.0146
         }
       },
       "costPerTask": 1.4121,
-      "costPerTaskCny": 9.4218,
+      "costPerTaskCny": 9.4337,
       "valueScore": 16.344451526095884
     },
     {
@@ -998,14 +1090,14 @@
         "cacheHit": 0.035,
         "blended3To1": 0.095,
         "cny": {
-          "input": 0.4003,
-          "output": 1.3344,
-          "cacheHit": 0.2335,
-          "blended3To1": 0.6339
+          "input": 0.4008,
+          "output": 1.3361,
+          "cacheHit": 0.2338,
+          "blended3To1": 0.6347
         }
       },
       "costPerTask": 0.23772,
-      "costPerTaskCny": 1.5861,
+      "costPerTaskCny": 1.5881,
       "valueScore": 23.262661955241462
     },
     {
@@ -1046,14 +1138,14 @@
         "cacheHit": 0.26,
         "blended3To1": 2.15,
         "cny": {
-          "input": 9.3411,
-          "output": 29.3577,
-          "cacheHit": 1.7348,
-          "blended3To1": 14.3452
+          "input": 9.3528,
+          "output": 29.3946,
+          "cacheHit": 1.737,
+          "blended3To1": 14.3633
         }
       },
       "costPerTask": 2.71393,
-      "costPerTaskCny": 18.1079,
+      "costPerTaskCny": 18.1307,
       "valueScore": 11.429918973591802
     },
     {
@@ -1086,14 +1178,14 @@
         "cacheHit": 0.02,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6672,
-          "output": 3.3361,
-          "cacheHit": 0.1334,
-          "blended3To1": 1.3344
+          "input": 0.6681,
+          "output": 3.3403,
+          "cacheHit": 0.1336,
+          "blended3To1": 1.3361
         }
       },
       "costPerTask": 0.12373,
-      "costPerTaskCny": 0.8256,
+      "costPerTaskCny": 0.8266,
       "valueScore": 13.820415420674047
     },
     {
@@ -1190,14 +1282,14 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.6888,
-          "output": 133.444,
-          "cacheHit": 1.3344,
-          "blended3To1": 53.3776
+          "input": 26.7224,
+          "output": 133.612,
+          "cacheHit": 1.3361,
+          "blended3To1": 53.4448
         }
       },
       "costPerTask": 10.03641,
-      "costPerTaskCny": 66.9649,
+      "costPerTaskCny": 67.0492,
       "valueScore": 5.890552498353495
     },
     {
@@ -1237,14 +1329,14 @@
         "cacheHit": 0.15,
         "blended3To1": 2,
         "cny": {
-          "input": 8.3403,
-          "output": 28.3569,
-          "cacheHit": 1.0008,
-          "blended3To1": 13.3444
+          "input": 8.3507,
+          "output": 28.3925,
+          "cacheHit": 1.0021,
+          "blended3To1": 13.3612
         }
       },
       "costPerTask": 1.76568,
-      "costPerTaskCny": 11.781,
+      "costPerTaskCny": 11.7958,
       "valueScore": 14.090888496216754
     },
     {
@@ -1277,14 +1369,14 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.6888,
-          "output": 133.444,
-          "cacheHit": 1.3344,
-          "blended3To1": 53.3776
+          "input": 26.7224,
+          "output": 133.612,
+          "cacheHit": 1.3361,
+          "blended3To1": 53.4448
         }
       },
       "costPerTask": 4.56055,
-      "costPerTaskCny": 30.4289,
+      "costPerTaskCny": 30.4672,
       "valueScore": 8.887085987435727
     },
     {
@@ -1328,14 +1420,14 @@
         "cacheHit": 0.015,
         "blended3To1": 0.2625,
         "cny": {
-          "input": 1.0008,
-          "output": 4.0033,
-          "cacheHit": 0.1001,
-          "blended3To1": 1.7515
+          "input": 1.0021,
+          "output": 4.0084,
+          "cacheHit": 0.1002,
+          "blended3To1": 1.7537
         }
       },
       "costPerTask": 0.03991,
-      "costPerTaskCny": 0.2663,
+      "costPerTaskCny": 0.2666,
       "valueScore": 107.7424204460035
     },
     {
@@ -1369,14 +1461,14 @@
         "cacheHit": 0.003,
         "blended3To1": 0.135,
         "cny": {
-          "input": 0.4003,
-          "output": 2.402,
+          "input": 0.4008,
+          "output": 2.405,
           "cacheHit": 0.02,
-          "blended3To1": 0.9007
+          "blended3To1": 0.9019
         }
       },
       "costPerTask": 0.38643,
-      "costPerTaskCny": 2.5783,
+      "costPerTaskCny": 2.5816,
       "valueScore": 59.079264032295626
     },
     {
@@ -1413,14 +1505,14 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6672,
-          "output": 3.3361,
-          "cacheHit": 0.0667,
-          "blended3To1": 1.3344
+          "input": 0.6681,
+          "output": 3.3403,
+          "cacheHit": 0.0668,
+          "blended3To1": 1.3361
         }
       },
       "costPerTask": 1.09237,
-      "costPerTaskCny": 7.2885,
+      "costPerTaskCny": 7.2977,
       "valueScore": 31.665095160064816
     },
     {
@@ -1457,14 +1549,14 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6672,
-          "output": 3.3361,
-          "cacheHit": 0.0667,
-          "blended3To1": 1.3344
+          "input": 0.6681,
+          "output": 3.3403,
+          "cacheHit": 0.0668,
+          "blended3To1": 1.3361
         }
       },
       "costPerTask": 0.12472,
-      "costPerTaskCny": 0.8322,
+      "costPerTaskCny": 0.8332,
       "valueScore": 149.2944194996793
     },
     {
@@ -1503,14 +1595,14 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.6888,
-          "output": 133.444,
-          "cacheHit": 1.3344,
-          "blended3To1": 53.3776
+          "input": 26.7224,
+          "output": 133.612,
+          "cacheHit": 1.3361,
+          "blended3To1": 53.4448
         }
       },
       "costPerTask": 0.97553,
-      "costPerTaskCny": 6.5089,
+      "costPerTaskCny": 6.5171,
       "valueScore": 35.621662070874294
     },
     {
@@ -1551,14 +1643,14 @@
         "cacheHit": 0.04,
         "blended3To1": 0.525,
         "cny": {
-          "input": 2.0017,
-          "output": 8.0066,
-          "cacheHit": 0.2669,
-          "blended3To1": 3.5029
+          "input": 2.0042,
+          "output": 8.0167,
+          "cacheHit": 0.2672,
+          "blended3To1": 3.5073
         }
       },
       "costPerTask": 0.14941,
-      "costPerTaskCny": 0.9969,
+      "costPerTaskCny": 0.9981,
       "valueScore": 42.23278227695603
     },
     {
@@ -1602,14 +1694,14 @@
         "cacheHit": 0.2,
         "blended3To1": 16,
         "cny": {
-          "input": 53.3776,
-          "output": 266.888,
-          "cacheHit": 1.3344,
-          "blended3To1": 106.7552
+          "input": 53.4448,
+          "output": 267.224,
+          "cacheHit": 1.3361,
+          "blended3To1": 106.8896
         }
       },
       "costPerTask": 26.53856,
-      "costPerTaskCny": 177.0706,
+      "costPerTaskCny": 177.2935,
       "valueScore": 2.440599640673797
     },
     {
@@ -1653,14 +1745,14 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.3444,
-          "output": 40.0332,
-          "cacheHit": 3.3361,
-          "blended3To1": 20.0166
+          "input": 13.3612,
+          "output": 40.0836,
+          "cacheHit": 3.3403,
+          "blended3To1": 20.0418
         }
       },
       "costPerTask": 12.42537,
-      "costPerTaskCny": 82.9046,
+      "costPerTaskCny": 83.0089,
       "valueScore": 2.8465953126546735
     },
     {
@@ -1702,14 +1794,14 @@
         "cacheHit": 0.11,
         "blended3To1": 0.9875,
         "cny": {
-          "input": 3.6697,
-          "output": 15.3461,
-          "cacheHit": 0.7339,
-          "blended3To1": 6.5888
+          "input": 3.6743,
+          "output": 15.3654,
+          "cacheHit": 0.7349,
+          "blended3To1": 6.5971
         }
       },
       "costPerTask": 2.50444,
-      "costPerTaskCny": 16.7101,
+      "costPerTaskCny": 16.7312,
       "valueScore": 4.695660506939674
     },
     {
@@ -1757,14 +1849,14 @@
         "cacheHit": 0.2,
         "blended3To1": 4,
         "cny": {
-          "input": 13.3444,
-          "output": 66.722,
-          "cacheHit": 1.3344,
-          "blended3To1": 26.6888
+          "input": 13.3612,
+          "output": 66.806,
+          "cacheHit": 1.3361,
+          "blended3To1": 26.7224
         }
       },
       "costPerTask": 3.6812,
-      "costPerTaskCny": 24.5617,
+      "costPerTaskCny": 24.5926,
       "valueScore": 12.645333043572748
     },
     {
@@ -1808,14 +1900,14 @@
         "cacheHit": 0.04,
         "blended3To1": 0.6,
         "cny": {
-          "input": 2.6689,
-          "output": 8.0066,
-          "cacheHit": 0.2669,
-          "blended3To1": 4.0033
+          "input": 2.6722,
+          "output": 8.0167,
+          "cacheHit": 0.2672,
+          "blended3To1": 4.0084
         }
       },
       "costPerTask": 0.28441,
-      "costPerTaskCny": 1.8976,
+      "costPerTaskCny": 1.9,
       "valueScore": 62.09345662951373
     },
     {
@@ -1859,14 +1951,14 @@
         "cacheHit": 0.05,
         "blended3To1": 0.1425,
         "cny": {
-          "input": 0.6005,
-          "output": 2.0017,
-          "cacheHit": 0.3336,
-          "blended3To1": 0.9508
+          "input": 0.6013,
+          "output": 2.0042,
+          "cacheHit": 0.334,
+          "blended3To1": 0.952
         }
       },
       "costPerTask": 0.15757,
-      "costPerTaskCny": 1.0513,
+      "costPerTaskCny": 1.0527,
       "valueScore": 25.195151361299743
     },
     {
@@ -1912,62 +2004,15 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6672,
-          "output": 3.3361,
-          "cacheHit": 0.0667,
-          "blended3To1": 1.3344
+          "input": 0.6681,
+          "output": 3.3403,
+          "cacheHit": 0.0668,
+          "blended3To1": 1.3361
         }
       },
       "costPerTask": 0.20377,
-      "costPerTaskCny": 1.3596,
+      "costPerTaskCny": 1.3613,
       "valueScore": 136.722775678461
-    },
-    {
-      "slug": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
-      "displayName": "GPT-6.2 Astra",
-      "aliases": [],
-      "variant": "Max",
-      "creator": "OpenAI",
-      "creatorCn": "OpenAI",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-11-17",
-      "capability": {
-        "score": 62.19,
-        "benchmarks": {
-          "MMMU-Pro": 0.8948,
-          "Terminal-Bench": 0.6414
-        },
-        "domains": {
-          "工程": 66.65,
-          "金融会计": 60.9,
-          "法律": 58.75,
-          "医疗健康": 57.01,
-          "经济": 61.08,
-          "战略运营": 63.28
-        },
-        "groups": {
-          "Agent 任务": 0.6414,
-          "多模态": 0.8948
-        }
-      },
-      "price": {
-        "input": 8,
-        "output": 40,
-        "cacheHit": 0.4,
-        "blended3To1": 16,
-        "cny": {
-          "input": 53.3776,
-          "output": 266.888,
-          "cacheHit": 2.6689,
-          "blended3To1": 106.7552
-        }
-      },
-      "costPerTask": 3.99791,
-      "costPerTaskCny": 26.6749,
-      "valueScore": 15.555627815533615
     },
     {
       "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
@@ -2004,14 +2049,14 @@
         "cacheHit": 0.015,
         "blended3To1": 0.1112,
         "cny": {
-          "input": 0.5004,
-          "output": 1.4679,
-          "cacheHit": 0.1001,
-          "blended3To1": 0.7419
+          "input": 0.501,
+          "output": 1.4697,
+          "cacheHit": 0.1002,
+          "blended3To1": 0.7429
         }
       },
       "costPerTask": 0.76273,
-      "costPerTaskCny": 5.0891,
+      "costPerTaskCny": 5.0955,
       "valueScore": 42.81987072751825
     },
     {
@@ -2049,14 +2094,14 @@
         "cacheHit": 0.002,
         "blended3To1": 0.14,
         "cny": {
-          "input": 0.4671,
-          "output": 2.3353,
-          "cacheHit": 0.0133,
-          "blended3To1": 0.9341
+          "input": 0.4676,
+          "output": 2.3382,
+          "cacheHit": 0.0134,
+          "blended3To1": 0.9353
         }
       },
       "costPerTask": 0.07727,
-      "costPerTaskCny": 0.5156,
+      "costPerTaskCny": 0.5162,
       "valueScore": 527.5009706224924
     },
     {
@@ -2094,14 +2139,14 @@
         "cacheHit": 0.15,
         "blended3To1": 6,
         "cny": {
-          "input": 20.0166,
-          "output": 100.083,
-          "cacheHit": 1.0008,
-          "blended3To1": 40.0332
+          "input": 20.0418,
+          "output": 100.209,
+          "cacheHit": 1.0021,
+          "blended3To1": 40.0836
         }
       },
       "costPerTask": 6.44484,
-      "costPerTaskCny": 43.0013,
+      "costPerTaskCny": 43.0554,
       "valueScore": 9.550275879618424
     },
     {
@@ -2145,14 +2190,14 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6672,
-          "output": 3.3361,
-          "cacheHit": 0.0667,
-          "blended3To1": 1.3344
+          "input": 0.6681,
+          "output": 3.3403,
+          "cacheHit": 0.0668,
+          "blended3To1": 1.3361
         }
       },
       "costPerTask": 1.86519,
-      "costPerTaskCny": 12.4449,
+      "costPerTaskCny": 12.4606,
       "valueScore": 19.59049748283017
     },
     {
@@ -2193,14 +2238,14 @@
         "cacheHit": 0.044,
         "blended3To1": 1.98,
         "cny": {
-          "input": 8.8073,
-          "output": 26.4219,
-          "cacheHit": 0.2936,
-          "blended3To1": 13.211
+          "input": 8.8184,
+          "output": 26.4552,
+          "cacheHit": 0.2939,
+          "blended3To1": 13.2276
         }
       },
       "costPerTask": 1.76913,
-      "costPerTaskCny": 11.804,
+      "costPerTaskCny": 11.8188,
       "valueScore": 13.03465545211488
     },
     {
@@ -2231,14 +2276,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0083,
-          "output": 50.0415,
-          "cacheHit": 0.5004,
-          "blended3To1": 20.0166
+          "input": 10.0209,
+          "output": 50.1045,
+          "cacheHit": 0.501,
+          "blended3To1": 20.0418
         }
       },
       "costPerTask": 0.36737,
-      "costPerTaskCny": 2.4512,
+      "costPerTaskCny": 2.4543,
       "valueScore": 73.19596047581459
     },
     {
@@ -2314,14 +2359,14 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.6888,
-          "output": 133.444,
-          "cacheHit": 1.3344,
-          "blended3To1": 53.3776
+          "input": 26.7224,
+          "output": 133.612,
+          "cacheHit": 1.3361,
+          "blended3To1": 53.4448
         }
       },
       "costPerTask": 7.75555,
-      "costPerTaskCny": 51.7466,
+      "costPerTaskCny": 51.8117,
       "valueScore": 7.753157416301874
     },
     {
@@ -2365,14 +2410,14 @@
         "cacheHit": 0.016,
         "blended3To1": 0.23,
         "cny": {
-          "input": 1.0008,
-          "output": 3.1359,
-          "cacheHit": 0.1068,
-          "blended3To1": 1.5346
+          "input": 1.0021,
+          "output": 3.1399,
+          "cacheHit": 0.1069,
+          "blended3To1": 1.5365
         }
       },
       "costPerTask": 0.57155,
-      "costPerTaskCny": 3.8135,
+      "costPerTaskCny": 3.8183,
       "valueScore": 49.81191496806928
     },
     {
@@ -2410,14 +2455,14 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.3444,
-          "output": 66.722,
-          "cacheHit": 0.6672,
-          "blended3To1": 26.6888
+          "input": 13.3612,
+          "output": 66.806,
+          "cacheHit": 0.6681,
+          "blended3To1": 26.7224
         }
       },
       "costPerTask": 1.01438,
-      "costPerTaskCny": 6.7681,
+      "costPerTaskCny": 6.7767,
       "valueScore": 56.4482738224334
     },
     {
@@ -2450,14 +2495,14 @@
         "cacheHit": 0.003,
         "blended3To1": 0.1228,
         "cny": {
-          "input": 0.4671,
-          "output": 1.8749,
+          "input": 0.4676,
+          "output": 1.8772,
           "cacheHit": 0.02,
-          "blended3To1": 0.8193
+          "blended3To1": 0.8204
         }
       },
       "costPerTask": 0.0562,
-      "costPerTaskCny": 0.375,
+      "costPerTaskCny": 0.3754,
       "valueScore": 432.38434163701066
     },
     {
@@ -2488,14 +2533,14 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.3444,
-          "output": 66.722,
-          "cacheHit": 0.6672,
-          "blended3To1": 26.6888
+          "input": 13.3612,
+          "output": 66.806,
+          "cacheHit": 0.6681,
+          "blended3To1": 26.7224
         }
       },
       "costPerTask": 0.18358,
-      "costPerTaskCny": 1.2249,
+      "costPerTaskCny": 1.2264,
       "valueScore": 220.88462795511492
     },
     {
@@ -2541,14 +2586,14 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.6722,
-          "output": 33.361,
-          "cacheHit": 0.3336,
-          "blended3To1": 13.3444
+          "input": 6.6806,
+          "output": 33.403,
+          "cacheHit": 0.334,
+          "blended3To1": 13.3612
         }
       },
       "costPerTask": 0.96111,
-      "costPerTaskCny": 6.4127,
+      "costPerTaskCny": 6.4208,
       "valueScore": 53.469425976215
     },
     {
@@ -2592,14 +2637,14 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.3444,
-          "output": 66.722,
-          "cacheHit": 0.6672,
-          "blended3To1": 26.6888
+          "input": 13.3612,
+          "output": 66.806,
+          "cacheHit": 0.6681,
+          "blended3To1": 26.7224
         }
       },
       "costPerTask": 10.02062,
-      "costPerTaskCny": 66.8596,
+      "costPerTaskCny": 66.9438,
       "valueScore": 5.461737896457505
     },
     {
@@ -2632,14 +2677,14 @@
         "cacheHit": 0.17,
         "blended3To1": 1.7625,
         "cny": {
-          "input": 6.6722,
-          "output": 27.0224,
-          "cacheHit": 1.1343,
-          "blended3To1": 11.7598
+          "input": 6.6806,
+          "output": 27.0564,
+          "cacheHit": 1.1357,
+          "blended3To1": 11.7746
         }
       },
       "costPerTask": 0.61696,
-      "costPerTaskCny": 4.1165,
+      "costPerTaskCny": 4.1217,
       "valueScore": 17.87798236514523
     },
     {
@@ -2729,14 +2774,14 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.3444,
-          "output": 66.722,
-          "cacheHit": 0.6672,
-          "blended3To1": 26.6888
+          "input": 13.3612,
+          "output": 66.806,
+          "cacheHit": 0.6681,
+          "blended3To1": 26.7224
         }
       },
       "costPerTask": 0.51134,
-      "costPerTaskCny": 3.4118,
+      "costPerTaskCny": 3.4161,
       "valueScore": 50.06453631634529
     },
     {
@@ -2775,10 +2820,10 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6672,
-          "output": 3.3361,
-          "cacheHit": 0.0667,
-          "blended3To1": 1.3344
+          "input": 0.6681,
+          "output": 3.3403,
+          "cacheHit": 0.0668,
+          "blended3To1": 1.3361
         }
       },
       "costPerTask": 0.00557,
@@ -2817,14 +2862,14 @@
         "cacheHit": 0.006,
         "blended3To1": 0.525,
         "cny": {
-          "input": 2.0017,
-          "output": 8.0066,
-          "cacheHit": 0.04,
-          "blended3To1": 3.5029
+          "input": 2.0042,
+          "output": 8.0167,
+          "cacheHit": 0.0401,
+          "blended3To1": 3.5073
         }
       },
       "costPerTask": 0.45619,
-      "costPerTaskCny": 3.0438,
+      "costPerTaskCny": 3.0476,
       "valueScore": 63.00006576207282
     },
     {
@@ -2863,14 +2908,14 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.6722,
-          "output": 33.361,
-          "cacheHit": 0.3336,
-          "blended3To1": 13.3444
+          "input": 6.6806,
+          "output": 33.403,
+          "cacheHit": 0.334,
+          "blended3To1": 13.3612
         }
       },
       "costPerTask": 0.1688,
-      "costPerTaskCny": 1.1263,
+      "costPerTaskCny": 1.1277,
       "valueScore": 225.77014218009478
     },
     {
@@ -2908,14 +2953,14 @@
         "cacheHit": 0.01,
         "blended3To1": 0.175,
         "cny": {
-          "input": 0.6672,
-          "output": 2.6689,
-          "cacheHit": 0.0667,
-          "blended3To1": 1.1676
+          "input": 0.6681,
+          "output": 2.6722,
+          "cacheHit": 0.0668,
+          "blended3To1": 1.1691
         }
       },
       "costPerTask": 1.01628,
-      "costPerTaskCny": 6.7808,
+      "costPerTaskCny": 6.7894,
       "valueScore": 24.058330381390952
     },
     {
@@ -2946,14 +2991,14 @@
         "cacheHit": 0.02,
         "blended3To1": 0.11,
         "cny": {
-          "input": 0.5338,
-          "output": 1.3344,
-          "cacheHit": 0.1334,
-          "blended3To1": 0.7339
+          "input": 0.5344,
+          "output": 1.3361,
+          "cacheHit": 0.1336,
+          "blended3To1": 0.7349
         }
       },
       "costPerTask": 0.17319,
-      "costPerTaskCny": 1.1556,
+      "costPerTaskCny": 1.157,
       "valueScore": 34.58629251111496
     },
     {
@@ -2992,62 +3037,15 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.6722,
-          "output": 33.361,
-          "cacheHit": 0.3336,
-          "blended3To1": 13.3444
+          "input": 6.6806,
+          "output": 33.403,
+          "cacheHit": 0.334,
+          "blended3To1": 13.3612
         }
       },
       "costPerTask": 0.07134,
-      "costPerTaskCny": 0.476,
+      "costPerTaskCny": 0.4766,
       "valueScore": 412.3913652929633
-    },
-    {
-      "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
-      "displayName": "GPT-6.2 Astra",
-      "aliases": [],
-      "variant": "Low",
-      "creator": "OpenAI",
-      "creatorCn": "OpenAI",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-11-17",
-      "capability": {
-        "score": 45.65,
-        "benchmarks": {
-          "MMMU-Pro": 0.8509,
-          "Terminal-Bench": 0.5101
-        },
-        "domains": {
-          "工程": 50.55,
-          "金融会计": 45.09,
-          "法律": 45.62,
-          "医疗健康": 41.91,
-          "经济": 43.56,
-          "战略运营": 48.59
-        },
-        "groups": {
-          "Agent 任务": 0.5101,
-          "多模态": 0.8509
-        }
-      },
-      "price": {
-        "input": 8,
-        "output": 40,
-        "cacheHit": 0.4,
-        "blended3To1": 16,
-        "cny": {
-          "input": 53.3776,
-          "output": 266.888,
-          "cacheHit": 2.6689,
-          "blended3To1": 106.7552
-        }
-      },
-      "costPerTask": 0.66171,
-      "costPerTaskCny": 4.4151,
-      "valueScore": 68.98792522404074
     },
     {
       "slug": "cd26a386-4873-46ff-b853-d239050025a2",
@@ -3140,14 +3138,14 @@
         "cacheHit": 0.2,
         "blended3To1": 16,
         "cny": {
-          "input": 53.3776,
-          "output": 266.888,
-          "cacheHit": 1.3344,
-          "blended3To1": 106.7552
+          "input": 53.4448,
+          "output": 267.224,
+          "cacheHit": 1.3361,
+          "blended3To1": 106.8896
         }
       },
       "costPerTask": 3.09724,
-      "costPerTaskCny": 20.6654,
+      "costPerTaskCny": 20.6914,
       "valueScore": 17.3993620126306
     },
     {
@@ -3185,14 +3183,14 @@
         "cacheHit": 0.03,
         "blended3To1": 1.5,
         "cny": {
-          "input": 6.6722,
-          "output": 20.0166,
-          "cacheHit": 0.2002,
-          "blended3To1": 10.0083
+          "input": 6.6806,
+          "output": 20.0418,
+          "cacheHit": 0.2004,
+          "blended3To1": 10.0209
         }
       },
       "costPerTask": 1.67455,
-      "costPerTaskCny": 11.1729,
+      "costPerTaskCny": 11.187,
       "valueScore": 22.704607207906605
     },
     {
@@ -3232,14 +3230,14 @@
         "cacheHit": 0.042,
         "blended3To1": 1.2508,
         "cny": {
-          "input": 5.5646,
-          "output": 16.6872,
-          "cacheHit": 0.2802,
-          "blended3To1": 8.3456
+          "input": 5.5716,
+          "output": 16.7082,
+          "cacheHit": 0.2806,
+          "blended3To1": 8.3561
         }
       },
       "costPerTask": 1.03111,
-      "costPerTaskCny": 6.8798,
+      "costPerTaskCny": 6.8884,
       "valueScore": 33.52697578337908
     },
     {
@@ -3276,14 +3274,14 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.6888,
-          "output": 133.444,
-          "cacheHit": 1.3344,
-          "blended3To1": 53.3776
+          "input": 26.7224,
+          "output": 133.612,
+          "cacheHit": 1.3361,
+          "blended3To1": 53.4448
         }
       },
       "costPerTask": 7.06165,
-      "costPerTaskCny": 47.1167,
+      "costPerTaskCny": 47.1761,
       "valueScore": 7.152719265327508
     },
     {
@@ -3324,14 +3322,14 @@
         "cacheHit": 0.015,
         "blended3To1": 0.2625,
         "cny": {
-          "input": 1.0008,
-          "output": 4.0033,
-          "cacheHit": 0.1001,
-          "blended3To1": 1.7515
+          "input": 1.0021,
+          "output": 4.0084,
+          "cacheHit": 0.1002,
+          "blended3To1": 1.7537
         }
       },
       "costPerTask": 0.49203,
-      "costPerTaskCny": 3.2829,
+      "costPerTaskCny": 3.2871,
       "valueScore": 59.06143934312948
     },
     {
@@ -3370,14 +3368,14 @@
         "cacheHit": 0.01,
         "blended3To1": 0.15,
         "cny": {
-          "input": 0.6672,
-          "output": 2.0017,
-          "cacheHit": 0.0667,
-          "blended3To1": 1.0008
+          "input": 0.6681,
+          "output": 2.0042,
+          "cacheHit": 0.0668,
+          "blended3To1": 1.0021
         }
       },
       "costPerTask": 0.45148,
-      "costPerTaskCny": 3.0124,
+      "costPerTaskCny": 3.0162,
       "valueScore": 53.33569593337467
     },
     {
@@ -3408,14 +3406,14 @@
         "cacheHit": 0.015,
         "blended3To1": 0.2375,
         "cny": {
-          "input": 1.0008,
-          "output": 3.3361,
-          "cacheHit": 0.1001,
-          "blended3To1": 1.5846
+          "input": 1.0021,
+          "output": 3.3403,
+          "cacheHit": 0.1002,
+          "blended3To1": 1.5866
         }
       },
       "costPerTask": 0.58654,
-      "costPerTaskCny": 3.9135,
+      "costPerTaskCny": 3.9184,
       "valueScore": 34.319909980563985
     },
     {
@@ -3453,14 +3451,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0083,
-          "output": 50.0415,
-          "cacheHit": 0.5004,
-          "blended3To1": 20.0166
+          "input": 10.0209,
+          "output": 50.1045,
+          "cacheHit": 0.501,
+          "blended3To1": 20.0418
         }
       },
       "costPerTask": 3.16016,
-      "costPerTaskCny": 21.0852,
+      "costPerTaskCny": 21.1118,
       "valueScore": 17.109893169966078
     },
     {
@@ -3504,14 +3502,14 @@
         "cacheHit": 0.15,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0083,
-          "output": 50.0415,
-          "cacheHit": 1.0008,
-          "blended3To1": 20.0166
+          "input": 10.0209,
+          "output": 50.1045,
+          "cacheHit": 1.0021,
+          "blended3To1": 20.0418
         }
       },
       "costPerTask": 1.03908,
-      "costPerTaskCny": 6.9329,
+      "costPerTaskCny": 6.9417,
       "valueScore": 4.475112599607345
     },
     {
@@ -3554,14 +3552,14 @@
         "cacheHit": 0.003,
         "blended3To1": 0.135,
         "cny": {
-          "input": 0.4003,
-          "output": 2.402,
+          "input": 0.4008,
+          "output": 2.405,
           "cacheHit": 0.02,
-          "blended3To1": 0.9007
+          "blended3To1": 0.9019
         }
       },
       "costPerTask": 0.55232,
-      "costPerTaskCny": 3.6852,
+      "costPerTaskCny": 3.6898,
       "valueScore": 44.7385573580533
     },
     {
@@ -3605,14 +3603,14 @@
         "cacheHit": 0.04,
         "blended3To1": 0.2375,
         "cny": {
-          "input": 1.0008,
-          "output": 3.3361,
-          "cacheHit": 0.2669,
-          "blended3To1": 1.5846
+          "input": 1.0021,
+          "output": 3.3403,
+          "cacheHit": 0.2672,
+          "blended3To1": 1.5866
         }
       },
       "costPerTask": 0.50882,
-      "costPerTaskCny": 3.3949,
+      "costPerTaskCny": 3.3992,
       "valueScore": 26.767815730513732
     },
     {
@@ -3657,14 +3655,14 @@
         "cacheHit": 0.03,
         "blended3To1": 0.475,
         "cny": {
-          "input": 2.0017,
-          "output": 6.6722,
-          "cacheHit": 0.2002,
-          "blended3To1": 3.1693
+          "input": 2.0042,
+          "output": 6.6806,
+          "cacheHit": 0.2004,
+          "blended3To1": 3.1733
         }
       },
       "costPerTask": 1.17843,
-      "costPerTaskCny": 7.8627,
+      "costPerTaskCny": 7.8726,
       "valueScore": 26.034639308232137
     },
     {
@@ -3703,14 +3701,14 @@
         "cacheHit": 0.044,
         "blended3To1": 1.98,
         "cny": {
-          "input": 8.8073,
-          "output": 26.4219,
-          "cacheHit": 0.2936,
-          "blended3To1": 13.211
+          "input": 8.8184,
+          "output": 26.4552,
+          "cacheHit": 0.2939,
+          "blended3To1": 13.2276
         }
       },
       "costPerTask": 0.84853,
-      "costPerTaskCny": 5.6616,
+      "costPerTaskCny": 5.6687,
       "valueScore": 24.512981273496518
     },
     {
@@ -3750,14 +3748,14 @@
         "cacheHit": 0.07,
         "blended3To1": 1.05,
         "cny": {
-          "input": 4.6705,
-          "output": 14.0116,
-          "cacheHit": 0.4671,
-          "blended3To1": 7.0058
+          "input": 4.6764,
+          "output": 14.0293,
+          "cacheHit": 0.4676,
+          "blended3To1": 7.0146
         }
       },
       "costPerTask": 2.06173,
-      "costPerTaskCny": 13.7563,
+      "costPerTaskCny": 13.7736,
       "valueScore": 12.668972173853998
     },
     {
@@ -3800,14 +3798,14 @@
         "cacheHit": 0.15,
         "blended3To1": 0.2625,
         "cny": {
-          "input": 1.0008,
-          "output": 4.0033,
-          "cacheHit": 1.0008,
-          "blended3To1": 1.7515
+          "input": 1.0021,
+          "output": 4.0084,
+          "cacheHit": 1.0021,
+          "blended3To1": 1.7537
         }
       },
       "costPerTask": 0.34534,
-      "costPerTaskCny": 2.3042,
+      "costPerTaskCny": 2.3071,
       "valueScore": 11.061562518098107
     },
     {
@@ -3838,14 +3836,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0083,
-          "output": 50.0415,
-          "cacheHit": 0.5004,
-          "blended3To1": 20.0166
+          "input": 10.0209,
+          "output": 50.1045,
+          "cacheHit": 0.501,
+          "blended3To1": 20.0418
         }
       },
       "costPerTask": 0.79799,
-      "costPerTaskCny": 5.3243,
+      "costPerTaskCny": 5.3311,
       "valueScore": 51.54199927317386
     },
     {
@@ -3884,14 +3882,14 @@
         "cacheHit": 0.05,
         "blended3To1": 1.375,
         "cny": {
-          "input": 5.3378,
-          "output": 20.6838,
-          "cacheHit": 0.3336,
-          "blended3To1": 9.1743
+          "input": 5.3445,
+          "output": 20.7099,
+          "cacheHit": 0.334,
+          "blended3To1": 9.1858
         }
       },
       "costPerTask": 1.32151,
-      "costPerTaskCny": 8.8174,
+      "costPerTaskCny": 8.8285,
       "valueScore": 30.389478702393472
     },
     {
@@ -3939,14 +3937,14 @@
         "cacheHit": 0.006,
         "blended3To1": 0.525,
         "cny": {
-          "input": 2.0017,
-          "output": 8.0066,
-          "cacheHit": 0.04,
-          "blended3To1": 3.5029
+          "input": 2.0042,
+          "output": 8.0167,
+          "cacheHit": 0.0401,
+          "blended3To1": 3.5073
         }
       },
       "costPerTask": 0.60211,
-      "costPerTaskCny": 4.0174,
+      "costPerTaskCny": 4.0225,
       "valueScore": 53.810765474747136
     },
     {
@@ -3987,14 +3985,14 @@
         "cacheHit": 0.26,
         "blended3To1": 2.15,
         "cny": {
-          "input": 9.3411,
-          "output": 29.3577,
-          "cacheHit": 1.7348,
-          "blended3To1": 14.3452
+          "input": 9.3528,
+          "output": 29.3946,
+          "cacheHit": 1.737,
+          "blended3To1": 14.3633
         }
       },
       "costPerTask": 3.30183,
-      "costPerTaskCny": 22.0305,
+      "costPerTaskCny": 22.0582,
       "valueScore": 10.860643945933013
     },
     {
@@ -4036,14 +4034,14 @@
         "cacheHit": 0.26,
         "blended3To1": 2.15,
         "cny": {
-          "input": 9.3411,
-          "output": 29.3577,
-          "cacheHit": 1.7348,
-          "blended3To1": 14.3452
+          "input": 9.3528,
+          "output": 29.3946,
+          "cacheHit": 1.737,
+          "blended3To1": 14.3633
         }
       },
       "costPerTask": 5.08249,
-      "costPerTaskCny": 33.9114,
+      "costPerTaskCny": 33.9541,
       "valueScore": 8.200704772660645
     },
     {
@@ -4084,14 +4082,14 @@
         "cacheHit": 0.075,
         "blended3To1": 2.25,
         "cny": {
-          "input": 10.0083,
-          "output": 30.0249,
-          "cacheHit": 0.5004,
-          "blended3To1": 15.0125
+          "input": 10.0209,
+          "output": 30.0627,
+          "cacheHit": 0.501,
+          "blended3To1": 15.0313
         }
       },
       "costPerTask": 3.26813,
-      "costPerTaskCny": 21.8056,
+      "costPerTaskCny": 21.8331,
       "valueScore": 13.093114410993442
     },
     {
@@ -4135,14 +4133,14 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.6888,
-          "output": 133.444,
-          "cacheHit": 1.3344,
-          "blended3To1": 53.3776
+          "input": 26.7224,
+          "output": 133.612,
+          "cacheHit": 1.3361,
+          "blended3To1": 53.4448
         }
       },
       "costPerTask": 6.95204,
-      "costPerTaskCny": 46.3854,
+      "costPerTaskCny": 46.4438,
       "valueScore": 6.290239987111696
     }
   ],
@@ -4154,9 +4152,9 @@
         "value": 64.77
       },
       {
-        "slug": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
+        "slug": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
         "rank": 2,
-        "value": 62.19
+        "value": 64.03
       },
       {
         "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
@@ -4466,9 +4464,9 @@
         "value": 221
       },
       {
-        "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
+        "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
         "rank": 4,
-        "value": 68.9879
+        "value": 112
       },
       {
         "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
@@ -4613,19 +4611,19 @@
         "value": 116
       },
       {
-        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+        "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
         "rank": 10,
+        "value": 112
+      },
+      {
+        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+        "rank": 11,
         "value": 108
       },
       {
         "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
-        "rank": 11,
-        "value": 73.196
-      },
-      {
-        "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
         "rank": 12,
-        "value": 68.9879
+        "value": 73.196
       },
       {
         "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
@@ -5106,9 +5104,9 @@
         "value": 64.77
       },
       {
-        "slug": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
+        "slug": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
         "rank": 2,
-        "value": 62.19
+        "value": 64.03
       },
       {
         "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
@@ -5333,9 +5331,9 @@
         "value": 221
       },
       {
-        "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
+        "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
         "rank": 4,
-        "value": 68.9879
+        "value": 112
       },
       {
         "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
@@ -5425,19 +5423,19 @@
         "value": 149
       },
       {
-        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+        "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
         "rank": 7,
+        "value": 112
+      },
+      {
+        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
+        "rank": 8,
         "value": 108
       },
       {
         "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
-        "rank": 8,
-        "value": 73.196
-      },
-      {
-        "slug": "cc93ecfd-845e-455d-9642-6799d7133b7e",
         "rank": 9,
-        "value": 68.9879
+        "value": 73.196
       },
       {
         "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
