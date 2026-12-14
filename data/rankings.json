@@ -6,7 +6,7 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-12-13T09:13:53.467Z",
+    "fetchedAt": "2026-12-14T09:37:31.888Z",
     "fx": {
       "usdCny": 6.6806,
       "rateDate": "2026-12-11",
@@ -115,18 +115,18 @@
       "withCostPerTask": 121,
       "withBenchmarks": 86,
       "withDomains": 38,
-      "withReleaseDate": 86
+      "withReleaseDate": 38
     },
     "completeness": {
       "models": 86,
       "benchmarks": 86,
       "domains": 38,
       "groups": 86,
-      "releaseDates": 86,
+      "releaseDates": 38,
       "benchmarkPct": 100,
       "domainPct": 44,
       "groupPct": 100,
-      "releaseDatePct": 100
+      "releaseDatePct": 44
     },
     "degraded": null
   },
@@ -191,7 +191,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 256000,
-      "releaseDate": "2026-08-30",
+      "releaseDate": null,
       "capability": {
         "score": 13.72,
         "benchmarks": {
@@ -239,7 +239,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-07-21",
+      "releaseDate": null,
       "capability": {
         "score": 11.66,
         "benchmarks": {
@@ -335,7 +335,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1024000,
-      "releaseDate": "2026-11-23",
+      "releaseDate": null,
       "capability": {
         "score": 31.29,
         "benchmarks": {
@@ -419,7 +419,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-28",
+      "releaseDate": null,
       "capability": {
         "score": 58.36,
         "benchmarks": {
@@ -459,7 +459,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-07-15",
+      "releaseDate": null,
       "capability": {
         "score": 12.53,
         "benchmarks": {
@@ -509,7 +509,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-21",
+      "releaseDate": null,
       "capability": {
         "score": 26.83,
         "benchmarks": {
@@ -555,7 +555,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 512000,
-      "releaseDate": "2026-08-06",
+      "releaseDate": null,
       "capability": {
         "score": 14.16,
         "benchmarks": {
@@ -650,7 +650,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-07",
+      "releaseDate": null,
       "capability": {
         "score": 23.08,
         "benchmarks": {
@@ -690,7 +690,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-08-26",
+      "releaseDate": null,
       "capability": {
         "score": 27.74,
         "benchmarks": {
@@ -782,7 +782,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": "2026-06-09",
+      "releaseDate": null,
       "capability": {
         "score": 3.37,
         "benchmarks": {
@@ -886,7 +886,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-21",
+      "releaseDate": null,
       "capability": {
         "score": 29.94,
         "benchmarks": {
@@ -930,7 +930,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-28",
+      "releaseDate": null,
       "capability": {
         "score": 41.48,
         "benchmarks": {
@@ -1025,7 +1025,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-29",
+      "releaseDate": null,
       "capability": {
         "score": 23.08,
         "benchmarks": {
@@ -1065,7 +1065,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-08-11",
+      "releaseDate": null,
       "capability": {
         "score": 5.53,
         "benchmarks": {
@@ -1159,7 +1159,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 128000,
-      "releaseDate": "2026-10-27",
+      "releaseDate": null,
       "capability": {
         "score": 1.71,
         "benchmarks": {
@@ -1199,7 +1199,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 192000,
-      "releaseDate": "2026-05-20",
+      "releaseDate": null,
       "capability": {
         "score": 6.24,
         "benchmarks": {
@@ -1303,7 +1303,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1048576,
-      "releaseDate": "2026-10-15",
+      "releaseDate": null,
       "capability": {
         "score": 24.88,
         "benchmarks": {
@@ -1350,7 +1350,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1048576,
-      "releaseDate": "2026-10-12",
+      "releaseDate": null,
       "capability": {
         "score": 40.53,
         "benchmarks": {
@@ -1390,7 +1390,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": "2026-03-16",
+      "releaseDate": null,
       "capability": {
         "score": 4.3,
         "benchmarks": {
@@ -1444,7 +1444,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 983616,
-      "releaseDate": "2026-12-04",
+      "releaseDate": null,
       "capability": {
         "score": 22.83,
         "benchmarks": {
@@ -1482,7 +1482,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-07",
+      "releaseDate": null,
       "capability": {
         "score": 34.59,
         "benchmarks": {
@@ -1526,7 +1526,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-07",
+      "releaseDate": null,
       "capability": {
         "score": 18.62,
         "benchmarks": {
@@ -1570,7 +1570,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-22",
+      "releaseDate": null,
       "capability": {
         "score": 34.75,
         "benchmarks": {
@@ -1616,7 +1616,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 131072,
-      "releaseDate": "2026-08-10",
+      "releaseDate": null,
       "capability": {
         "score": 6.31,
         "benchmarks": {
@@ -1766,7 +1766,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 262144,
-      "releaseDate": "2026-06-04",
+      "releaseDate": null,
       "capability": {
         "score": 11.76,
         "benchmarks": {
@@ -1921,7 +1921,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": "2026-04-02",
+      "releaseDate": null,
       "capability": {
         "score": 3.97,
         "benchmarks": {
@@ -2213,7 +2213,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-08-13",
+      "releaseDate": null,
       "capability": {
         "score": 23.06,
         "benchmarks": {
@@ -2259,7 +2259,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-11-12",
+      "releaseDate": null,
       "capability": {
         "score": 26.89,
         "benchmarks": {
@@ -2297,7 +2297,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 524288,
-      "releaseDate": "2026-12-03",
+      "releaseDate": null,
       "capability": {
         "score": 10.85,
         "benchmarks": {
@@ -2383,7 +2383,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": "2026-08-26",
+      "releaseDate": null,
       "capability": {
         "score": 28.47,
         "benchmarks": {
@@ -2478,7 +2478,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1048576,
-      "releaseDate": "2026-11-16",
+      "releaseDate": null,
       "capability": {
         "score": 24.3,
         "benchmarks": {
@@ -2516,7 +2516,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-11-17",
+      "releaseDate": null,
       "capability": {
         "score": 40.55,
         "benchmarks": {
@@ -2658,7 +2658,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-07-15",
+      "releaseDate": null,
       "capability": {
         "score": 11.03,
         "benchmarks": {
@@ -2751,7 +2751,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-28",
+      "releaseDate": null,
       "capability": {
         "score": 25.6,
         "benchmarks": {
@@ -2795,7 +2795,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-22",
+      "releaseDate": null,
       "capability": {
         "score": 9.67,
         "benchmarks": {
@@ -2843,7 +2843,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-17",
+      "releaseDate": null,
       "capability": {
         "score": 28.74,
         "benchmarks": {
@@ -2883,7 +2883,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-26",
+      "releaseDate": null,
       "capability": {
         "score": 38.11,
         "benchmarks": {
@@ -2974,7 +2974,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 262144,
-      "releaseDate": "2026-10-27",
+      "releaseDate": null,
       "capability": {
         "score": 5.99,
         "benchmarks": {
@@ -3012,7 +3012,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-26",
+      "releaseDate": null,
       "capability": {
         "score": 29.42,
         "benchmarks": {
@@ -3058,7 +3058,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": "2026-04-02",
+      "releaseDate": null,
       "capability": {
         "score": 4.38,
         "benchmarks": {
@@ -3251,7 +3251,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-30",
+      "releaseDate": null,
       "capability": {
         "score": 50.51,
         "benchmarks": {
@@ -3297,7 +3297,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-19",
+      "releaseDate": null,
       "capability": {
         "score": 29.06,
         "benchmarks": {
@@ -3343,7 +3343,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-11-07",
+      "releaseDate": null,
       "capability": {
         "score": 24.08,
         "benchmarks": {
@@ -3389,7 +3389,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1024000,
-      "releaseDate": "2026-11-20",
+      "releaseDate": null,
       "capability": {
         "score": 20.13,
         "benchmarks": {
@@ -3472,7 +3472,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": "2026-04-29",
+      "releaseDate": null,
       "capability": {
         "score": 4.65,
         "benchmarks": {
@@ -3678,7 +3678,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-08-13",
+      "releaseDate": null,
       "capability": {
         "score": 20.8,
         "benchmarks": {
@@ -3769,7 +3769,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 131072,
-      "releaseDate": "2025-08-05",
+      "releaseDate": null,
       "capability": {
         "score": 3.82,
         "benchmarks": {
@@ -3819,7 +3819,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-11-12",
+      "releaseDate": null,
       "capability": {
         "score": 41.13,
         "benchmarks": {
