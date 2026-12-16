@@ -68,6 +68,9 @@ jobs:
           if(!groups) bad.push('本站分组雷达（groups）全空');
           if(!dom) bad.push('领域分全空（domains 0/'+n+'）—— 详情页没取到 capabilities');
           if(!date) bad.push('发布日期全空（releaseDate 0/'+n+'）');
+          // 🔴 2026-12-16：列表页删掉 releases 表后 releaseDate 从 100% 掉到 44%，只查「全空」拦不住。
+          //    正常应接近 100%，按比例兜底；详情页 releases 表是新的来源（见 sync-aa.mjs）。
+          else if(pct(date,n)<90) bad.push('发布日期覆盖偏低（'+date+'/'+n+' = '+pct(date,n)+'%），疑似 releases 表部分失效');
           if(d.meta&&d.meta.degraded) console.log('⚠️ meta.degraded:',d.meta.degraded);
           if(bad.length){ console.error('产物自检失败：'); bad.forEach(x=>console.error('  - '+x)); process.exit(1); }
           console.log('产物自检通过');
