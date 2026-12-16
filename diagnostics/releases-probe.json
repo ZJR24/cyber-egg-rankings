@@ -1,0 +1,79 @@
+{
+  "at": "2026-12-16T08:56:34.005Z",
+  "htmlLen": 1328982,
+  "flightLen": 431523,
+  "counts": {
+    "\"releases\":": 0,
+    "\"releaseDate\":": 0,
+    "\"releaseDate\"": 0,
+    "releaseDate": 0,
+    "\"initialModels\":": 1,
+    "\"models\":": 4,
+    "\"release\":": 299
+  },
+  "releaseArrays": [],
+  "baseLen": 299,
+  "baseKeys": [
+    "id",
+    "release",
+    "name",
+    "shortName",
+    "suffix",
+    "deprecated",
+    "isReasoning",
+    "isOpenWeights",
+    "parameters",
+    "priceClass",
+    "modelCreatorName",
+    "modelCreatorColor",
+    "modelCreatorLogo",
+    "contextWindowTokens",
+    "intelligenceIndex",
+    "omniscience",
+    "scores",
+    "price1mInputTokens",
+    "price1mOutputTokens",
+    "cacheHitPrice",
+    "cacheWritePrice"
+  ],
+  "baseSample": [
+    {
+      "id": "0121d27b-5b8a-4901-8684-80589cc6d40d",
+      "name": "JT-35B-Flash",
+      "release": {
+        "slug": "jt-35b-flash",
+        "name": "JT-35B-Flash"
+      }
+    },
+    {
+      "id": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
+      "name": "MiniMax-M4 (Max)",
+      "release": {
+        "slug": "minimax-m4",
+        "name": "MiniMax-M4"
+      }
+    },
+    {
+      "id": "0179b427-93dc-415c-bb4c-f980ddf8d088",
+      "name": "Qwen3.5 Omni Plus",
+      "release": {
+        "slug": "qwen3-5-omni-plus",
+        "name": "Qwen3.5 Omni Plus"
+      }
+    },
+    {
+      "id": "018c60e8-e908-431a-ba57-c840b1df3987",
+      "name": "Nova 2.0 Omni (Medium)",
+      "release": {
+        "slug": "nova-2-0-omni",
+        "name": "Nova 2.0 Omni"
+      }
+    }
+  ],
+  "releaseItemCount": 0,
+  "releaseItemKeys": null,
+  "releaseItemSample": [],
+  "dateSlugCount": 0,
+  "baseReleaseMatch": 0,
+  "ctxAll": []
+}
