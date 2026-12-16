@@ -6,7 +6,7 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-12-15T15:34:04.010Z",
+    "fetchedAt": "2026-12-16T09:03:38.454Z",
     "fx": {
       "usdCny": 6.6986,
       "rateDate": "2026-12-15",
@@ -105,28 +105,28 @@
       "overseas": 32.38
     },
     "counts": {
-      "scraped": 301,
+      "scraped": 299,
       "excludedNoPrice": 19,
-      "variants": 122,
-      "models": 86,
+      "variants": 120,
+      "models": 85,
       "all": 60,
       "domestic": 17,
       "overseas": 43,
-      "withCostPerTask": 121,
-      "withBenchmarks": 86,
+      "withCostPerTask": 119,
+      "withBenchmarks": 85,
       "withDomains": 38,
-      "withReleaseDate": 38
+      "withReleaseDate": 85
     },
     "completeness": {
-      "models": 86,
-      "benchmarks": 86,
+      "models": 85,
+      "benchmarks": 85,
       "domains": 38,
-      "groups": 86,
-      "releaseDates": 38,
+      "groups": 85,
+      "releaseDates": 85,
       "benchmarkPct": 100,
-      "domainPct": 44,
+      "domainPct": 45,
       "groupPct": 100,
-      "releaseDatePct": 44
+      "releaseDatePct": 100
     },
     "degraded": null
   },
@@ -191,7 +191,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-30",
       "capability": {
         "score": 13.72,
         "benchmarks": {
@@ -239,7 +239,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-07-21",
       "capability": {
         "score": 11.66,
         "benchmarks": {
@@ -335,7 +335,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1024000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-23",
       "capability": {
         "score": 31.29,
         "benchmarks": {
@@ -419,7 +419,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-28",
       "capability": {
         "score": 58.36,
         "benchmarks": {
@@ -459,7 +459,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-07-15",
       "capability": {
         "score": 12.53,
         "benchmarks": {
@@ -509,7 +509,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-21",
       "capability": {
         "score": 26.83,
         "benchmarks": {
@@ -555,7 +555,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 512000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-06",
       "capability": {
         "score": 14.16,
         "benchmarks": {
@@ -650,7 +650,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-07",
       "capability": {
         "score": 23.08,
         "benchmarks": {
@@ -690,7 +690,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-26",
       "capability": {
         "score": 27.74,
         "benchmarks": {
@@ -783,7 +783,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-06-09",
       "capability": {
         "score": 3.37,
         "benchmarks": {
@@ -887,7 +887,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-21",
       "capability": {
         "score": 29.94,
         "benchmarks": {
@@ -931,7 +931,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-28",
       "capability": {
         "score": 41.48,
         "benchmarks": {
@@ -1026,7 +1026,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-29",
       "capability": {
         "score": 23.08,
         "benchmarks": {
@@ -1066,7 +1066,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-11",
       "capability": {
         "score": 5.53,
         "benchmarks": {
@@ -1160,7 +1160,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 128000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-27",
       "capability": {
         "score": 1.71,
         "benchmarks": {
@@ -1200,7 +1200,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 192000,
-      "releaseDate": null,
+      "releaseDate": "2026-05-20",
       "capability": {
         "score": 6.24,
         "benchmarks": {
@@ -1304,7 +1304,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-10-15",
       "capability": {
         "score": 24.88,
         "benchmarks": {
@@ -1351,7 +1351,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-10-12",
       "capability": {
         "score": 40.53,
         "benchmarks": {
@@ -1391,7 +1391,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-03-16",
       "capability": {
         "score": 4.3,
         "benchmarks": {
@@ -1445,7 +1445,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 983616,
-      "releaseDate": null,
+      "releaseDate": "2026-12-04",
       "capability": {
         "score": 22.83,
         "benchmarks": {
@@ -1483,7 +1483,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-07",
       "capability": {
         "score": 34.59,
         "benchmarks": {
@@ -1527,7 +1527,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-07",
       "capability": {
         "score": 18.62,
         "benchmarks": {
@@ -1571,7 +1571,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-22",
       "capability": {
         "score": 34.75,
         "benchmarks": {
@@ -1617,7 +1617,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 131072,
-      "releaseDate": null,
+      "releaseDate": "2026-08-10",
       "capability": {
         "score": 6.31,
         "benchmarks": {
@@ -1767,7 +1767,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 262144,
-      "releaseDate": null,
+      "releaseDate": "2026-06-04",
       "capability": {
         "score": 11.76,
         "benchmarks": {
@@ -1922,7 +1922,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-04-02",
       "capability": {
         "score": 3.97,
         "benchmarks": {
@@ -1947,20 +1947,20 @@
         }
       },
       "price": {
-        "input": 0.09,
+        "input": 0.08,
         "output": 0.3,
         "cacheHit": 0.05,
-        "blended3To1": 0.1425,
+        "blended3To1": 0.135,
         "cny": {
-          "input": 0.6029,
+          "input": 0.5359,
           "output": 2.0096,
           "cacheHit": 0.3349,
-          "blended3To1": 0.9546
+          "blended3To1": 0.9043
         }
       },
-      "costPerTask": 0.15757,
-      "costPerTaskCny": 1.0555,
-      "valueScore": 25.195151361299743
+      "costPerTask": 0.15118,
+      "costPerTaskCny": 1.0127,
+      "valueScore": 26.26008731313666
     },
     {
       "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
@@ -2202,6 +2202,52 @@
       "valueScore": 19.59049748283017
     },
     {
+      "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+      "displayName": "DeepSeek V4.1 Flash 1214",
+      "aliases": [
+        "深度求索"
+      ],
+      "variant": "Max",
+      "creator": "DeepSeek",
+      "creatorCn": "深度求索",
+      "region": "cn",
+      "isReasoning": true,
+      "isOpenWeights": true,
+      "contextWindowTokens": 1000000,
+      "releaseDate": "2026-12-14",
+      "capability": {
+        "score": 40.64,
+        "benchmarks": {
+          "Terminal-Bench": 0.5303
+        },
+        "domains": {
+          "工程": 44.64,
+          "金融会计": 45.49,
+          "法律": 40,
+          "经济": 42.67,
+          "战略运营": 53.47
+        },
+        "groups": {
+          "Agent 任务": 0.5303
+        }
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cacheHit": 0.006,
+        "blended3To1": 0.525,
+        "cny": {
+          "input": 2.0096,
+          "output": 8.0383,
+          "cacheHit": 0.0402,
+          "blended3To1": 3.5168
+        }
+      },
+      "costPerTask": 0.85748,
+      "costPerTaskCny": 5.7439,
+      "valueScore": 47.39469142137426
+    },
+    {
       "slug": "83173329-c09a-41f1-a028-a282a5f908d7",
       "displayName": "DeepSeek V4 Pro 0813",
       "aliases": [
@@ -2214,7 +2260,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-13",
       "capability": {
         "score": 23.06,
         "benchmarks": {
@@ -2260,7 +2306,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-12",
       "capability": {
         "score": 26.89,
         "benchmarks": {
@@ -2298,7 +2344,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 524288,
-      "releaseDate": null,
+      "releaseDate": "2026-12-03",
       "capability": {
         "score": 10.85,
         "benchmarks": {
@@ -2384,7 +2430,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-26",
       "capability": {
         "score": 28.47,
         "benchmarks": {
@@ -2479,7 +2525,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1048576,
-      "releaseDate": null,
+      "releaseDate": "2026-11-16",
       "capability": {
         "score": 24.3,
         "benchmarks": {
@@ -2517,7 +2563,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-17",
       "capability": {
         "score": 40.55,
         "benchmarks": {
@@ -2659,7 +2705,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-07-15",
       "capability": {
         "score": 11.03,
         "benchmarks": {
@@ -2752,7 +2798,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-28",
       "capability": {
         "score": 25.6,
         "benchmarks": {
@@ -2796,7 +2842,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-22",
       "capability": {
         "score": 9.67,
         "benchmarks": {
@@ -2832,48 +2878,6 @@
       "valueScore": 1736.0861759425493
     },
     {
-      "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
-      "displayName": "DeepSeek V4.1 Flash 1017",
-      "aliases": [
-        "深度求索"
-      ],
-      "variant": "High",
-      "creator": "DeepSeek",
-      "creatorCn": "深度求索",
-      "region": "cn",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": null,
-      "capability": {
-        "score": 28.74,
-        "benchmarks": {
-          "MMMU-Pro": 0.7971,
-          "Terminal-Bench": 0.2879
-        },
-        "domains": {},
-        "groups": {
-          "Agent 任务": 0.2879,
-          "多模态": 0.7971
-        }
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cacheHit": 0.006,
-        "blended3To1": 0.525,
-        "cny": {
-          "input": 2.0096,
-          "output": 8.0383,
-          "cacheHit": 0.0402,
-          "blended3To1": 3.5168
-        }
-      },
-      "costPerTask": 0.45619,
-      "costPerTaskCny": 3.0558,
-      "valueScore": 63.00006576207282
-    },
-    {
       "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
       "displayName": "GPT-6.1 Terra",
       "aliases": [],
@@ -2884,7 +2888,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-26",
       "capability": {
         "score": 38.11,
         "benchmarks": {
@@ -2975,7 +2979,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 262144,
-      "releaseDate": null,
+      "releaseDate": "2026-10-27",
       "capability": {
         "score": 5.99,
         "benchmarks": {
@@ -3013,7 +3017,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-26",
       "capability": {
         "score": 29.42,
         "benchmarks": {
@@ -3059,7 +3063,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-04-02",
       "capability": {
         "score": 4.38,
         "benchmarks": {
@@ -3252,7 +3256,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-09-30",
       "capability": {
         "score": 50.51,
         "benchmarks": {
@@ -3298,7 +3302,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-10-19",
       "capability": {
         "score": 29.06,
         "benchmarks": {
@@ -3344,7 +3348,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-07",
       "capability": {
         "score": 24.08,
         "benchmarks": {
@@ -3390,7 +3394,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1024000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-20",
       "capability": {
         "score": 20.13,
         "benchmarks": {
@@ -3473,7 +3477,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 256000,
-      "releaseDate": null,
+      "releaseDate": "2026-04-29",
       "capability": {
         "score": 4.65,
         "benchmarks": {
@@ -3679,7 +3683,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-08-13",
       "capability": {
         "score": 20.8,
         "benchmarks": {
@@ -3770,7 +3774,7 @@
       "isReasoning": true,
       "isOpenWeights": true,
       "contextWindowTokens": 131072,
-      "releaseDate": null,
+      "releaseDate": "2025-08-05",
       "capability": {
         "score": 3.82,
         "benchmarks": {
@@ -3820,7 +3824,7 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": null,
+      "releaseDate": "2026-11-12",
       "capability": {
         "score": 41.13,
         "benchmarks": {
@@ -3892,61 +3896,6 @@
       "costPerTask": 1.32151,
       "costPerTaskCny": 8.8523,
       "valueScore": 30.389478702393472
-    },
-    {
-      "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
-      "displayName": "DeepSeek V4.1 Flash 1017",
-      "aliases": [
-        "深度求索"
-      ],
-      "variant": "Max",
-      "creator": "DeepSeek",
-      "creatorCn": "深度求索",
-      "region": "cn",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-17",
-      "capability": {
-        "score": 32.4,
-        "benchmarks": {
-          "HLE": 0.4333,
-          "SciCode": 0.559,
-          "MMMU-Pro": 0.8064,
-          "Terminal-Bench": 0.3384,
-          "CritPT": 0.24
-        },
-        "domains": {
-          "工程": 37.47,
-          "金融会计": 42.16,
-          "法律": 37.73,
-          "医疗健康": 41.32,
-          "经济": 38.49,
-          "战略运营": 49.22
-        },
-        "groups": {
-          "编程": 0.559,
-          "数学推理": 0.4333,
-          "Agent 任务": 0.3384,
-          "多模态": 0.8064,
-          "自我批判": 0.24
-        }
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cacheHit": 0.006,
-        "blended3To1": 0.525,
-        "cny": {
-          "input": 2.0096,
-          "output": 8.0383,
-          "cacheHit": 0.0402,
-          "blended3To1": 3.5168
-        }
-      },
-      "costPerTask": 0.60211,
-      "costPerTaskCny": 4.0333,
-      "valueScore": 53.810765474747136
     },
     {
       "slug": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
@@ -4228,39 +4177,39 @@
         "value": 40.76
       },
       {
-        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+        "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
         "rank": 17,
+        "value": 40.64
+      },
+      {
+        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+        "rank": 18,
         "value": 40.4
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 18,
+        "rank": 19,
         "value": 38.02
       },
       {
         "slug": "7d064a11-6e78-4030-b535-cdf940615041",
-        "rank": 19,
+        "rank": 20,
         "value": 36.54
       },
       {
         "slug": "59627802-1546-422c-9a65-65b61c022d36",
-        "rank": 20,
+        "rank": 21,
         "value": 35.37
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-        "rank": 21,
+        "rank": 22,
         "value": 34.57
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-        "rank": 22,
-        "value": 32.66
-      },
-      {
-        "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
         "rank": 23,
-        "value": 32.4
+        "value": 32.66
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
@@ -4470,19 +4419,19 @@
         "value": 112
       },
       {
-        "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
-        "rank": 5,
-        "value": 53.8108
-      },
-      {
         "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
-        "rank": 6,
+        "rank": 5,
         "value": 51.542
       },
       {
         "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 7,
+        "rank": 6,
         "value": 49.983
+      },
+      {
+        "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+        "rank": 7,
+        "value": 47.3947
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
@@ -4627,49 +4576,49 @@
         "value": 73.196
       },
       {
-        "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
-        "rank": 13,
-        "value": 63.0001
-      },
-      {
         "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
-        "rank": 14,
+        "rank": 13,
         "value": 62.0935
       },
       {
         "slug": "4151e667-9456-4c94-907f-2526f9dc88af",
-        "rank": 15,
+        "rank": 14,
         "value": 59.0793
       },
       {
         "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
-        "rank": 16,
+        "rank": 15,
         "value": 59.0614
       },
       {
         "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
-        "rank": 17,
+        "rank": 16,
         "value": 53.3357
       },
       {
         "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
-        "rank": 18,
+        "rank": 17,
         "value": 50.0645
       },
       {
         "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 19,
+        "rank": 18,
         "value": 49.983
       },
       {
         "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-        "rank": 20,
+        "rank": 19,
         "value": 49.8119
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 21,
+        "rank": 20,
         "value": 47.5562
+      },
+      {
+        "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+        "rank": 21,
+        "value": 47.3947
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
@@ -4722,14 +4671,14 @@
         "value": 26.7678
       },
       {
-        "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
+        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
         "rank": 32,
-        "value": 26.0346
+        "value": 26.2601
       },
       {
-        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
         "rank": 33,
-        "value": 25.1952
+        "value": 26.0346
       },
       {
         "slug": "e94c7595-a320-4c88-8f07-d9fd50fc4595",
@@ -4864,24 +4813,24 @@
         "value": 41.68
       },
       {
-        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+        "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
         "rank": 5,
+        "value": 40.64
+      },
+      {
+        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+        "rank": 6,
         "value": 40.4
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-        "rank": 6,
+        "rank": 7,
         "value": 34.57
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-        "rank": 7,
-        "value": 32.66
-      },
-      {
-        "slug": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
         "rank": 8,
-        "value": 32.4
+        "value": 32.66
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
@@ -4946,24 +4895,24 @@
         "value": 116
       },
       {
-        "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
-        "rank": 4,
-        "value": 63.0001
-      },
-      {
         "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
-        "rank": 5,
+        "rank": 4,
         "value": 59.0614
       },
       {
         "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-        "rank": 6,
+        "rank": 5,
         "value": 49.8119
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 7,
+        "rank": 6,
         "value": 47.5562
+      },
+      {
+        "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+        "rank": 7,
+        "value": 47.3947
       },
       {
         "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
@@ -5028,29 +4977,29 @@
         "value": 116
       },
       {
-        "slug": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
-        "rank": 4,
-        "value": 63.0001
-      },
-      {
         "slug": "4151e667-9456-4c94-907f-2526f9dc88af",
-        "rank": 5,
+        "rank": 4,
         "value": 59.0793
       },
       {
         "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
-        "rank": 6,
+        "rank": 5,
         "value": 59.0614
       },
       {
         "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-        "rank": 7,
+        "rank": 6,
         "value": 49.8119
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 8,
+        "rank": 7,
         "value": 47.5562
+      },
+      {
+        "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+        "rank": 8,
+        "value": 47.3947
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
@@ -5484,14 +5433,14 @@
         "value": 26.7678
       },
       {
-        "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
+        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
         "rank": 19,
-        "value": 26.0346
+        "value": 26.2601
       },
       {
-        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
         "rank": 20,
-        "value": 25.1952
+        "value": 26.0346
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
