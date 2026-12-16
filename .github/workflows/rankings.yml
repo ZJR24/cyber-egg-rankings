@@ -37,18 +37,9 @@ jobs:
       - name: 抓 AA 模型榜
         run: node scripts/sync-aa.mjs
 
-      - name: 提交产物
-        run: |
-          git config user.name  "rankings-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add data/rankings.json
-          if git diff --cached --quiet; then
-            echo "内容无变化，不提交"
-          else
-            git commit -m "chore: AA 模型榜 $(date -u +%F)"
-            git push
-          fi
-
+      # 🔴 2026-12-16：自检必须放在「提交产物」之前 —— 原来先 commit 再自检，
+      #    自检失败也已经在仓库里了，云函数 08:30 照读不误（它只查条数 ≥40 和 36h 新鲜度）。
+      #    现在自检不过 ⇒ 不提交 ⇒ 镜像继续保留上一版好数据。
       - name: 产物自检
         run: |
           node -e "
@@ -80,3 +71,15 @@ jobs:
           if(bad.length){ console.error('产物自检失败：'); bad.forEach(x=>console.error('  - '+x)); process.exit(1); }
           console.log('产物自检通过');
           "
+
+      - name: 提交产物
+        run: |
+          git config user.name  "rankings-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/rankings.json
+          if git diff --cached --quiet; then
+            echo "内容无变化，不提交"
+          else
+            git commit -m "chore: AA 模型榜 $(date -u +%F)"
+            git push
+          fi
