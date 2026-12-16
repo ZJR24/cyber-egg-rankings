@@ -417,7 +417,12 @@ async function main() {
   console.log(`[sync] 列表页 scores 覆盖 ${scoreRows.length}/${base.length} 行，其中带分项 ${rowsWithBench.length} 行`
     + ` ⇒ ${inlineBench ? '列表页可取分项' : '必须抓详情页'}`);
 
-  // releaseDate 表：列表页 `"releases":`（按 release.slug 取）。抓不到就空表，不影响主流程。
+  // releaseDate 表：历史上在列表页 `"releases":`（按 release.slug 取）。
+  // 🔴 2026-12-16：主源把列表页的 `"releases":` 整张表删了（实测 flight 里 0 处），
+  //    12-14 起 releaseDate 覆盖率从 100% 掉到 44%（只剩详情页兜底的 38 个）。
+  //    详情页 flight 里仍有 `"releases":`（实测 210 条，覆盖列表页 299/299 行的 release.slug）。
+  //    ⇒ 下面先照旧从列表页拿（兼容老形态），再在详情页循环里合并详情页的那张表；
+  //      两条路都留着，别再只认一条又静默丢一整列。
   // ⚠️ 键名就是带引号的 `"releases":`（arraysUnder 按源码原文匹配），别写成 `releases`。
   const releaseDates = new Map();
   for (const rel of arraysUnder(lbFlight, '"releases":')) {
@@ -426,7 +431,7 @@ async function main() {
       if (it && it.slug && it.releaseDate && !releaseDates.has(it.slug)) releaseDates.set(it.slug, it.releaseDate);
     }
   }
-  if (!releaseDates.size) console.warn('[sync] WARN 列表页没有 "releases": 表 —— 本轮 releaseDate 只能靠详情页');
+  const releaseDatesFromList = releaseDates.size;
 
   const pick = base.find((r) => keyOf(r) && !r.deprecated) ?? base.find((r) => keyOf(r));
   if (!pick) throw new Error('leaderboard: no usable slug/id for detail page');
@@ -476,13 +481,25 @@ async function main() {
       const got = await Promise.all(batch.map(async (slug) => {
         try {
           const flight = await getFlight(`https://artificialanalysis.ai/models/${slug}`);
-          return { slug, rows: arraysUnder(flight, '"initialModels":').find((a) => a?.[0] && 'gpqa' in a[0]) || [] };
+          return {
+            slug,
+            rows: arraysUnder(flight, '"initialModels":').find((a) => a?.[0] && 'gpqa' in a[0]) || [],
+            // 🔴 2026-12-16：列表页删掉的 releases 表，详情页还在（每页 210 条，覆盖全部 base release.slug）
+            releases: arraysUnder(flight, '"releases":'),
+          };
         } catch (err) {
-          return { slug, rows: [], err: err.message };
+          return { slug, rows: [], releases: [], err: err.message };
         }
       }));
       for (const g of got) {
         if (g.err) { errs.push(`${g.slug}: ${g.err}`); continue; }
+        // 先合并详情页的 releases 表（releaseDate 的主来源）
+        for (const rel of (g.releases || [])) {
+          if (!Array.isArray(rel)) continue;
+          for (const it of rel) {
+            if (it && it.slug && it.releaseDate && !releaseDates.has(it.slug)) releaseDates.set(it.slug, it.releaseDate);
+          }
+        }
         let useful = 0;
         for (const r of g.rows) {
           const k = idOf(r);
@@ -504,6 +521,8 @@ async function main() {
       }
     }
     console.log(`[sync] 详情页 ${seeds.length} 页（并发 4）→ ${extras.size} 个模型，其中 ${domainPages} 页带领域分，合计 ${merged} 行`);
+    console.log(`[sync] releaseDate 表：列表页 ${releaseDatesFromList} 条 + 详情页补充后共 ${releaseDates.size} 条`);
+    if (!releaseDates.size) console.warn('[sync] WARN 列表页和详情页都没有 "releases": 表 —— 本轮 releaseDate 只能靠详情页扁平字段');
     if (!extras.size) {
       degraded = `详情页全部抓取失败（${errs.slice(0, 2).join('；') || '无行可用'}），本轮无领域分`;
       console.warn('[sync] WARN', degraded);
@@ -620,7 +639,9 @@ async function main() {
     guardNotes.push(`领域分全空（0/${models.length}）：详情页没取到 capabilities，领域雷达图本轮无数据`);
   }
   if (!dateOk) {
-    guardNotes.push(`发布日期全空（0/${models.length}）：列表页 "releases": 表与详情页都没给 releaseDate`);
+    guardNotes.push(`发布日期全空（0/${models.length}）：列表页/详情页 "releases": 表与详情页都没给 releaseDate`);
+  } else if (completeness.releaseDatePct < 90) {
+    guardNotes.push(`发布日期覆盖偏低（${dateOk}/${models.length} = ${completeness.releaseDatePct}%）—— 正常应接近 100%，源站 releases 表可能又缺了`);
   }
 
   const out = {
