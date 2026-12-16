@@ -4,7 +4,12 @@ name: AA rankings mirror
 # 本机 curl 也是 000）。GitHub Actions 的 runner 在境外，能正常访问。
 # 这里每天抓一次，把 data/rankings.json 提交回仓库；云函数走 api.github.com 取这份文件。
 #
-# 时间：UTC 21:30 = 北京 05:30 —— 留足 3 小时给 08:30 的日更。
+# 时间：UTC 21:30 = 北京 05:30。
+# ⚠️ 2026-12 实测：GitHub schedule 常延迟 5~19 小时（多在当天 10:30~23:30 或次日凌晨才跑），
+#    所以 08:30 的云端日更通常拿到的是「前一晚」的镜像（mirrorAge 约 8~15h）。
+#    这是 GitHub 定时排队的常态，不代表 Action 坏了；sync-from-github 允许 36h 内的产物，
+#    足够撑过一轮延迟。别因为「上午还没看到今天抓的」就加本地任务或把云端改崩。
+#    （releaseDate 来源 2026-12-16 改成从详情页的 releases 表合并，见 scripts/sync-aa.mjs）
 
 on:
   schedule:
