@@ -1,219 +1,57 @@
 {
-  "at": "2026-12-16T08:58:30.742Z",
-  "htmlLen": 1328982,
-  "flightLen": 431523,
-  "counts": {
-    "releaseDate": {
-      "html": 0,
-      "flight": 0
-    },
-    "release_date": {
-      "html": 0,
-      "flight": 0
-    },
-    "releasedAt": {
-      "html": 0,
-      "flight": 0
-    },
-    "\"releases\"": {
-      "html": 0,
-      "flight": 0
-    },
-    "Release date": {
-      "html": 0,
-      "flight": 0
-    },
-    "Release Date": {
-      "html": 0,
-      "flight": 0
-    },
-    "released": {
-      "html": 0,
-      "flight": 0
-    },
-    "Released": {
-      "html": 0,
-      "flight": 0
-    }
-  },
-  "modelsArrays": [],
-  "releaseTokens": [
-    [
-      "release",
-      299
-    ],
-    [
-      "releasesWithHosts",
-      1
-    ]
-  ],
-  "dateTokens": [
-    [
-      "updated",
-      3
-    ],
-    [
-      "Updated",
-      1
-    ]
-  ],
-  "baseLen": 299,
-  "pick": {
-    "id": "0121d27b-5b8a-4901-8684-80589cc6d40d",
-    "name": "JT-35B-Flash",
-    "release": {
-      "slug": "jt-35b-flash",
-      "name": "JT-35B-Flash"
-    }
-  },
-  "detail": {
-    "url": "https://artificialanalysis.ai/models/jt-35b-flash",
-    "htmlLen": 575906,
-    "flightLen": 371206,
-    "releaseDateCount": 242,
-    "releasesCount": 1,
-    "rowsLen": 31,
-    "rowKeys": [
-      "id",
-      "slug",
-      "name",
-      "shortName",
-      "suffix",
-      "chartDefaultSelected",
-      "chartHighlighted",
-      "releaseDate",
-      "knowledgeCutoffDate",
-      "isReasoning",
-      "release",
-      "deprecated",
-      "isOpenWeights",
-      "openSourceCategorization",
-      "parameters",
-      "inferenceParametersActiveBillions",
-      "sizeClass",
-      "contextWindowTokens",
-      "licenseName",
-      "licenseUrl",
-      "modelWeightsSourceUrl",
-      "microevalsEnabled",
-      "intelligenceIndex",
-      "progressIndex",
-      "capabilities",
-      "omniscience",
-      "gdpval",
-      "itBenchSre",
-      "tau2",
-      "tauBanking",
-      "terminalbenchHard",
-      "terminalBench21",
-      "terminalBench40",
-      "terminalBench41",
-      "frontierCode",
-      "frontierCode20",
-      "terminalBenchScience",
-      "healthbench",
-      "vials",
-      "mkaClimbWsr",
-      "frontierphysics",
-      "calendarbench",
-      "atlasFinance",
-      "healthbenchProfessional",
-      "hleDiamond",
-      "critptAgenticHard",
-      "scicode",
-      "lcr",
-      "ifbench",
-      "hle",
-      "gpqa",
-      "critpt",
-      "apexAgents",
-      "mmmuPro",
-      "livecodebench",
-      "aime25",
-      "analystAgent",
-      "price1mInputTokens",
-      "price1mOutputTokens",
-      "cacheHitPrice",
-      "cacheHitDiscountPercent",
-      "pricePer1k1mpImages",
-      "price1mBlended0To3To1",
-      "price1mBlended7To2To1",
-      "price1mBlended0To1To1",
-      "price1mBlended100To1To1",
-      "price1mBlended0To100To1",
-      "headline",
-      "multiTurn",
-      "workloads",
-      "performanceDataSource",
-      "priceDataSource",
-      "creator",
-      "hosts",
-      "inputModalityText",
-      "inputModalityImage",
-      "inputModalitySpeech",
-      "inputModalityVideo",
-      "outputModalityText",
-      "outputModalityImage",
-      "outputModalitySpeech",
-      "outputModalityVideo"
-    ],
-    "self": {
-      "id": "0121d27b-5b8a-4901-8684-80589cc6d40d",
-      "name": "JT-35B-Flash",
-      "releaseDate": "2026-05-14",
-      "release": {
-        "slug": "jt-35b-flash",
-        "name": "JT-35B-Flash",
-        "deprecatedTo": null
-      }
-    },
-    "rowsWithDate": 31,
-    "rowsSample": [
-      {
-        "id": "0121d27b-5b8a-4901-8684-80589cc6d40d",
-        "name": "JT-35B-Flash",
-        "releaseDate": "2026-05-14",
-        "release": {
+  "at": "2026-12-16T08:59:53.056Z",
+  "rwh": [],
+  "detailReleases": [
+    {
+      "isArray": true,
+      "len": 210,
+      "firstKeys": [
+        "slug",
+        "name",
+        "releaseDate",
+        "intelligenceIndex",
+        "creator"
+      ],
+      "sample": [
+        {
           "slug": "jt-35b-flash",
           "name": "JT-35B-Flash",
-          "deprecatedTo": null
-        }
-      },
-      {
-        "id": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
-        "name": "MiniMax-M4 (Max)",
-        "releaseDate": "2026-12-03",
-        "release": {
+          "releaseDate": "2026-05-14",
+          "intelligenceIndex": null,
+          "creator": {
+            "slug": "china-mobile",
+            "name": "China Mobile",
+            "logo": "/img/logos/china-mobile.png"
+          }
+        },
+        {
           "slug": "minimax-m4",
           "name": "MiniMax-M4",
-          "deprecatedTo": null,
-          "defaultEffort": {
-            "slug": "max",
-            "label": "max"
+          "releaseDate": "2026-12-03",
+          "intelligenceIndex": 46.6982704751241,
+          "creator": {
+            "slug": "minimax",
+            "name": "MiniMax",
+            "logo": "/img/logos/minimax.svg"
+          }
+        },
+        {
+          "slug": "qwen3-5-omni-plus",
+          "name": "Qwen3.5 Omni Plus",
+          "releaseDate": "2026-03-30",
+          "intelligenceIndex": null,
+          "creator": {
+            "slug": "alibaba",
+            "name": "Alibaba",
+            "logo": "/img/logos/alibaba.svg"
           }
         }
-      },
-      {
-        "id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
-        "name": "GPT-6.3 Astra (Max)",
-        "releaseDate": "2026-12-11",
-        "release": {
-          "slug": "gpt-6-3-astra",
-          "name": "GPT-6.3 Astra",
-          "deprecatedTo": null,
-          "defaultEffort": {
-            "slug": "medium",
-            "label": "medium"
-          }
-        }
-      }
-    ]
-  },
-  "alt_leaderboards": "ERR HTTP 404",
-  "alt_models": {
-    "htmlLen": 820628,
-    "flightLen": 380794,
-    "releases": 0,
-    "releaseDate": 30
-  }
+      ]
+    }
+  ],
+  "pubCount": 86,
+  "relItemsWithDate": 210,
+  "pubMatchedBySlug": 0,
+  "detailRows": 31,
+  "detailRowsMatchedByReleaseSlug": 31
 }
