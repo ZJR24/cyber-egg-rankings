@@ -6,7 +6,7 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-12-19T00:47:53.385Z",
+    "fetchedAt": "2026-12-19T23:56:50.876Z",
     "fx": {
       "usdCny": 6.7038,
       "rateDate": "2026-12-18",
@@ -114,17 +114,17 @@
       "overseas": 28,
       "withCostPerTask": 92,
       "withBenchmarks": 61,
-      "withDomains": 34,
+      "withDomains": 33,
       "withReleaseDate": 61
     },
     "completeness": {
       "models": 61,
       "benchmarks": 61,
-      "domains": 34,
+      "domains": 33,
       "groups": 61,
       "releaseDates": 61,
       "benchmarkPct": 100,
-      "domainPct": 56,
+      "domainPct": 54,
       "groupPct": 100,
       "releaseDatePct": 100
     },
@@ -1416,14 +1416,7 @@
         "benchmarks": {
           "Terminal-Bench": 0.3535
         },
-        "domains": {
-          "工程": 34.32,
-          "金融会计": 43.61,
-          "法律": 38.12,
-          "医疗健康": 36.35,
-          "经济": 41.46,
-          "战略运营": 46.45
-        },
+        "domains": {},
         "groups": {
           "Agent 任务": 0.3535
         }
