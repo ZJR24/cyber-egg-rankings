@@ -6,10 +6,10 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-12-18T00:52:41.483Z",
+    "fetchedAt": "2026-12-19T00:47:53.385Z",
     "fx": {
-      "usdCny": 6.7051,
-      "rateDate": "2026-12-17",
+      "usdCny": 6.7038,
+      "rateDate": "2026-12-18",
       "source": "frankfurter.app (ECB 参考汇率)"
     },
     "benchGroups": [
@@ -100,31 +100,31 @@
       "currency": "美元为源站原始口径，人民币按同步时抓取的美/中间价折算，仅便于预算感知，实际账单以厂商结算货币与当日汇率为准。"
     },
     "valueGate": {
-      "all": 32.38,
-      "domestic": 23.35,
-      "overseas": 32.38
+      "all": 30.81,
+      "domestic": 21.53,
+      "overseas": 30.81
     },
     "counts": {
-      "scraped": 301,
-      "excludedNoPrice": 19,
-      "variants": 122,
-      "models": 87,
-      "all": 62,
-      "domestic": 15,
-      "overseas": 47,
-      "withCostPerTask": 121,
-      "withBenchmarks": 87,
-      "withDomains": 36,
-      "withReleaseDate": 87
+      "scraped": 309,
+      "excludedNoPrice": 2,
+      "variants": 92,
+      "models": 61,
+      "all": 39,
+      "domestic": 11,
+      "overseas": 28,
+      "withCostPerTask": 92,
+      "withBenchmarks": 61,
+      "withDomains": 34,
+      "withReleaseDate": 61
     },
     "completeness": {
-      "models": 87,
-      "benchmarks": 87,
-      "domains": 36,
-      "groups": 87,
-      "releaseDates": 87,
+      "models": 61,
+      "benchmarks": 61,
+      "domains": 34,
+      "groups": 61,
+      "releaseDates": 61,
       "benchmarkPct": 100,
-      "domainPct": 41,
+      "domainPct": 56,
       "groupPct": 100,
       "releaseDatePct": 100
     },
@@ -146,18 +146,18 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-03",
       "capability": {
-        "score": 46.7,
+        "score": 42.71,
         "benchmarks": {
           "MMMU-Pro": 0.8145,
           "Terminal-Bench": 0.5606
         },
         "domains": {
-          "工程": 50.69,
-          "金融会计": 52.86,
-          "法律": 45.92,
-          "医疗健康": 47.38,
-          "经济": 49.97,
-          "战略运营": 55.4
+          "工程": 46.25,
+          "金融会计": 52.99,
+          "法律": 46.37,
+          "医疗健康": 46.27,
+          "经济": 51.2,
+          "战略运营": 56.09
         },
         "groups": {
           "Agent 任务": 0.5606,
@@ -170,111 +170,15 @@
         "cacheHit": 0.05,
         "blended3To1": 1.375,
         "cny": {
-          "input": 5.3641,
-          "output": 20.7858,
-          "cacheHit": 0.3353,
-          "blended3To1": 9.2195
+          "input": 5.363,
+          "output": 20.7818,
+          "cacheHit": 0.3352,
+          "blended3To1": 9.2177
         }
       },
-      "costPerTask": 1.73728,
-      "costPerTaskCny": 11.6486,
-      "valueScore": 26.881101491987476
-    },
-    {
-      "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
-      "displayName": "Apodex 1.1",
-      "aliases": [],
-      "variant": null,
-      "creator": "Apodex",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 256000,
-      "releaseDate": "2026-08-30",
-      "capability": {
-        "score": 13.72,
-        "benchmarks": {
-          "GPQA Diamond": 0.8636,
-          "HLE": 0.3406,
-          "SciCode": 0.4549,
-          "MMMU-Pro": 0.7919,
-          "Terminal-Bench": 0,
-          "τ-Banking": 0.2515,
-          "CritPT": 0.0457
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4549,
-          "数学推理": 0.6021,
-          "Agent 任务": 0.1258,
-          "多模态": 0.7919,
-          "自我批判": 0.0457
-        }
-      },
-      "price": {
-        "input": 0.3,
-        "output": 3,
-        "cacheHit": 0.03,
-        "blended3To1": 0.975,
-        "cny": {
-          "input": 2.0115,
-          "output": 20.1153,
-          "cacheHit": 0.2012,
-          "blended3To1": 6.5375
-        }
-      },
-      "costPerTask": 0.76424,
-      "costPerTaskCny": 5.1243,
-      "valueScore": 17.952475662095676
-    },
-    {
-      "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
-      "displayName": "Gemini 3.5 Flash-Lite",
-      "aliases": [],
-      "variant": null,
-      "creator": "Google",
-      "creatorCn": "Google",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-07-21",
-      "capability": {
-        "score": 11.66,
-        "benchmarks": {
-          "GPQA Diamond": 0.8384,
-          "HLE": 0.1881,
-          "SciCode": 0.4132,
-          "MMMU-Pro": 0.7902,
-          "Terminal-Bench": 0.0101,
-          "τ-Banking": 0.1753,
-          "CritPT": 0
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4132,
-          "数学推理": 0.5132,
-          "Agent 任务": 0.0927,
-          "多模态": 0.7902,
-          "自我批判": 0
-        }
-      },
-      "price": {
-        "input": 0.3,
-        "output": 2.5,
-        "cacheHit": 0.03,
-        "blended3To1": 0.85,
-        "cny": {
-          "input": 2.0115,
-          "output": 16.7628,
-          "cacheHit": 0.2012,
-          "blended3To1": 5.6993
-        }
-      },
-      "costPerTask": 0.6929,
-      "costPerTaskCny": 4.646,
-      "valueScore": 16.82782508298456
+      "costPerTask": 1.907,
+      "costPerTaskCny": 12.7841,
+      "valueScore": 22.396434189826955
     },
     {
       "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
@@ -289,17 +193,17 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-18",
       "capability": {
-        "score": 44.08,
+        "score": 38.8,
         "benchmarks": {
           "Terminal-Bench": 0.3283
         },
         "domains": {
-          "工程": 51.96,
-          "金融会计": 54.64,
-          "法律": 54.54,
-          "医疗健康": 50.72,
-          "经济": 50.97,
-          "战略运营": 55
+          "工程": 46.34,
+          "金融会计": 54.28,
+          "法律": 55.25,
+          "医疗健康": 49.18,
+          "经济": 52.8,
+          "战略运营": 53.61
         },
         "groups": {
           "Agent 任务": 0.3283
@@ -311,15 +215,15 @@
         "cacheHit": 0.15,
         "blended3To1": 6,
         "cny": {
-          "input": 20.1153,
-          "output": 100.5765,
-          "cacheHit": 1.0058,
-          "blended3To1": 40.2306
+          "input": 20.1114,
+          "output": 100.557,
+          "cacheHit": 1.0056,
+          "blended3To1": 40.2228
         }
       },
-      "costPerTask": 0.8819,
-      "costPerTaskCny": 5.9132,
-      "valueScore": 49.98299126885134
+      "costPerTask": 1.01644,
+      "costPerTaskCny": 6.814,
+      "valueScore": 38.172445004132065
     },
     {
       "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
@@ -337,7 +241,7 @@
       "contextWindowTokens": 1024000,
       "releaseDate": "2026-11-23",
       "capability": {
-        "score": 31.29,
+        "score": 28.91,
         "benchmarks": {
           "Terminal-Bench": 0.303
         },
@@ -352,15 +256,15 @@
         "cacheHit": 0.028,
         "blended3To1": 0.4925,
         "cny": {
-          "input": 1.8774,
-          "output": 7.5768,
+          "input": 1.8771,
+          "output": 7.5753,
           "cacheHit": 0.1877,
-          "blended3To1": 3.3023
+          "blended3To1": 3.3016
         }
       },
-      "costPerTask": 1.14321,
-      "costPerTaskCny": 7.6653,
-      "valueScore": 27.370299420054057
+      "costPerTask": 1.29342,
+      "costPerTaskCny": 8.6708,
+      "valueScore": 22.351594996211595
     },
     {
       "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
@@ -375,17 +279,17 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-11",
       "capability": {
-        "score": 43.24,
+        "score": 38.63,
         "benchmarks": {
           "MMMU-Pro": 0.8555,
           "Terminal-Bench": 0.4848
         },
         "domains": {
-          "工程": 48.84,
-          "金融会计": 46.87,
-          "法律": 46.25,
-          "经济": 46.19,
-          "战略运营": 50.03
+          "工程": 43.98,
+          "金融会计": 47.52,
+          "法律": 46.86,
+          "经济": 47.51,
+          "战略运营": 48.33
         },
         "groups": {
           "Agent 任务": 0.4848,
@@ -398,15 +302,15 @@
         "cacheHit": 0.4,
         "blended3To1": 16,
         "cny": {
-          "input": 53.6408,
-          "output": 268.204,
-          "cacheHit": 2.682,
-          "blended3To1": 107.2816
+          "input": 53.6304,
+          "output": 268.152,
+          "cacheHit": 2.6815,
+          "blended3To1": 107.2608
         }
       },
-      "costPerTask": 0.3854,
-      "costPerTaskCny": 2.5841,
-      "valueScore": 112.1951219512195
+      "costPerTask": 0.40771,
+      "costPerTaskCny": 2.7332,
+      "valueScore": 94.74871845184077
     },
     {
       "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
@@ -421,7 +325,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-28",
       "capability": {
-        "score": 58.36,
+        "score": 53.39,
         "benchmarks": {
           "MMMU-Pro": 0.8925,
           "Terminal-Bench": 0.6061
@@ -438,157 +342,15 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8204,
-          "output": 134.102,
-          "cacheHit": 1.341,
-          "blended3To1": 53.6408
+          "input": 26.8152,
+          "output": 134.076,
+          "cacheHit": 1.3408,
+          "blended3To1": 53.6304
         }
       },
-      "costPerTask": 6.58578,
-      "costPerTaskCny": 44.1583,
-      "valueScore": 8.861516783129714
-    },
-    {
-      "slug": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
-      "displayName": "Inkling",
-      "aliases": [],
-      "variant": "Xhigh",
-      "creator": "Thinking Machines",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-07-15",
-      "capability": {
-        "score": 12.53,
-        "benchmarks": {
-          "GPQA Diamond": 0.8717,
-          "HLE": 0.3188,
-          "SciCode": 0.4699,
-          "MMMU-Pro": 0.7347,
-          "Terminal-Bench": 0.0101,
-          "τ-Banking": 0.2907,
-          "CritPT": 0.0543
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4699,
-          "数学推理": 0.5953,
-          "Agent 任务": 0.1504,
-          "多模态": 0.7347,
-          "自我批判": 0.0543
-        }
-      },
-      "price": {
-        "input": 1,
-        "output": 4.05,
-        "cacheHit": 0.17,
-        "blended3To1": 1.7625,
-        "cny": {
-          "input": 6.7051,
-          "output": 27.1557,
-          "cacheHit": 1.1399,
-          "blended3To1": 11.8177
-        }
-      },
-      "costPerTask": 1.35196,
-      "costPerTaskCny": 9.065,
-      "valueScore": 9.268025681233171
-    },
-    {
-      "slug": "127de816-57d3-4037-8484-480a613cd413",
-      "displayName": "MiMo-V2.6-Flash",
-      "aliases": [
-        "小米"
-      ],
-      "variant": null,
-      "creator": "Xiaomi",
-      "creatorCn": "小米",
-      "region": "cn",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-21",
-      "capability": {
-        "score": 26.83,
-        "benchmarks": {
-          "HLE": 0.3508,
-          "SciCode": 0.5127,
-          "MMMU-Pro": 0.7306,
-          "Terminal-Bench": 0.2273,
-          "CritPT": 0.12
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.5127,
-          "数学推理": 0.3508,
-          "Agent 任务": 0.2273,
-          "多模态": 0.7306,
-          "自我批判": 0.12
-        }
-      },
-      "price": {
-        "input": 0.14,
-        "output": 0.28,
-        "cacheHit": 0.0028,
-        "blended3To1": 0.175,
-        "cny": {
-          "input": 0.9387,
-          "output": 1.8774,
-          "cacheHit": 0.0188,
-          "blended3To1": 1.1734
-        }
-      },
-      "costPerTask": 0.12853,
-      "costPerTaskCny": 0.8618,
-      "valueScore": 208.7450400684665
-    },
-    {
-      "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
-      "displayName": "Solar Pro 4",
-      "aliases": [],
-      "variant": null,
-      "creator": "Upstage",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 512000,
-      "releaseDate": "2026-08-06",
-      "capability": {
-        "score": 14.16,
-        "benchmarks": {
-          "GPQA Diamond": 0.8909,
-          "HLE": 0.2984,
-          "SciCode": 0.4803,
-          "Terminal-Bench": 0,
-          "τ-Banking": 0.233,
-          "CritPT": 0.0629
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4803,
-          "数学推理": 0.5947,
-          "Agent 任务": 0.1165,
-          "自我批判": 0.0629
-        }
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cacheHit": 0.06,
-        "blended3To1": 0.525,
-        "cny": {
-          "input": 2.0115,
-          "output": 8.0461,
-          "cacheHit": 0.4023,
-          "blended3To1": 3.5202
-        }
-      },
-      "costPerTask": 1.33472,
-      "costPerTaskCny": 8.9494,
-      "valueScore": 10.608966674658356
+      "costPerTask": 7.52625,
+      "costPerTaskCny": 50.4545,
+      "valueScore": 7.093838232851685
     },
     {
       "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
@@ -605,18 +367,18 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-30",
       "capability": {
-        "score": 40.4,
+        "score": 36.45,
         "benchmarks": {
           "MMMU-Pro": 0.7601,
           "Terminal-Bench": 0.4444
         },
         "domains": {
-          "工程": 47.77,
-          "金融会计": 51.77,
-          "法律": 46.87,
-          "医疗健康": 47.04,
-          "经济": 48.04,
-          "战略运营": 53.19
+          "工程": 43.16,
+          "金融会计": 52.08,
+          "法律": 47.8,
+          "医疗健康": 45.21,
+          "经济": 50.35,
+          "战略运营": 53.28
         },
         "groups": {
           "Agent 任务": 0.4444,
@@ -629,53 +391,15 @@
         "cacheHit": 0.1,
         "blended3To1": 1.425,
         "cny": {
-          "input": 6.7051,
-          "output": 18.1038,
-          "cacheHit": 0.6705,
-          "blended3To1": 9.5548
+          "input": 6.7038,
+          "output": 18.1003,
+          "cacheHit": 0.6704,
+          "blended3To1": 9.5529
         }
       },
-      "costPerTask": 1.47787,
-      "costPerTaskCny": 9.9093,
-      "valueScore": 27.336639893901356
-    },
-    {
-      "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
-      "displayName": "Quasar 1.2 358B",
-      "aliases": [],
-      "variant": "Max, Based on GLM-5.3",
-      "creator": "Multiverse Computing",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-07",
-      "capability": {
-        "score": 23.08,
-        "benchmarks": {
-          "Terminal-Bench": 0.2879
-        },
-        "domains": {},
-        "groups": {
-          "Agent 任务": 0.2879
-        }
-      },
-      "price": {
-        "input": 0.11,
-        "output": 0.33,
-        "cacheHit": 0.006,
-        "blended3To1": 0.165,
-        "cny": {
-          "input": 0.7376,
-          "output": 2.2127,
-          "cacheHit": 0.0402,
-          "blended3To1": 1.1063
-        }
-      },
-      "costPerTask": 0.13104,
-      "costPerTaskCny": 0.8786,
-      "valueScore": 176.12942612942612
+      "costPerTask": 1.92948,
+      "costPerTaskCny": 12.9348,
+      "valueScore": 18.89110019279806
     },
     {
       "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
@@ -692,7 +416,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-08-26",
       "capability": {
-        "score": 27.74,
+        "score": 25.9,
         "benchmarks": {
           "GPQA Diamond": 0.9121,
           "HLE": 0.3985,
@@ -715,15 +439,15 @@
         "cacheHit": 0.03,
         "blended3To1": 0.2375,
         "cny": {
-          "input": 1.0058,
-          "output": 3.3525,
-          "cacheHit": 0.2012,
-          "blended3To1": 1.5925
+          "input": 1.0056,
+          "output": 3.3519,
+          "cacheHit": 0.2011,
+          "blended3To1": 1.5922
         }
       },
-      "costPerTask": 0.58331,
-      "costPerTaskCny": 3.9112,
-      "valueScore": 47.556187961804184
+      "costPerTask": 0.80806,
+      "costPerTaskCny": 5.4171,
+      "valueScore": 32.05207534094003
     },
     {
       "slug": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
@@ -738,18 +462,18 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-11",
       "capability": {
-        "score": 64.03,
+        "score": 61.46,
         "benchmarks": {
           "MMMU-Pro": 0.885,
           "Terminal-Bench": 0.6616
         },
         "domains": {
-          "工程": 68.3,
-          "金融会计": 60.74,
-          "法律": 58.09,
-          "医疗健康": 57.66,
-          "经济": 62.11,
-          "战略运营": 63.42
+          "工程": 64.61,
+          "金融会计": 62.88,
+          "法律": 59.83,
+          "医疗健康": 58.08,
+          "经济": 64.51,
+          "战略运营": 65.21
         },
         "groups": {
           "Agent 任务": 0.6616,
@@ -762,15 +486,15 @@
         "cacheHit": 0.4,
         "blended3To1": 16,
         "cny": {
-          "input": 53.6408,
-          "output": 268.204,
-          "cacheHit": 2.682,
-          "blended3To1": 107.2816
+          "input": 53.6304,
+          "output": 268.152,
+          "cacheHit": 2.6815,
+          "blended3To1": 107.2608
         }
       },
-      "costPerTask": 6.13094,
-      "costPerTaskCny": 41.1086,
-      "valueScore": 10.443749245629546
+      "costPerTask": 8.06472,
+      "costPerTaskCny": 54.0643,
+      "valueScore": 7.620847344979119
     },
     {
       "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
@@ -785,7 +509,7 @@
       "contextWindowTokens": 256000,
       "releaseDate": "2026-06-09",
       "capability": {
-        "score": 3.37,
+        "score": 3.27,
         "benchmarks": {
           "GPQA Diamond": 0.7566,
           "HLE": 0.1108,
@@ -834,7 +558,7 @@
       "contextWindowTokens": 500000,
       "releaseDate": "2026-09-21",
       "capability": {
-        "score": 31.13,
+        "score": 27.81,
         "benchmarks": {
           "HLE": 0.3916,
           "SciCode": 0.5486,
@@ -857,15 +581,15 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.4102,
-          "output": 40.2306,
-          "cacheHit": 3.3525,
-          "blended3To1": 20.1153
+          "input": 13.4076,
+          "output": 40.2228,
+          "cacheHit": 3.3519,
+          "blended3To1": 20.1114
         }
       },
-      "costPerTask": 3.71876,
-      "costPerTaskCny": 24.9347,
-      "valueScore": 8.37106992653465
+      "costPerTask": 4.27615,
+      "costPerTaskCny": 28.6665,
+      "valueScore": 6.503513674684002
     },
     {
       "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
@@ -882,7 +606,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-09-21",
       "capability": {
-        "score": 29.94,
+        "score": 27.43,
         "benchmarks": {
           "HLE": 0.4935,
           "SciCode": 0.6088,
@@ -903,15 +627,15 @@
         "cacheHit": 0.0036,
         "blended3To1": 0.5437,
         "cny": {
-          "input": 2.9167,
-          "output": 5.8334,
+          "input": 2.9162,
+          "output": 5.8323,
           "cacheHit": 0.0241,
-          "blended3To1": 3.6456
+          "blended3To1": 3.6449
         }
       },
-      "costPerTask": 0.25718,
-      "costPerTaskCny": 1.7244,
-      "valueScore": 116.4165176141224
+      "costPerTask": 0.32292,
+      "costPerTaskCny": 2.1648,
+      "valueScore": 84.94363929146539
     },
     {
       "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
@@ -926,7 +650,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-09-28",
       "capability": {
-        "score": 41.48,
+        "score": 37.67,
         "benchmarks": {
           "HLE": 0.4583,
           "SciCode": 0.537,
@@ -947,15 +671,15 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4102,
-          "output": 67.051,
-          "cacheHit": 0.6705,
-          "blended3To1": 26.8204
+          "input": 13.4076,
+          "output": 67.038,
+          "cacheHit": 0.6704,
+          "blended3To1": 26.8152
         }
       },
-      "costPerTask": 1.63613,
-      "costPerTaskCny": 10.9704,
-      "valueScore": 25.352508663736987
+      "costPerTask": 1.9796,
+      "costPerTaskCny": 13.2708,
+      "valueScore": 19.029096787229744
     },
     {
       "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
@@ -970,7 +694,7 @@
       "contextWindowTokens": 500000,
       "releaseDate": "2026-09-21",
       "capability": {
-        "score": 35.18,
+        "score": 33.31,
         "benchmarks": {
           "HLE": 0.4231,
           "SciCode": 0.5775,
@@ -991,101 +715,15 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.4102,
-          "output": 40.2306,
-          "cacheHit": 3.3525,
-          "blended3To1": 20.1153
+          "input": 13.4076,
+          "output": 40.2228,
+          "cacheHit": 3.3519,
+          "blended3To1": 20.1114
         }
       },
-      "costPerTask": 9.39099,
-      "costPerTaskCny": 62.9675,
-      "valueScore": 3.74614391027996
-    },
-    {
-      "slug": "27b24366-fd1a-44b7-8011-e24d7501318d",
-      "displayName": "Mistral Large 4",
-      "aliases": [],
-      "variant": "Medium",
-      "creator": "Mistral",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-29",
-      "capability": {
-        "score": 23.08,
-        "benchmarks": {
-          "Terminal-Bench": 0.2323,
-          "CritPT": 0.1114
-        },
-        "domains": {},
-        "groups": {
-          "Agent 任务": 0.2323,
-          "自我批判": 0.1114
-        }
-      },
-      "price": {
-        "input": 0.7,
-        "output": 2.1,
-        "cacheHit": 0.07,
-        "blended3To1": 1.05,
-        "cny": {
-          "input": 4.6936,
-          "output": 14.0807,
-          "cacheHit": 0.4694,
-          "blended3To1": 7.0404
-        }
-      },
-      "costPerTask": 1.4121,
-      "costPerTaskCny": 9.4683,
-      "valueScore": 16.344451526095884
-    },
-    {
-      "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
-      "displayName": "Nemotron 3.5 Lightning",
-      "aliases": [],
-      "variant": null,
-      "creator": "NVIDIA",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-08-11",
-      "capability": {
-        "score": 5.53,
-        "benchmarks": {
-          "GPQA Diamond": 0.7434,
-          "HLE": 0.1057,
-          "SciCode": 0.3206,
-          "Terminal-Bench": 0.0051,
-          "τ-Banking": 0.0887,
-          "CritPT": 0
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.3206,
-          "数学推理": 0.4245,
-          "Agent 任务": 0.0469,
-          "自我批判": 0
-        }
-      },
-      "price": {
-        "input": 0.06,
-        "output": 0.2,
-        "cacheHit": 0.035,
-        "blended3To1": 0.095,
-        "cny": {
-          "input": 0.4023,
-          "output": 1.341,
-          "cacheHit": 0.2347,
-          "blended3To1": 0.637
-        }
-      },
-      "costPerTask": 0.23772,
-      "costPerTaskCny": 1.5939,
-      "valueScore": 23.262661955241462
+      "costPerTask": 11.31191,
+      "costPerTaskCny": 75.8328,
+      "valueScore": 2.944683965837777
     },
     {
       "slug": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
@@ -1102,17 +740,17 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-02",
       "capability": {
-        "score": 31.02,
+        "score": 26.55,
         "benchmarks": {
           "MMMU-Pro": 0.7075,
           "Terminal-Bench": 0.3384
         },
         "domains": {
-          "工程": 34.74,
-          "金融会计": 38.14,
-          "法律": 32.76,
-          "经济": 34.6,
-          "战略运营": 45.55
+          "工程": 29.97,
+          "金融会计": 38.21,
+          "法律": 33.68,
+          "经济": 37,
+          "战略运营": 42.59
         },
         "groups": {
           "Agent 任务": 0.3384,
@@ -1125,55 +763,15 @@
         "cacheHit": 0.26,
         "blended3To1": 2.15,
         "cny": {
-          "input": 9.3871,
-          "output": 29.5024,
-          "cacheHit": 1.7433,
-          "blended3To1": 14.416
+          "input": 9.3853,
+          "output": 29.4967,
+          "cacheHit": 1.743,
+          "blended3To1": 14.4132
         }
       },
-      "costPerTask": 2.71393,
-      "costPerTaskCny": 18.1972,
-      "valueScore": 11.429918973591802
-    },
-    {
-      "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
-      "displayName": "LFM3-VL-2B",
-      "aliases": [],
-      "variant": null,
-      "creator": "Liquid AI",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 128000,
-      "releaseDate": "2026-10-27",
-      "capability": {
-        "score": 1.71,
-        "benchmarks": {
-          "MMMU-Pro": 0.4746,
-          "Terminal-Bench": 0
-        },
-        "domains": {},
-        "groups": {
-          "Agent 任务": 0,
-          "多模态": 0.4746
-        }
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.5,
-        "cacheHit": 0.02,
-        "blended3To1": 0.2,
-        "cny": {
-          "input": 0.6705,
-          "output": 3.3525,
-          "cacheHit": 0.1341,
-          "blended3To1": 1.341
-        }
-      },
-      "costPerTask": 0.12373,
-      "costPerTaskCny": 0.8296,
-      "valueScore": 13.820415420674047
+      "costPerTask": 3.46578,
+      "costPerTaskCny": 23.2339,
+      "valueScore": 7.660613195298028
     },
     {
       "slug": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
@@ -1188,7 +786,7 @@
       "contextWindowTokens": 192000,
       "releaseDate": "2026-05-20",
       "capability": {
-        "score": 6.24,
+        "score": 5.91,
         "benchmarks": {
           "GPQA Diamond": 0.7606,
           "HLE": 0.1196,
@@ -1239,7 +837,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-09-22",
       "capability": {
-        "score": 59.12,
+        "score": 55.13,
         "benchmarks": {
           "HLE": 0.6135,
           "SciCode": 0.669,
@@ -1248,12 +846,12 @@
           "CritPT": 0.3171
         },
         "domains": {
-          "工程": 65.27,
-          "金融会计": 59.4,
-          "法律": 58.04,
-          "医疗健康": 57.92,
-          "经济": 60.33,
-          "战略运营": 61.44
+          "工程": 60.86,
+          "金融会计": 59.62,
+          "法律": 58.57,
+          "医疗健康": 55.56,
+          "经济": 62.31,
+          "战略运营": 60.54
         },
         "groups": {
           "编程": 0.669,
@@ -1269,62 +867,15 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8204,
-          "output": 134.102,
-          "cacheHit": 1.341,
-          "blended3To1": 53.6408
+          "input": 26.8152,
+          "output": 134.076,
+          "cacheHit": 1.3408,
+          "blended3To1": 53.6304
         }
       },
-      "costPerTask": 10.03641,
-      "costPerTaskCny": 67.2951,
-      "valueScore": 5.890552498353495
-    },
-    {
-      "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
-      "displayName": "Muse Spark Open",
-      "aliases": [],
-      "variant": "Xhigh",
-      "creator": "Meta",
-      "creatorCn": "Meta",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1048576,
-      "releaseDate": "2026-10-15",
-      "capability": {
-        "score": 24.88,
-        "benchmarks": {
-          "GPQA Diamond": 0.8899,
-          "HLE": 0.4388,
-          "SciCode": 0.5845,
-          "MMMU-Pro": 0.8092,
-          "Terminal-Bench": 0.0808,
-          "CritPT": 0.1486
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.5845,
-          "数学推理": 0.6643,
-          "Agent 任务": 0.0808,
-          "多模态": 0.8092,
-          "自我批判": 0.1486
-        }
-      },
-      "price": {
-        "input": 1.25,
-        "output": 4.25,
-        "cacheHit": 0.15,
-        "blended3To1": 2,
-        "cny": {
-          "input": 8.3814,
-          "output": 28.4967,
-          "cacheHit": 1.0058,
-          "blended3To1": 13.4102
-        }
-      },
-      "costPerTask": 1.76568,
-      "costPerTaskCny": 11.8391,
-      "valueScore": 14.090888496216754
+      "costPerTask": 12.22211,
+      "costPerTaskCny": 81.9346,
+      "valueScore": 4.510677779859615
     },
     {
       "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
@@ -1339,7 +890,7 @@
       "contextWindowTokens": 1048576,
       "releaseDate": "2026-10-12",
       "capability": {
-        "score": 40.53,
+        "score": 36.14,
         "benchmarks": {
           "MMMU-Pro": 0.8382,
           "Terminal-Bench": 0.3838
@@ -1356,107 +907,15 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8204,
-          "output": 134.102,
-          "cacheHit": 1.341,
-          "blended3To1": 53.6408
+          "input": 26.8152,
+          "output": 134.076,
+          "cacheHit": 1.3408,
+          "blended3To1": 53.6304
         }
       },
-      "costPerTask": 4.56055,
-      "costPerTaskCny": 30.5789,
-      "valueScore": 8.887085987435727
-    },
-    {
-      "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
-      "displayName": "Mistral Small 4",
-      "aliases": [],
-      "variant": "Reasoning",
-      "creator": "Mistral",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 256000,
-      "releaseDate": "2026-03-16",
-      "capability": {
-        "score": 4.3,
-        "benchmarks": {
-          "GPQA Diamond": 0.7687,
-          "HLE": 0.0987,
-          "SciCode": 0.3877,
-          "MMMU-Pro": 0.5682,
-          "Terminal-Bench": 0,
-          "τ²-Bench": 0.4123,
-          "τ-Banking": 0.0495,
-          "IFBench": 0.4816,
-          "CritPT": 0.0029
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.3877,
-          "数学推理": 0.4337,
-          "Agent 任务": 0.1539,
-          "指令遵循": 0.4816,
-          "多模态": 0.5682,
-          "自我批判": 0.0029
-        }
-      },
-      "price": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheHit": 0.015,
-        "blended3To1": 0.2625,
-        "cny": {
-          "input": 1.0058,
-          "output": 4.0231,
-          "cacheHit": 0.1006,
-          "blended3To1": 1.7601
-        }
-      },
-      "costPerTask": 0.03991,
-      "costPerTaskCny": 0.2676,
-      "valueScore": 107.7424204460035
-    },
-    {
-      "slug": "4151e667-9456-4c94-907f-2526f9dc88af",
-      "displayName": "Qwen4 35B A3B",
-      "aliases": [
-        "通义",
-        "通义千问"
-      ],
-      "variant": "Low",
-      "creator": "Alibaba",
-      "creatorCn": "阿里巴巴 · 通义千问",
-      "region": "cn",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 983616,
-      "releaseDate": "2026-12-04",
-      "capability": {
-        "score": 22.83,
-        "benchmarks": {
-          "Terminal-Bench": 0.1162
-        },
-        "domains": {},
-        "groups": {
-          "Agent 任务": 0.1162
-        }
-      },
-      "price": {
-        "input": 0.06,
-        "output": 0.36,
-        "cacheHit": 0.003,
-        "blended3To1": 0.135,
-        "cny": {
-          "input": 0.4023,
-          "output": 2.4138,
-          "cacheHit": 0.0201,
-          "blended3To1": 0.9052
-        }
-      },
-      "costPerTask": 0.38643,
-      "costPerTaskCny": 2.5911,
-      "valueScore": 59.079264032295626
+      "costPerTask": 5.20964,
+      "costPerTaskCny": 34.9244,
+      "valueScore": 6.937139610414539
     },
     {
       "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
@@ -1471,7 +930,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-07",
       "capability": {
-        "score": 34.59,
+        "score": 31.21,
         "benchmarks": {
           "HLE": 0.4268,
           "SciCode": 0.5174,
@@ -1492,15 +951,15 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6705,
-          "output": 3.3525,
-          "cacheHit": 0.0671,
-          "blended3To1": 1.341
+          "input": 0.6704,
+          "output": 3.3519,
+          "cacheHit": 0.067,
+          "blended3To1": 1.3408
         }
       },
-      "costPerTask": 1.09237,
-      "costPerTaskCny": 7.3245,
-      "valueScore": 31.665095160064816
+      "costPerTask": 1.32887,
+      "costPerTaskCny": 8.9085,
+      "valueScore": 23.48611978598358
     },
     {
       "slug": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
@@ -1515,7 +974,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-07",
       "capability": {
-        "score": 18.62,
+        "score": 17.17,
         "benchmarks": {
           "HLE": 0.2702,
           "SciCode": 0.4919,
@@ -1536,15 +995,15 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6705,
-          "output": 3.3525,
-          "cacheHit": 0.0671,
-          "blended3To1": 1.341
+          "input": 0.6704,
+          "output": 3.3519,
+          "cacheHit": 0.067,
+          "blended3To1": 1.3408
         }
       },
-      "costPerTask": 0.12472,
-      "costPerTaskCny": 0.8363,
-      "valueScore": 149.2944194996793
+      "costPerTask": 0.18442,
+      "costPerTaskCny": 1.2363,
+      "valueScore": 93.10270035787876
     },
     {
       "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
@@ -1559,7 +1018,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-09-22",
       "capability": {
-        "score": 34.75,
+        "score": 31.77,
         "benchmarks": {
           "HLE": 0.4833,
           "SciCode": 0.5856,
@@ -1582,15 +1041,15 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8204,
-          "output": 134.102,
-          "cacheHit": 1.341,
-          "blended3To1": 53.6408
+          "input": 26.8152,
+          "output": 134.076,
+          "cacheHit": 1.3408,
+          "blended3To1": 53.6304
         }
       },
-      "costPerTask": 0.97553,
-      "costPerTaskCny": 6.541,
-      "valueScore": 35.621662070874294
+      "costPerTask": 1.16432,
+      "costPerTaskCny": 7.8054,
+      "valueScore": 27.28631304108836
     },
     {
       "slug": "44cb7922-27b5-4333-b054-108e6178a519",
@@ -1605,18 +1064,18 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-17",
       "capability": {
-        "score": 40.38,
+        "score": 36.67,
         "benchmarks": {
           "MMMU-Pro": 0.8168,
           "Terminal-Bench": 0.4444
         },
         "domains": {
-          "工程": 45.44,
-          "金融会计": 47.94,
-          "法律": 44,
-          "医疗健康": 45.79,
-          "经济": 45.45,
-          "战略运营": 54.5
+          "工程": 40.29,
+          "金融会计": 50.33,
+          "法律": 45.66,
+          "医疗健康": 44.54,
+          "经济": 48.57,
+          "战略运营": 57.49
         },
         "groups": {
           "Agent 任务": 0.4444,
@@ -1629,15 +1088,15 @@
         "cacheHit": 0.025,
         "blended3To1": 0.3075,
         "cny": {
-          "input": 1.4081,
-          "output": 4.0231,
+          "input": 1.4078,
+          "output": 4.0223,
           "cacheHit": 0.1676,
-          "blended3To1": 2.0618
+          "blended3To1": 2.0614
         }
       },
-      "costPerTask": 0.8302,
-      "costPerTaskCny": 5.5666,
-      "valueScore": 48.63888219706095
+      "costPerTask": 0.99094,
+      "costPerTaskCny": 6.6431,
+      "valueScore": 37.00526772559388
     },
     {
       "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
@@ -1652,7 +1111,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-17",
       "capability": {
-        "score": 35.64,
+        "score": 33.28,
         "benchmarks": {
           "MMMU-Pro": 0.7844,
           "Terminal-Bench": 0.3283
@@ -1669,63 +1128,15 @@
         "cacheHit": 0.0125,
         "blended3To1": 0.1537,
         "cny": {
-          "input": 0.704,
-          "output": 2.0115,
+          "input": 0.7039,
+          "output": 2.0111,
           "cacheHit": 0.0838,
-          "blended3To1": 1.0306
+          "blended3To1": 1.0304
         }
       },
-      "costPerTask": 0.47858,
-      "costPerTaskCny": 3.2089,
-      "valueScore": 74.47030799448368
-    },
-    {
-      "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
-      "displayName": "Muse Glimmer",
-      "aliases": [],
-      "variant": "High",
-      "creator": "Meta",
-      "creatorCn": "Meta",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 131072,
-      "releaseDate": "2026-08-10",
-      "capability": {
-        "score": 6.31,
-        "benchmarks": {
-          "GPQA Diamond": 0.8354,
-          "HLE": 0.2196,
-          "SciCode": 0.4491,
-          "MMMU-Pro": 0.7434,
-          "Terminal-Bench": 0.0051,
-          "τ-Banking": 0.2351,
-          "CritPT": 0.0257
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4491,
-          "数学推理": 0.5275,
-          "Agent 任务": 0.1201,
-          "多模态": 0.7434,
-          "自我批判": 0.0257
-        }
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cacheHit": 0.04,
-        "blended3To1": 0.525,
-        "cny": {
-          "input": 2.0115,
-          "output": 8.0461,
-          "cacheHit": 0.2682,
-          "blended3To1": 3.5202
-        }
-      },
-      "costPerTask": 0.14941,
-      "costPerTaskCny": 1.0018,
-      "valueScore": 42.23278227695603
+      "costPerTask": 0.56225,
+      "costPerTaskCny": 3.7692,
+      "valueScore": 59.190751445086704
     },
     {
       "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
@@ -1740,7 +1151,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-09",
       "capability": {
-        "score": 64.77,
+        "score": 61.62,
         "benchmarks": {
           "HLE": 0.7428,
           "SciCode": 0.6771,
@@ -1748,12 +1159,12 @@
           "CritPT": 0.3543
         },
         "domains": {
-          "工程": 72.79,
-          "金融会计": 64.75,
-          "法律": 63.3,
-          "医疗健康": 65.42,
-          "经济": 66.52,
-          "战略运营": 67.35
+          "工程": 68.43,
+          "金融会计": 65.48,
+          "法律": 65.4,
+          "医疗健康": 65.9,
+          "经济": 69.43,
+          "战略运营": 70.96
         },
         "groups": {
           "编程": 0.6771,
@@ -1768,15 +1179,15 @@
         "cacheHit": 0.2,
         "blended3To1": 16,
         "cny": {
-          "input": 53.6408,
-          "output": 268.204,
-          "cacheHit": 1.341,
-          "blended3To1": 107.2816
+          "input": 53.6304,
+          "output": 268.152,
+          "cacheHit": 1.3408,
+          "blended3To1": 107.2608
         }
       },
-      "costPerTask": 26.53856,
-      "costPerTaskCny": 177.9437,
-      "valueScore": 2.440599640673797
+      "costPerTask": 32.62961,
+      "costPerTaskCny": 218.7424,
+      "valueScore": 1.8884687864795195
     },
     {
       "slug": "59627802-1546-422c-9a65-65b61c022d36",
@@ -1791,7 +1202,7 @@
       "contextWindowTokens": 500000,
       "releaseDate": "2026-09-21",
       "capability": {
-        "score": 35.37,
+        "score": 34.01,
         "benchmarks": {
           "HLE": 0.4314,
           "SciCode": 0.5741,
@@ -1799,12 +1210,12 @@
           "CritPT": 0.1771
         },
         "domains": {
-          "工程": 41.67,
-          "金融会计": 51.69,
-          "法律": 47.2,
-          "医疗健康": 46.6,
-          "经济": 45.69,
-          "战略运营": 54.83
+          "工程": 38.89,
+          "金融会计": 52.61,
+          "法律": 49.52,
+          "医疗健康": 46.02,
+          "经济": 49.47,
+          "战略运营": 57.64
         },
         "groups": {
           "编程": 0.5741,
@@ -1819,64 +1230,15 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.4102,
-          "output": 40.2306,
-          "cacheHit": 3.3525,
-          "blended3To1": 20.1153
+          "input": 13.4076,
+          "output": 40.2228,
+          "cacheHit": 3.3519,
+          "blended3To1": 20.1114
         }
       },
-      "costPerTask": 12.42537,
-      "costPerTaskCny": 83.3133,
-      "valueScore": 2.8465953126546735
-    },
-    {
-      "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
-      "displayName": "Nemotron 3 Ultra",
-      "aliases": [],
-      "variant": "Reasoning",
-      "creator": "NVIDIA",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 262144,
-      "releaseDate": "2026-06-04",
-      "capability": {
-        "score": 11.76,
-        "benchmarks": {
-          "GPQA Diamond": 0.8667,
-          "HLE": 0.2841,
-          "SciCode": 0.4028,
-          "Terminal-Bench": 0.0051,
-          "τ²-Bench": 0.8333,
-          "τ-Banking": 0.1423,
-          "IFBench": 0.8136,
-          "CritPT": 0.0314
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4028,
-          "数学推理": 0.5754,
-          "Agent 任务": 0.3269,
-          "指令遵循": 0.8136,
-          "自我批判": 0.0314
-        }
-      },
-      "price": {
-        "input": 0.55,
-        "output": 2.3,
-        "cacheHit": 0.11,
-        "blended3To1": 0.9875,
-        "cny": {
-          "input": 3.6878,
-          "output": 15.4217,
-          "cacheHit": 0.7376,
-          "blended3To1": 6.6213
-        }
-      },
-      "costPerTask": 2.50444,
-      "costPerTaskCny": 16.7925,
-      "valueScore": 4.695660506939674
+      "costPerTask": 14.88607,
+      "costPerTaskCny": 99.7932,
+      "valueScore": 2.2846862872470703
     },
     {
       "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
@@ -1893,7 +1255,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-23",
       "capability": {
-        "score": 46.55,
+        "score": 43.06,
         "benchmarks": {
           "HLE": 0.5246,
           "SciCode": 0.6076,
@@ -1902,12 +1264,12 @@
           "CritPT": 0.2457
         },
         "domains": {
-          "工程": 50.97,
-          "金融会计": 53.34,
-          "法律": 49.23,
-          "医疗健康": 51.62,
-          "经济": 49.94,
-          "战略运营": 57.62
+          "工程": 46.52,
+          "金融会计": 54.31,
+          "法律": 50.27,
+          "医疗健康": 48.97,
+          "经济": 52.82,
+          "战略运营": 58
         },
         "groups": {
           "编程": 0.6076,
@@ -1923,15 +1285,15 @@
         "cacheHit": 0.2,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4102,
-          "output": 67.051,
-          "cacheHit": 1.341,
-          "blended3To1": 26.8204
+          "input": 13.4076,
+          "output": 67.038,
+          "cacheHit": 1.3408,
+          "blended3To1": 26.8152
         }
       },
-      "costPerTask": 3.6812,
-      "costPerTaskCny": 24.6828,
-      "valueScore": 12.645333043572748
+      "costPerTask": 4.59364,
+      "costPerTaskCny": 30.7948,
+      "valueScore": 9.373829903954164
     },
     {
       "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
@@ -1946,7 +1308,7 @@
       "contextWindowTokens": 1048576,
       "releaseDate": "2026-10-16",
       "capability": {
-        "score": 17.66,
+        "score": 15.4,
         "benchmarks": {
           "HLE": 0.3466,
           "SciCode": 0.485,
@@ -1954,12 +1316,12 @@
           "CritPT": 0.1314
         },
         "domains": {
-          "工程": 25.19,
-          "金融会计": 30.24,
-          "法律": 28.14,
-          "医疗健康": 30.68,
-          "经济": 27.15,
-          "战略运营": 34.49
+          "工程": 22.58,
+          "金融会计": 30.49,
+          "法律": 28.7,
+          "医疗健康": 28.82,
+          "经济": 28.92,
+          "战略运营": 33.55
         },
         "groups": {
           "编程": 0.485,
@@ -1974,66 +1336,15 @@
         "cacheHit": 0.04,
         "blended3To1": 0.6,
         "cny": {
-          "input": 2.682,
-          "output": 8.0461,
+          "input": 2.6815,
+          "output": 8.0446,
           "cacheHit": 0.2682,
-          "blended3To1": 4.0231
+          "blended3To1": 4.0223
         }
       },
-      "costPerTask": 0.28441,
-      "costPerTaskCny": 1.907,
-      "valueScore": 62.09345662951373
-    },
-    {
-      "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
-      "displayName": "Gemma 4 26B A4B",
-      "aliases": [],
-      "variant": "Reasoning",
-      "creator": "Google",
-      "creatorCn": "Google",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 256000,
-      "releaseDate": "2026-04-02",
-      "capability": {
-        "score": 3.97,
-        "benchmarks": {
-          "GPQA Diamond": 0.7919,
-          "HLE": 0.1932,
-          "SciCode": 0.4005,
-          "MMMU-Pro": 0.6925,
-          "Terminal-Bench": 0,
-          "τ²-Bench": 0.4357,
-          "τ-Banking": 0.1196,
-          "IFBench": 0.7245,
-          "CritPT": 0
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4005,
-          "数学推理": 0.4926,
-          "Agent 任务": 0.1851,
-          "指令遵循": 0.7245,
-          "多模态": 0.6925,
-          "自我批判": 0
-        }
-      },
-      "price": {
-        "input": 0.08,
-        "output": 0.3,
-        "cacheHit": 0.05,
-        "blended3To1": 0.135,
-        "cny": {
-          "input": 0.5364,
-          "output": 2.0115,
-          "cacheHit": 0.3353,
-          "blended3To1": 0.9052
-        }
-      },
-      "costPerTask": 0.15118,
-      "costPerTaskCny": 1.0137,
-      "valueScore": 26.26008731313666
+      "costPerTask": 0.40613,
+      "costPerTaskCny": 2.7226,
+      "valueScore": 37.918892965306675
     },
     {
       "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
@@ -2048,7 +1359,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-09-22",
       "capability": {
-        "score": 27.86,
+        "score": 24.39,
         "benchmarks": {
           "HLE": 0.3851,
           "SciCode": 0.5463,
@@ -2057,12 +1368,12 @@
           "CritPT": 0.1943
         },
         "domains": {
-          "工程": 33.3,
-          "金融会计": 33.87,
-          "法律": 32.21,
-          "医疗健康": 34.82,
-          "经济": 34.54,
-          "战略运营": 43.19
+          "工程": 29.36,
+          "金融会计": 34.98,
+          "法律": 33.03,
+          "医疗健康": 32.29,
+          "经济": 37.03,
+          "战略运营": 40.83
         },
         "groups": {
           "编程": 0.5463,
@@ -2078,15 +1389,15 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6705,
-          "output": 3.3525,
-          "cacheHit": 0.0671,
-          "blended3To1": 1.341
+          "input": 0.6704,
+          "output": 3.3519,
+          "cacheHit": 0.067,
+          "blended3To1": 1.3408
         }
       },
-      "costPerTask": 0.20377,
-      "costPerTaskCny": 1.3663,
-      "valueScore": 136.722775678461
+      "costPerTask": 0.26957,
+      "costPerTaskCny": 1.8071,
+      "valueScore": 90.4774270133917
     },
     {
       "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
@@ -2101,17 +1412,17 @@
       "contextWindowTokens": 1048576,
       "releaseDate": "2026-12-05",
       "capability": {
-        "score": 32.66,
+        "score": 29.47,
         "benchmarks": {
           "Terminal-Bench": 0.3535
         },
         "domains": {
-          "工程": 37.29,
-          "金融会计": 44.74,
-          "法律": 38.44,
-          "医疗健康": 38.94,
-          "经济": 40.65,
-          "战略运营": 49.15
+          "工程": 34.32,
+          "金融会计": 43.61,
+          "法律": 38.12,
+          "医疗健康": 36.35,
+          "经济": 41.46,
+          "战略运营": 46.45
         },
         "groups": {
           "Agent 任务": 0.3535
@@ -2123,15 +1434,15 @@
         "cacheHit": 0.015,
         "blended3To1": 0.1112,
         "cny": {
-          "input": 0.5029,
-          "output": 1.4751,
+          "input": 0.5028,
+          "output": 1.4748,
           "cacheHit": 0.1006,
-          "blended3To1": 0.7456
+          "blended3To1": 0.7455
         }
       },
-      "costPerTask": 0.76273,
-      "costPerTaskCny": 5.1142,
-      "valueScore": 42.81987072751825
+      "costPerTask": 1.04792,
+      "costPerTaskCny": 7.025,
+      "valueScore": 28.12237575387434
     },
     {
       "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
@@ -2146,17 +1457,17 @@
       "contextWindowTokens": 1048576,
       "releaseDate": "2026-12-08",
       "capability": {
-        "score": 40.76,
+        "score": 37.09,
         "benchmarks": {
           "Terminal-Bench": 0.5404
         },
         "domains": {
-          "工程": 45.54,
-          "金融会计": 46.77,
-          "法律": 39.73,
-          "医疗健康": 43.15,
-          "经济": 43.6,
-          "战略运营": 51.88
+          "工程": 41.59,
+          "金融会计": 46.67,
+          "法律": 40.41,
+          "医疗健康": 40.52,
+          "经济": 45.94,
+          "战略运营": 48.86
         },
         "groups": {
           "Agent 任务": 0.5404
@@ -2168,15 +1479,15 @@
         "cacheHit": 0.002,
         "blended3To1": 0.14,
         "cny": {
-          "input": 0.4694,
-          "output": 2.3468,
+          "input": 0.4693,
+          "output": 2.3463,
           "cacheHit": 0.0134,
-          "blended3To1": 0.9387
+          "blended3To1": 0.9385
         }
       },
-      "costPerTask": 0.07727,
-      "costPerTaskCny": 0.5181,
-      "valueScore": 527.5009706224924
+      "costPerTask": 0.08817,
+      "costPerTaskCny": 0.5911,
+      "valueScore": 420.6646251559488
     },
     {
       "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
@@ -2191,17 +1502,17 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-18",
       "capability": {
-        "score": 61.55,
+        "score": 59.1,
         "benchmarks": {
           "Terminal-Bench": 0.6364
         },
         "domains": {
-          "工程": 66.95,
-          "金融会计": 65.05,
-          "法律": 63.76,
-          "医疗健康": 60.11,
-          "经济": 61.93,
-          "战略运营": 63.77
+          "工程": 63.36,
+          "金融会计": 65.93,
+          "法律": 65.65,
+          "医疗健康": 61.9,
+          "经济": 63.88,
+          "战略运营": 68.47
         },
         "groups": {
           "Agent 任务": 0.6364
@@ -2213,15 +1524,15 @@
         "cacheHit": 0.15,
         "blended3To1": 6,
         "cny": {
-          "input": 20.1153,
-          "output": 100.5765,
-          "cacheHit": 1.0058,
-          "blended3To1": 40.2306
+          "input": 20.1114,
+          "output": 100.557,
+          "cacheHit": 1.0056,
+          "blended3To1": 40.2228
         }
       },
-      "costPerTask": 6.44484,
-      "costPerTaskCny": 43.2133,
-      "valueScore": 9.550275879618424
+      "costPerTask": 7.52099,
+      "costPerTaskCny": 50.4192,
+      "valueScore": 7.858008054790659
     },
     {
       "slug": "7d064a11-6e78-4030-b535-cdf940615041",
@@ -2236,7 +1547,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-07",
       "capability": {
-        "score": 36.54,
+        "score": 34.05,
         "benchmarks": {
           "HLE": 0.4439,
           "SciCode": 0.5498,
@@ -2244,12 +1555,12 @@
           "CritPT": 0.1886
         },
         "domains": {
-          "工程": 42.58,
-          "金融会计": 43.56,
-          "法律": 38.67,
-          "医疗健康": 37.5,
-          "经济": 42.69,
-          "战略运营": 39.12
+          "工程": 38.82,
+          "金融会计": 45.16,
+          "法律": 40.31,
+          "医疗健康": 37.94,
+          "经济": 44.94,
+          "战略运营": 43.25
         },
         "groups": {
           "编程": 0.5498,
@@ -2264,15 +1575,15 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6705,
-          "output": 3.3525,
-          "cacheHit": 0.0671,
-          "blended3To1": 1.341
+          "input": 0.6704,
+          "output": 3.3519,
+          "cacheHit": 0.067,
+          "blended3To1": 1.3408
         }
       },
-      "costPerTask": 1.86519,
-      "costPerTaskCny": 12.5063,
-      "valueScore": 19.59049748283017
+      "costPerTask": 2.28063,
+      "costPerTaskCny": 15.2889,
+      "valueScore": 14.930085108062245
     },
     {
       "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
@@ -2289,17 +1600,17 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-14",
       "capability": {
-        "score": 40.64,
+        "score": 37.67,
         "benchmarks": {
           "Terminal-Bench": 0.5303
         },
         "domains": {
-          "工程": 44.64,
-          "金融会计": 45.49,
-          "法律": 40,
-          "医疗健康": 44.23,
-          "经济": 42.67,
-          "战略运营": 53.47
+          "工程": 40.75,
+          "金融会计": 46.53,
+          "法律": 41.22,
+          "医疗健康": 43.09,
+          "经济": 45.07,
+          "战略运营": 54.67
         },
         "groups": {
           "Agent 任务": 0.5303
@@ -2311,63 +1622,15 @@
         "cacheHit": 0.006,
         "blended3To1": 0.525,
         "cny": {
-          "input": 2.0115,
-          "output": 8.0461,
+          "input": 2.0111,
+          "output": 8.0446,
           "cacheHit": 0.0402,
-          "blended3To1": 3.5202
+          "blended3To1": 3.5195
         }
       },
-      "costPerTask": 0.85748,
-      "costPerTaskCny": 5.7495,
-      "valueScore": 47.39469142137426
-    },
-    {
-      "slug": "83173329-c09a-41f1-a028-a282a5f908d7",
-      "displayName": "DeepSeek V4 Pro 0813",
-      "aliases": [
-        "深度求索"
-      ],
-      "variant": "Max",
-      "creator": "DeepSeek",
-      "creatorCn": "深度求索",
-      "region": "cn",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-08-13",
-      "capability": {
-        "score": 23.06,
-        "benchmarks": {
-          "GPQA Diamond": 0.9283,
-          "HLE": 0.4101,
-          "SciCode": 0.5104,
-          "Terminal-Bench": 0.1414,
-          "τ-Banking": 0.3959,
-          "CritPT": 0.18
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.5104,
-          "数学推理": 0.6692,
-          "Agent 任务": 0.2686,
-          "自我批判": 0.18
-        }
-      },
-      "price": {
-        "input": 1.32,
-        "output": 3.96,
-        "cacheHit": 0.044,
-        "blended3To1": 1.98,
-        "cny": {
-          "input": 8.8507,
-          "output": 26.5522,
-          "cacheHit": 0.295,
-          "blended3To1": 13.2761
-        }
-      },
-      "costPerTask": 1.76913,
-      "costPerTaskCny": 11.8622,
-      "valueScore": 13.03465545211488
+      "costPerTask": 0.97473,
+      "costPerTaskCny": 6.5344,
+      "valueScore": 38.6465995711633
     },
     {
       "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
@@ -2382,7 +1645,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-12",
       "capability": {
-        "score": 26.89,
+        "score": 22.03,
         "benchmarks": {
           "Terminal-Bench": 0.0657
         },
@@ -2397,53 +1660,15 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0576,
-          "output": 50.2882,
-          "cacheHit": 0.5029,
-          "blended3To1": 20.1153
+          "input": 10.0557,
+          "output": 50.2785,
+          "cacheHit": 0.5028,
+          "blended3To1": 20.1114
         }
       },
-      "costPerTask": 0.36737,
-      "costPerTaskCny": 2.4633,
-      "valueScore": 73.19596047581459
-    },
-    {
-      "slug": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
-      "displayName": "MiniCPM5-15B-A2.5B",
-      "aliases": [],
-      "variant": null,
-      "creator": "OpenBMB",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 524288,
-      "releaseDate": "2026-12-03",
-      "capability": {
-        "score": 10.85,
-        "benchmarks": {
-          "Terminal-Bench": 0
-        },
-        "domains": {},
-        "groups": {
-          "Agent 任务": 0
-        }
-      },
-      "price": {
-        "input": 0,
-        "output": 0,
-        "cacheHit": null,
-        "blended3To1": 0,
-        "cny": {
-          "input": 0,
-          "output": 0,
-          "cacheHit": null,
-          "blended3To1": 0
-        }
-      },
-      "costPerTask": 0,
-      "costPerTaskCny": 0,
-      "valueScore": null
+      "costPerTask": 0.4105,
+      "costPerTaskCny": 2.7519,
+      "valueScore": 53.666260657734476
     },
     {
       "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
@@ -2458,17 +1683,17 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-28",
       "capability": {
-        "score": 60.13,
+        "score": 55.12,
         "benchmarks": {
           "Terminal-Bench": 0.6515
         },
         "domains": {
-          "工程": 65.39,
-          "金融会计": 62.62,
-          "法律": 61.96,
-          "医疗健康": 56.79,
-          "经济": 59.61,
-          "战略运营": 60.94
+          "工程": 59.76,
+          "金融会计": 62.42,
+          "法律": 62.6,
+          "医疗健康": 54.87,
+          "经济": 61.53,
+          "战略运营": 62.09
         },
         "groups": {
           "Agent 任务": 0.6515
@@ -2480,66 +1705,53 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8204,
-          "output": 134.102,
-          "cacheHit": 1.341,
-          "blended3To1": 53.6408
+          "input": 26.8152,
+          "output": 134.076,
+          "cacheHit": 1.3408,
+          "blended3To1": 53.6304
         }
       },
-      "costPerTask": 7.75555,
-      "costPerTaskCny": 52.0017,
-      "valueScore": 7.753157416301874
+      "costPerTask": 8.79981,
+      "costPerTaskCny": 58.9922,
+      "valueScore": 6.2637716041596345
     },
     {
-      "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-      "displayName": "Qwen3.8-Flash-Next",
-      "aliases": [
-        "通义",
-        "通义千问"
-      ],
-      "variant": null,
-      "creator": "Alibaba",
-      "creatorCn": "阿里巴巴 · 通义千问",
-      "region": "cn",
+      "slug": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
+      "displayName": "Gemini Helium",
+      "aliases": [],
+      "variant": "Medium",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
       "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 256000,
-      "releaseDate": "2026-08-26",
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": "2026-12-18",
       "capability": {
-        "score": 28.47,
+        "score": 39.92,
         "benchmarks": {
-          "GPQA Diamond": 0.9232,
-          "HLE": 0.3804,
-          "SciCode": 0.5058,
-          "MMMU-Pro": 0.7861,
-          "Terminal-Bench": 0.2525,
-          "τ-Banking": 0.4536,
-          "CritPT": 0.1114
+          "Terminal-Bench": 0.3939
         },
         "domains": {},
         "groups": {
-          "编程": 0.5058,
-          "数学推理": 0.6518,
-          "Agent 任务": 0.353,
-          "多模态": 0.7861,
-          "自我批判": 0.1114
+          "Agent 任务": 0.3939
         }
       },
       "price": {
-        "input": 0.15,
-        "output": 0.47,
-        "cacheHit": 0.016,
-        "blended3To1": 0.23,
+        "input": 1.5,
+        "output": 7.5,
+        "cacheHit": 0.075,
+        "blended3To1": 3,
         "cny": {
-          "input": 1.0058,
-          "output": 3.1514,
-          "cacheHit": 0.1073,
-          "blended3To1": 1.5422
+          "input": 10.0557,
+          "output": 50.2785,
+          "cacheHit": 0.5028,
+          "blended3To1": 20.1114
         }
       },
-      "costPerTask": 0.57155,
-      "costPerTaskCny": 3.8323,
-      "valueScore": 49.81191496806928
+      "costPerTask": 0.90903,
+      "costPerTaskCny": 6.094,
+      "valueScore": 43.914942301134175
     },
     {
       "slug": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
@@ -2554,17 +1766,17 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-17",
       "capability": {
-        "score": 57.26,
+        "score": 53.81,
         "benchmarks": {
           "Terminal-Bench": 0.601
         },
         "domains": {
-          "工程": 61.16,
-          "金融会计": 57.21,
-          "法律": 55.03,
-          "医疗健康": 53.29,
-          "经济": 57.35,
-          "战略运营": 59.4
+          "工程": 57.1,
+          "金融会计": 57.9,
+          "法律": 56.28,
+          "医疗健康": 52.62,
+          "经济": 59.57,
+          "战略运营": 58.95
         },
         "groups": {
           "Agent 任务": 0.601
@@ -2576,15 +1788,15 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4102,
-          "output": 67.051,
-          "cacheHit": 0.6705,
-          "blended3To1": 26.8204
+          "input": 13.4076,
+          "output": 67.038,
+          "cacheHit": 0.6704,
+          "blended3To1": 26.8152
         }
       },
-      "costPerTask": 1.01438,
-      "costPerTaskCny": 6.8015,
-      "valueScore": 56.4482738224334
+      "costPerTask": 1.1421,
+      "costPerTaskCny": 7.6564,
+      "valueScore": 47.11496366342703
     },
     {
       "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
@@ -2601,7 +1813,7 @@
       "contextWindowTokens": 1048576,
       "releaseDate": "2026-11-16",
       "capability": {
-        "score": 24.3,
+        "score": 22.25,
         "benchmarks": {
           "Terminal-Bench": 0.1717
         },
@@ -2616,15 +1828,15 @@
         "cacheHit": 0.003,
         "blended3To1": 0.1228,
         "cny": {
-          "input": 0.4694,
-          "output": 1.8841,
+          "input": 0.4693,
+          "output": 1.8838,
           "cacheHit": 0.0201,
-          "blended3To1": 0.8234
+          "blended3To1": 0.8232
         }
       },
-      "costPerTask": 0.0562,
-      "costPerTaskCny": 0.3768,
-      "valueScore": 432.38434163701066
+      "costPerTask": 0.06746,
+      "costPerTaskCny": 0.4522,
+      "valueScore": 329.8250815297954
     },
     {
       "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
@@ -2639,7 +1851,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-17",
       "capability": {
-        "score": 40.55,
+        "score": 35.91,
         "benchmarks": {
           "Terminal-Bench": 0.3788
         },
@@ -2654,15 +1866,53 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4102,
-          "output": 67.051,
-          "cacheHit": 0.6705,
-          "blended3To1": 26.8204
+          "input": 13.4076,
+          "output": 67.038,
+          "cacheHit": 0.6704,
+          "blended3To1": 26.8152
         }
       },
-      "costPerTask": 0.18358,
-      "costPerTaskCny": 1.2309,
-      "valueScore": 220.88462795511492
+      "costPerTask": 0.22012,
+      "costPerTaskCny": 1.4756,
+      "valueScore": 163.13828820643283
+    },
+    {
+      "slug": "a862575e-913e-4fa0-b3db-910544ed70bc",
+      "displayName": "Gemini Helium",
+      "aliases": [],
+      "variant": "Minimal",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": "2026-12-18",
+      "capability": {
+        "score": 20.88,
+        "benchmarks": {
+          "Terminal-Bench": 0.0707
+        },
+        "domains": {},
+        "groups": {
+          "Agent 任务": 0.0707
+        }
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cacheHit": 0.075,
+        "blended3To1": 3,
+        "cny": {
+          "input": 10.0557,
+          "output": 50.2785,
+          "cacheHit": 0.5028,
+          "blended3To1": 20.1114
+        }
+      },
+      "costPerTask": 0.14992,
+      "costPerTaskCny": 1.005,
+      "valueScore": 139.27427961579508
     },
     {
       "slug": "b0c462cf-f2d0-4126-9434-28db9502219f",
@@ -2677,7 +1927,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-26",
       "capability": {
-        "score": 51.39,
+        "score": 46.99,
         "benchmarks": {
           "HLE": 0.4625,
           "SciCode": 0.5509,
@@ -2686,12 +1936,12 @@
           "CritPT": 0.28
         },
         "domains": {
-          "工程": 54.79,
-          "金融会计": 48.99,
-          "法律": 46.38,
-          "医疗健康": 44.72,
-          "经济": 48.5,
-          "战略运营": 50.02
+          "工程": 49.5,
+          "金融会计": 51.69,
+          "法律": 47.77,
+          "医疗健康": 44.67,
+          "经济": 50.6,
+          "战略运营": 50.03
         },
         "groups": {
           "编程": 0.5509,
@@ -2707,15 +1957,15 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.7051,
-          "output": 33.5255,
-          "cacheHit": 0.3353,
-          "blended3To1": 13.4102
+          "input": 6.7038,
+          "output": 33.519,
+          "cacheHit": 0.3352,
+          "blended3To1": 13.4076
         }
       },
-      "costPerTask": 0.96111,
-      "costPerTaskCny": 6.4443,
-      "valueScore": 53.469425976215
+      "costPerTask": 1.08236,
+      "costPerTaskCny": 7.2559,
+      "valueScore": 43.414390775712334
     },
     {
       "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
@@ -2730,7 +1980,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-09-28",
       "capability": {
-        "score": 54.73,
+        "score": 51.96,
         "benchmarks": {
           "HLE": 0.5496,
           "SciCode": 0.61,
@@ -2738,12 +1988,12 @@
           "CritPT": 0.3143
         },
         "domains": {
-          "工程": 58.63,
+          "工程": 55.07,
           "金融会计": 55.76,
-          "法律": 52.17,
-          "医疗健康": 54.22,
-          "经济": 54.06,
-          "战略运营": 58.06
+          "法律": 53.27,
+          "医疗健康": 52.06,
+          "经济": 56.79,
+          "战略运营": 58.55
         },
         "groups": {
           "编程": 0.61,
@@ -2758,108 +2008,15 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4102,
-          "output": 67.051,
-          "cacheHit": 0.6705,
-          "blended3To1": 26.8204
+          "input": 13.4076,
+          "output": 67.038,
+          "cacheHit": 0.6704,
+          "blended3To1": 26.8152
         }
       },
-      "costPerTask": 10.02062,
-      "costPerTaskCny": 67.1893,
-      "valueScore": 5.461737896457505
-    },
-    {
-      "slug": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
-      "displayName": "Inkling",
-      "aliases": [],
-      "variant": "High",
-      "creator": "Thinking Machines",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-07-15",
-      "capability": {
-        "score": 11.03,
-        "benchmarks": {
-          "MMMU-Pro": 0.6983,
-          "Terminal-Bench": 0.0051
-        },
-        "domains": {},
-        "groups": {
-          "Agent 任务": 0.0051,
-          "多模态": 0.6983
-        }
-      },
-      "price": {
-        "input": 1,
-        "output": 4.05,
-        "cacheHit": 0.17,
-        "blended3To1": 1.7625,
-        "cny": {
-          "input": 6.7051,
-          "output": 27.1557,
-          "cacheHit": 1.1399,
-          "blended3To1": 11.8177
-        }
-      },
-      "costPerTask": 0.61696,
-      "costPerTaskCny": 4.1368,
-      "valueScore": 17.87798236514523
-    },
-    {
-      "slug": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
-      "displayName": "K2 Horizon 375B A23B",
-      "aliases": [],
-      "variant": null,
-      "creator": "Institute of Foundation Models",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 524288,
-      "releaseDate": "2026-09-03",
-      "capability": {
-        "score": 17.79,
-        "benchmarks": {
-          "GPQA Diamond": 0.8727,
-          "HLE": 0.3197,
-          "SciCode": 0.4294,
-          "Terminal-Bench": 0.0152,
-          "τ-Banking": 0.3423,
-          "CritPT": 0.0457
-        },
-        "domains": {
-          "工程": 26.58,
-          "金融会计": 32.22,
-          "法律": 28.88,
-          "医疗健康": 29.47,
-          "经济": 30.12,
-          "战略运营": 32.92
-        },
-        "groups": {
-          "编程": 0.4294,
-          "数学推理": 0.5962,
-          "Agent 任务": 0.1787,
-          "自我批判": 0.0457
-        }
-      },
-      "price": {
-        "input": 0,
-        "output": 0,
-        "cacheHit": null,
-        "blended3To1": 0,
-        "cny": {
-          "input": 0,
-          "output": 0,
-          "cacheHit": null,
-          "blended3To1": 0
-        }
-      },
-      "costPerTask": 0,
-      "costPerTaskCny": 0,
-      "valueScore": null
+      "costPerTask": 12.24818,
+      "costPerTaskCny": 82.1093,
+      "valueScore": 4.242262932125426
     },
     {
       "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
@@ -2874,7 +2031,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-09-28",
       "capability": {
-        "score": 25.6,
+        "score": 23.09,
         "benchmarks": {
           "HLE": 0.3624,
           "SciCode": 0.4907,
@@ -2895,15 +2052,15 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4102,
-          "output": 67.051,
-          "cacheHit": 0.6705,
-          "blended3To1": 26.8204
+          "input": 13.4076,
+          "output": 67.038,
+          "cacheHit": 0.6704,
+          "blended3To1": 26.8152
         }
       },
-      "costPerTask": 0.51134,
-      "costPerTaskCny": 3.4286,
-      "valueScore": 50.06453631634529
+      "costPerTask": 0.62841,
+      "costPerTaskCny": 4.2127,
+      "valueScore": 36.743527314969526
     },
     {
       "slug": "bf9708d8-933d-44f6-affa-b696a7a650c9",
@@ -2918,7 +2075,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-09-22",
       "capability": {
-        "score": 9.67,
+        "score": 8.92,
         "benchmarks": {
           "HLE": 0.2025,
           "SciCode": 0.4688,
@@ -2941,15 +2098,15 @@
         "cacheHit": 0.01,
         "blended3To1": 0.2,
         "cny": {
-          "input": 0.6705,
-          "output": 3.3525,
-          "cacheHit": 0.0671,
-          "blended3To1": 1.341
+          "input": 0.6704,
+          "output": 3.3519,
+          "cacheHit": 0.067,
+          "blended3To1": 1.3408
         }
       },
-      "costPerTask": 0.00557,
-      "costPerTaskCny": 0.0373,
-      "valueScore": 1736.0861759425493
+      "costPerTask": 0.00483,
+      "costPerTaskCny": 0.0324,
+      "valueScore": 1846.790890269151
     },
     {
       "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
@@ -2964,7 +2121,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-26",
       "capability": {
-        "score": 38.11,
+        "score": 33.7,
         "benchmarks": {
           "HLE": 0.4022,
           "SciCode": 0.5162,
@@ -2987,15 +2144,15 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.7051,
-          "output": 33.5255,
-          "cacheHit": 0.3353,
-          "blended3To1": 13.4102
+          "input": 6.7038,
+          "output": 33.519,
+          "cacheHit": 0.3352,
+          "blended3To1": 13.4076
         }
       },
-      "costPerTask": 0.1688,
-      "costPerTaskCny": 1.1318,
-      "valueScore": 225.77014218009478
+      "costPerTask": 0.20367,
+      "costPerTaskCny": 1.3654,
+      "valueScore": 165.46374036431484
     },
     {
       "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
@@ -3010,17 +2167,17 @@
       "contextWindowTokens": 524288,
       "releaseDate": "2026-12-08",
       "capability": {
-        "score": 24.45,
+        "score": 22.71,
         "benchmarks": {
           "Terminal-Bench": 0.1162
         },
         "domains": {
-          "工程": 31.79,
-          "金融会计": 39.16,
-          "法律": 33.37,
-          "医疗健康": 35.45,
-          "经济": 34.49,
-          "战略运营": 43.74
+          "工程": 29.24,
+          "金融会计": 40.55,
+          "法律": 34.2,
+          "医疗健康": 34.53,
+          "经济": 36.2,
+          "战略运营": 45.47
         },
         "groups": {
           "Agent 任务": 0.1162
@@ -3032,53 +2189,15 @@
         "cacheHit": 0.01,
         "blended3To1": 0.175,
         "cny": {
-          "input": 0.6705,
-          "output": 2.682,
-          "cacheHit": 0.0671,
-          "blended3To1": 1.1734
+          "input": 0.6704,
+          "output": 2.6815,
+          "cacheHit": 0.067,
+          "blended3To1": 1.1732
         }
       },
-      "costPerTask": 1.01628,
-      "costPerTaskCny": 6.8143,
-      "valueScore": 24.058330381390952
-    },
-    {
-      "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
-      "displayName": "LFM3-1.7B",
-      "aliases": [],
-      "variant": null,
-      "creator": "Liquid AI",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 262144,
-      "releaseDate": "2026-10-27",
-      "capability": {
-        "score": 5.99,
-        "benchmarks": {
-          "Terminal-Bench": 0
-        },
-        "domains": {},
-        "groups": {
-          "Agent 任务": 0
-        }
-      },
-      "price": {
-        "input": 0.08,
-        "output": 0.2,
-        "cacheHit": 0.02,
-        "blended3To1": 0.11,
-        "cny": {
-          "input": 0.5364,
-          "output": 1.341,
-          "cacheHit": 0.1341,
-          "blended3To1": 0.7376
-        }
-      },
-      "costPerTask": 0.17319,
-      "costPerTaskCny": 1.1613,
-      "valueScore": 34.58629251111496
+      "costPerTask": 1.16029,
+      "costPerTaskCny": 7.7784,
+      "valueScore": 19.572693033638142
     },
     {
       "slug": "c955b262-a17f-4f1a-b097-6860b866295b",
@@ -3093,7 +2212,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-26",
       "capability": {
-        "score": 29.42,
+        "score": 25.02,
         "benchmarks": {
           "HLE": 0.3582,
           "SciCode": 0.5243,
@@ -3116,66 +2235,15 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.7051,
-          "output": 33.5255,
-          "cacheHit": 0.3353,
-          "blended3To1": 13.4102
+          "input": 6.7038,
+          "output": 33.519,
+          "cacheHit": 0.3352,
+          "blended3To1": 13.4076
         }
       },
-      "costPerTask": 0.07134,
-      "costPerTaskCny": 0.4783,
-      "valueScore": 412.3913652929633
-    },
-    {
-      "slug": "cd26a386-4873-46ff-b853-d239050025a2",
-      "displayName": "Gemma 4 31B",
-      "aliases": [],
-      "variant": "Reasoning",
-      "creator": "Google",
-      "creatorCn": "Google",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 256000,
-      "releaseDate": "2026-04-02",
-      "capability": {
-        "score": 4.38,
-        "benchmarks": {
-          "GPQA Diamond": 0.8566,
-          "HLE": 0.2363,
-          "SciCode": 0.4549,
-          "MMMU-Pro": 0.7341,
-          "Terminal-Bench": 0,
-          "τ²-Bench": 0.5994,
-          "τ-Banking": 0.1485,
-          "IFBench": 0.7558,
-          "CritPT": 0.0143
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4549,
-          "数学推理": 0.5464,
-          "Agent 任务": 0.2493,
-          "指令遵循": 0.7558,
-          "多模态": 0.7341,
-          "自我批判": 0.0143
-        }
-      },
-      "price": {
-        "input": 0,
-        "output": 0,
-        "cacheHit": null,
-        "blended3To1": 0,
-        "cny": {
-          "input": 0,
-          "output": 0,
-          "cacheHit": null,
-          "blended3To1": 0
-        }
-      },
-      "costPerTask": null,
-      "costPerTaskCny": null,
-      "valueScore": null
+      "costPerTask": 0.07827,
+      "costPerTaskCny": 0.5247,
+      "valueScore": 319.66270601763125
     },
     {
       "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
@@ -3190,7 +2258,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-09",
       "capability": {
-        "score": 53.89,
+        "score": 50.64,
         "benchmarks": {
           "HLE": 0.5973,
           "SciCode": 0.5775,
@@ -3198,11 +2266,11 @@
           "CritPT": 0.2943
         },
         "domains": {
-          "工程": 61.54,
-          "金融会计": 58.3,
-          "法律": 57.11,
-          "经济": 58.43,
-          "战略运营": 61.23
+          "工程": 57.82,
+          "金融会计": 58.55,
+          "法律": 57.78,
+          "经济": 60.38,
+          "战略运营": 60.77
         },
         "groups": {
           "编程": 0.5775,
@@ -3217,15 +2285,15 @@
         "cacheHit": 0.2,
         "blended3To1": 16,
         "cny": {
-          "input": 53.6408,
-          "output": 268.204,
-          "cacheHit": 1.341,
-          "blended3To1": 107.2816
+          "input": 53.6304,
+          "output": 268.152,
+          "cacheHit": 1.3408,
+          "blended3To1": 107.2608
         }
       },
-      "costPerTask": 3.09724,
-      "costPerTaskCny": 20.7673,
-      "valueScore": 17.3993620126306
+      "costPerTask": 3.74007,
+      "costPerTaskCny": 25.0727,
+      "valueScore": 13.539853532153142
     },
     {
       "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
@@ -3240,17 +2308,17 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-01",
       "capability": {
-        "score": 38.02,
+        "score": 34.83,
         "benchmarks": {
           "Terminal-Bench": 0.4899
         },
         "domains": {
-          "工程": 42.78,
-          "金融会计": 47.56,
-          "法律": 41.87,
-          "医疗健康": 45.54,
-          "经济": 41.49,
-          "战略运营": 52.09
+          "工程": 39.12,
+          "金融会计": 47.11,
+          "法律": 42,
+          "医疗健康": 43.42,
+          "经济": 42.75,
+          "战略运营": 53.67
         },
         "groups": {
           "Agent 任务": 0.4899
@@ -3262,15 +2330,15 @@
         "cacheHit": 0.03,
         "blended3To1": 1.5,
         "cny": {
-          "input": 6.7051,
-          "output": 20.1153,
-          "cacheHit": 0.2012,
-          "blended3To1": 10.0576
+          "input": 6.7038,
+          "output": 20.1114,
+          "cacheHit": 0.2011,
+          "blended3To1": 10.0557
         }
       },
-      "costPerTask": 1.67455,
-      "costPerTaskCny": 11.228,
-      "valueScore": 22.704607207906605
+      "costPerTask": 2.1222,
+      "costPerTaskCny": 14.2268,
+      "valueScore": 16.412213740458014
     },
     {
       "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
@@ -3287,17 +2355,17 @@
       "contextWindowTokens": 1048576,
       "releaseDate": "2026-11-03",
       "capability": {
-        "score": 34.57,
+        "score": 32.22,
         "benchmarks": {
           "Terminal-Bench": 0.3737
         },
         "domains": {
-          "工程": 41.11,
-          "金融会计": 38.04,
-          "法律": 35.35,
-          "医疗健康": 42.9,
-          "经济": 38.35,
-          "战略运营": 48.73
+          "工程": 37.66,
+          "金融会计": 40.29,
+          "法律": 36.71,
+          "医疗健康": 41.44,
+          "经济": 41.11,
+          "战略运营": 49.58
         },
         "groups": {
           "Agent 任务": 0.3737
@@ -3309,153 +2377,15 @@
         "cacheHit": 0.042,
         "blended3To1": 1.2508,
         "cny": {
-          "input": 5.5921,
-          "output": 16.7695,
+          "input": 5.591,
+          "output": 16.7662,
           "cacheHit": 0.2816,
-          "blended3To1": 8.3867
+          "blended3To1": 8.3851
         }
       },
-      "costPerTask": 1.03111,
-      "costPerTaskCny": 6.9137,
-      "valueScore": 33.52697578337908
-    },
-    {
-      "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
-      "displayName": "Gemini 4 Argon",
-      "aliases": [],
-      "variant": "High",
-      "creator": "Google",
-      "creatorCn": "Google",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-30",
-      "capability": {
-        "score": 50.51,
-        "benchmarks": {
-          "HLE": 0.5709,
-          "SciCode": 0.6181,
-          "Terminal-Bench": 0.5707,
-          "CritPT": 0.2714
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.6181,
-          "数学推理": 0.5709,
-          "Agent 任务": 0.5707,
-          "自我批判": 0.2714
-        }
-      },
-      "price": {
-        "input": 4,
-        "output": 20,
-        "cacheHit": 0.2,
-        "blended3To1": 8,
-        "cny": {
-          "input": 26.8204,
-          "output": 134.102,
-          "cacheHit": 1.341,
-          "blended3To1": 53.6408
-        }
-      },
-      "costPerTask": 7.06165,
-      "costPerTaskCny": 47.3491,
-      "valueScore": 7.152719265327508
-    },
-    {
-      "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
-      "displayName": "MiniMax-M3.1-Flash",
-      "aliases": [
-        "海螺"
-      ],
-      "variant": null,
-      "creator": "MiniMax",
-      "creatorCn": "稀宇科技",
-      "region": "cn",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-19",
-      "capability": {
-        "score": 29.06,
-        "benchmarks": {
-          "HLE": 0.4796,
-          "SciCode": 0.5336,
-          "MMMU-Pro": 0.7913,
-          "Terminal-Bench": 0.2576,
-          "CritPT": 0.2229
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.5336,
-          "数学推理": 0.4796,
-          "Agent 任务": 0.2576,
-          "多模态": 0.7913,
-          "自我批判": 0.2229
-        }
-      },
-      "price": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheHit": 0.015,
-        "blended3To1": 0.2625,
-        "cny": {
-          "input": 1.0058,
-          "output": 4.0231,
-          "cacheHit": 0.1006,
-          "blended3To1": 1.7601
-        }
-      },
-      "costPerTask": 0.49203,
-      "costPerTaskCny": 3.2991,
-      "valueScore": 59.06143934312948
-    },
-    {
-      "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
-      "displayName": "Agnes 2.5 Pro Theta",
-      "aliases": [],
-      "variant": null,
-      "creator": "Sapiens AI",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-11-07",
-      "capability": {
-        "score": 24.08,
-        "benchmarks": {
-          "HLE": 0.3716,
-          "SciCode": 0.5602,
-          "MMMU-Pro": 0.7844,
-          "Terminal-Bench": 0.101,
-          "CritPT": 0.1514
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.5602,
-          "数学推理": 0.3716,
-          "Agent 任务": 0.101,
-          "多模态": 0.7844,
-          "自我批判": 0.1514
-        }
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.3,
-        "cacheHit": 0.01,
-        "blended3To1": 0.15,
-        "cny": {
-          "input": 0.6705,
-          "output": 2.0115,
-          "cacheHit": 0.0671,
-          "blended3To1": 1.0058
-        }
-      },
-      "costPerTask": 0.45148,
-      "costPerTaskCny": 3.0272,
-      "valueScore": 53.33569593337467
+      "costPerTask": 1.18835,
+      "costPerTaskCny": 7.9665,
+      "valueScore": 27.113224218454157
     },
     {
       "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
@@ -3470,7 +2400,7 @@
       "contextWindowTokens": 1024000,
       "releaseDate": "2026-11-20",
       "capability": {
-        "score": 20.13,
+        "score": 19.01,
         "benchmarks": {
           "Terminal-Bench": 0.0556
         },
@@ -3485,15 +2415,15 @@
         "cacheHit": 0.015,
         "blended3To1": 0.2375,
         "cny": {
-          "input": 1.0058,
-          "output": 3.3525,
+          "input": 1.0056,
+          "output": 3.3519,
           "cacheHit": 0.1006,
-          "blended3To1": 1.5925
+          "blended3To1": 1.5922
         }
       },
-      "costPerTask": 0.58654,
-      "costPerTaskCny": 3.9328,
-      "valueScore": 34.319909980563985
+      "costPerTask": 0.7088,
+      "costPerTaskCny": 4.7517,
+      "valueScore": 26.819977426636573
     },
     {
       "slug": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
@@ -3508,18 +2438,11 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-12",
       "capability": {
-        "score": 54.07,
+        "score": 49.93,
         "benchmarks": {
           "Terminal-Bench": 0.5354
         },
-        "domains": {
-          "工程": 60.22,
-          "金融会计": 58.05,
-          "法律": 56.74,
-          "医疗健康": 53.34,
-          "经济": 55.05,
-          "战略运营": 57.74
-        },
+        "domains": {},
         "groups": {
           "Agent 任务": 0.5354
         }
@@ -3530,66 +2453,15 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0576,
-          "output": 50.2882,
-          "cacheHit": 0.5029,
-          "blended3To1": 20.1153
+          "input": 10.0557,
+          "output": 50.2785,
+          "cacheHit": 0.5028,
+          "blended3To1": 20.1114
         }
       },
-      "costPerTask": 3.16016,
-      "costPerTaskCny": 21.1892,
-      "valueScore": 17.109893169966078
-    },
-    {
-      "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
-      "displayName": "Mistral Medium 3.5",
-      "aliases": [],
-      "variant": null,
-      "creator": "Mistral",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 256000,
-      "releaseDate": "2026-04-29",
-      "capability": {
-        "score": 4.65,
-        "benchmarks": {
-          "GPQA Diamond": 0.7485,
-          "HLE": 0.1376,
-          "SciCode": 0.4016,
-          "MMMU-Pro": 0.6486,
-          "Terminal-Bench": 0,
-          "τ²-Bench": 0.9415,
-          "τ-Banking": 0.1505,
-          "IFBench": 0.6878,
-          "CritPT": 0
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4016,
-          "数学推理": 0.4431,
-          "Agent 任务": 0.364,
-          "指令遵循": 0.6878,
-          "多模态": 0.6486,
-          "自我批判": 0
-        }
-      },
-      "price": {
-        "input": 1.5,
-        "output": 7.5,
-        "cacheHit": 0.15,
-        "blended3To1": 3,
-        "cny": {
-          "input": 10.0576,
-          "output": 50.2882,
-          "cacheHit": 1.0058,
-          "blended3To1": 20.1153
-        }
-      },
-      "costPerTask": 1.03908,
-      "costPerTaskCny": 6.9671,
-      "valueScore": 4.475112599607345
+      "costPerTask": 3.60609,
+      "costPerTaskCny": 24.1745,
+      "valueScore": 13.846021591252576
     },
     {
       "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
@@ -3607,18 +2479,18 @@
       "contextWindowTokens": 983616,
       "releaseDate": "2026-12-04",
       "capability": {
-        "score": 24.71,
+        "score": 23.92,
         "benchmarks": {
           "MMMU-Pro": 0.763,
           "Terminal-Bench": 0.2121
         },
         "domains": {
-          "工程": 31.66,
-          "金融会计": 39.51,
-          "法律": 34.92,
-          "医疗健康": 33.77,
-          "经济": 35.2,
-          "战略运营": 43.91
+          "工程": 30.51,
+          "金融会计": 39.63,
+          "法律": 35.84,
+          "医疗健康": 31.78,
+          "经济": 37.57,
+          "战略运营": 41.3
         },
         "groups": {
           "Agent 任务": 0.2121,
@@ -3631,15 +2503,15 @@
         "cacheHit": 0.003,
         "blended3To1": 0.135,
         "cny": {
-          "input": 0.4023,
-          "output": 2.4138,
+          "input": 0.4022,
+          "output": 2.4134,
           "cacheHit": 0.0201,
-          "blended3To1": 0.9052
+          "blended3To1": 0.905
         }
       },
-      "costPerTask": 0.55232,
-      "costPerTaskCny": 3.7034,
-      "valueScore": 44.7385573580533
+      "costPerTask": 0.70825,
+      "costPerTaskCny": 4.748,
+      "valueScore": 33.7733851041299
     },
     {
       "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
@@ -3654,7 +2526,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-15",
       "capability": {
-        "score": 13.62,
+        "score": 12.51,
         "benchmarks": {
           "HLE": 0.3072,
           "SciCode": 0.478,
@@ -3662,12 +2534,12 @@
           "CritPT": 0.1057
         },
         "domains": {
-          "工程": 23.46,
-          "金融会计": 26.7,
-          "法律": 25.29,
-          "医疗健康": 20.95,
-          "经济": 26.11,
-          "战略运营": 21.76
+          "工程": 22.11,
+          "金融会计": 26.92,
+          "法律": 25.68,
+          "医疗健康": 19.85,
+          "经济": 27.25,
+          "战略运营": 21.29
         },
         "groups": {
           "编程": 0.478,
@@ -3682,15 +2554,15 @@
         "cacheHit": 0.04,
         "blended3To1": 0.2375,
         "cny": {
-          "input": 1.0058,
-          "output": 3.3525,
+          "input": 1.0056,
+          "output": 3.3519,
           "cacheHit": 0.2682,
-          "blended3To1": 1.5925
+          "blended3To1": 1.5922
         }
       },
-      "costPerTask": 0.50882,
-      "costPerTaskCny": 3.4117,
-      "valueScore": 26.767815730513732
+      "costPerTask": 0.87298,
+      "costPerTaskCny": 5.8523,
+      "valueScore": 14.33022520561754
     },
     {
       "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
@@ -3705,7 +2577,7 @@
       "contextWindowTokens": 1024000,
       "releaseDate": "2026-11-05",
       "capability": {
-        "score": 30.68,
+        "score": 27.76,
         "benchmarks": {
           "HLE": 0.4411,
           "SciCode": 0.5231,
@@ -3714,12 +2586,12 @@
           "τ-Banking": 0.4041
         },
         "domains": {
-          "工程": 38.91,
-          "金融会计": 44.34,
-          "法律": 41.58,
-          "医疗健康": 40.76,
-          "经济": 43.39,
-          "战略运营": 43.46
+          "工程": 35.66,
+          "金融会计": 45.06,
+          "法律": 41.69,
+          "医疗健康": 38.15,
+          "经济": 44.86,
+          "战略运营": 42.18
         },
         "groups": {
           "编程": 0.5231,
@@ -3734,61 +2606,59 @@
         "cacheHit": 0.03,
         "blended3To1": 0.475,
         "cny": {
-          "input": 2.0115,
-          "output": 6.7051,
-          "cacheHit": 0.2012,
-          "blended3To1": 3.1849
+          "input": 2.0111,
+          "output": 6.7038,
+          "cacheHit": 0.2011,
+          "blended3To1": 3.1843
         }
       },
-      "costPerTask": 1.17843,
-      "costPerTaskCny": 7.9015,
-      "valueScore": 26.034639308232137
+      "costPerTask": 1.37309,
+      "costPerTaskCny": 9.2049,
+      "valueScore": 20.217174402260596
     },
     {
-      "slug": "e94c7595-a320-4c88-8f07-d9fd50fc4595",
-      "displayName": "DeepSeek V4 Pro 0813",
-      "aliases": [
-        "深度求索"
-      ],
-      "variant": "High",
-      "creator": "DeepSeek",
-      "creatorCn": "深度求索",
-      "region": "cn",
+      "slug": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
+      "displayName": "Gemini Helium",
+      "aliases": [],
+      "variant": "Xhigh",
+      "creator": "Google",
+      "creatorCn": "Google",
+      "region": "overseas",
       "isReasoning": true,
-      "isOpenWeights": true,
+      "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-08-13",
+      "releaseDate": "2026-12-18",
       "capability": {
-        "score": 20.8,
+        "score": 54.76,
         "benchmarks": {
-          "HLE": 0.4147,
-          "SciCode": 0.5174,
-          "Terminal-Bench": 0.0606,
-          "CritPT": 0.1857
+          "Terminal-Bench": 0.6162
         },
-        "domains": {},
+        "domains": {
+          "工程": 59.31,
+          "金融会计": 64.16,
+          "法律": 62.91,
+          "经济": 61.75,
+          "战略运营": 66.35
+        },
         "groups": {
-          "编程": 0.5174,
-          "数学推理": 0.4147,
-          "Agent 任务": 0.0606,
-          "自我批判": 0.1857
+          "Agent 任务": 0.6162
         }
       },
       "price": {
-        "input": 1.32,
-        "output": 3.96,
-        "cacheHit": 0.044,
-        "blended3To1": 1.98,
+        "input": 1.5,
+        "output": 7.5,
+        "cacheHit": 0.075,
+        "blended3To1": 3,
         "cny": {
-          "input": 8.8507,
-          "output": 26.5522,
-          "cacheHit": 0.295,
-          "blended3To1": 13.2761
+          "input": 10.0557,
+          "output": 50.2785,
+          "cacheHit": 0.5028,
+          "blended3To1": 20.1114
         }
       },
-      "costPerTask": 0.84853,
-      "costPerTaskCny": 5.6895,
-      "valueScore": 24.512981273496518
+      "costPerTask": 3.79974,
+      "costPerTaskCny": 25.4727,
+      "valueScore": 14.411512366635613
     },
     {
       "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
@@ -3803,7 +2673,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-10-29",
       "capability": {
-        "score": 26.12,
+        "score": 24.4,
         "benchmarks": {
           "Terminal-Bench": 0.2475,
           "CritPT": 0.1
@@ -3820,65 +2690,15 @@
         "cacheHit": 0.07,
         "blended3To1": 1.05,
         "cny": {
-          "input": 4.6936,
-          "output": 14.0807,
-          "cacheHit": 0.4694,
-          "blended3To1": 7.0404
+          "input": 4.6927,
+          "output": 14.078,
+          "cacheHit": 0.4693,
+          "blended3To1": 7.039
         }
       },
-      "costPerTask": 2.06173,
-      "costPerTaskCny": 13.8241,
-      "valueScore": 12.668972173853998
-    },
-    {
-      "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
-      "displayName": "gpt-oss-120b",
-      "aliases": [],
-      "variant": "High",
-      "creator": "OpenAI",
-      "creatorCn": "OpenAI",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": true,
-      "contextWindowTokens": 131072,
-      "releaseDate": "2025-08-05",
-      "capability": {
-        "score": 3.82,
-        "benchmarks": {
-          "GPQA Diamond": 0.7818,
-          "HLE": 0.196,
-          "LiveCodeBench": 0.8783,
-          "SciCode": 0.3403,
-          "Terminal-Bench": 0,
-          "τ²-Bench": 0.6579,
-          "τ-Banking": 0.1278,
-          "IFBench": 0.6898,
-          "CritPT": 0.0114
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.6093,
-          "数学推理": 0.4889,
-          "Agent 任务": 0.2619,
-          "指令遵循": 0.6898,
-          "自我批判": 0.0114
-        }
-      },
-      "price": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheHit": 0.15,
-        "blended3To1": 0.2625,
-        "cny": {
-          "input": 1.0058,
-          "output": 4.0231,
-          "cacheHit": 1.0058,
-          "blended3To1": 1.7601
-        }
-      },
-      "costPerTask": 0.34534,
-      "costPerTaskCny": 2.3155,
-      "valueScore": 11.061562518098107
+      "costPerTask": 2.77158,
+      "costPerTaskCny": 18.5801,
+      "valueScore": 8.803642687564492
     },
     {
       "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
@@ -3893,7 +2713,7 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-11-12",
       "capability": {
-        "score": 41.13,
+        "score": 35.98,
         "benchmarks": {
           "Terminal-Bench": 0.2929
         },
@@ -3908,15 +2728,15 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0576,
-          "output": 50.2882,
-          "cacheHit": 0.5029,
-          "blended3To1": 20.1153
+          "input": 10.0557,
+          "output": 50.2785,
+          "cacheHit": 0.5028,
+          "blended3To1": 20.1114
         }
       },
-      "costPerTask": 0.79799,
-      "costPerTaskCny": 5.3506,
-      "valueScore": 51.54199927317386
+      "costPerTask": 0.90252,
+      "costPerTaskCny": 6.0503,
+      "valueScore": 39.866152550635995
     },
     {
       "slug": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
@@ -3933,16 +2753,16 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-03",
       "capability": {
-        "score": 40.16,
+        "score": 36.88,
         "benchmarks": {
           "Terminal-Bench": 0.4949
         },
         "domains": {
-          "工程": 43.43,
-          "金融会计": 43.36,
-          "法律": 37.76,
-          "经济": 40.62,
-          "战略运营": 49.42
+          "工程": 39.54,
+          "金融会计": 43.91,
+          "法律": 38.39,
+          "经济": 41.7,
+          "战略运营": 51.36
         },
         "groups": {
           "Agent 任务": 0.4949
@@ -3954,63 +2774,15 @@
         "cacheHit": 0.05,
         "blended3To1": 1.375,
         "cny": {
-          "input": 5.3641,
-          "output": 20.7858,
-          "cacheHit": 0.3353,
-          "blended3To1": 9.2195
+          "input": 5.363,
+          "output": 20.7818,
+          "cacheHit": 0.3352,
+          "blended3To1": 9.2177
         }
       },
-      "costPerTask": 1.32151,
-      "costPerTaskCny": 8.8609,
-      "valueScore": 30.389478702393472
-    },
-    {
-      "slug": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
-      "displayName": "GLM-5.4",
-      "aliases": [
-        "智谱"
-      ],
-      "variant": "High",
-      "creator": "Z.ai",
-      "creatorCn": null,
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-12-02",
-      "capability": {
-        "score": 35.86,
-        "benchmarks": {
-          "MMMU-Pro": 0.7572,
-          "Terminal-Bench": 0.3737
-        },
-        "domains": {
-          "工程": 40.37,
-          "金融会计": 43.27,
-          "法律": 37.8,
-          "经济": 40.64,
-          "战略运营": 49.83
-        },
-        "groups": {
-          "Agent 任务": 0.3737,
-          "多模态": 0.7572
-        }
-      },
-      "price": {
-        "input": 1.4,
-        "output": 4.4,
-        "cacheHit": 0.26,
-        "blended3To1": 2.15,
-        "cny": {
-          "input": 9.3871,
-          "output": 29.5024,
-          "cacheHit": 1.7433,
-          "blended3To1": 14.416
-        }
-      },
-      "costPerTask": 3.30183,
-      "costPerTaskCny": 22.1391,
-      "valueScore": 10.860643945933013
+      "costPerTask": 1.49285,
+      "costPerTaskCny": 10.0078,
+      "valueScore": 24.704424423083367
     },
     {
       "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
@@ -4027,18 +2799,18 @@
       "contextWindowTokens": 1000000,
       "releaseDate": "2026-12-02",
       "capability": {
-        "score": 41.68,
+        "score": 37.17,
         "benchmarks": {
           "MMMU-Pro": 0.7942,
           "Terminal-Bench": 0.4646
         },
         "domains": {
-          "工程": 48.47,
-          "金融会计": 50.62,
-          "法律": 43.47,
-          "医疗健康": 44.09,
-          "经济": 47.18,
-          "战略运营": 52.27
+          "工程": 43.5,
+          "金融会计": 49.62,
+          "法律": 45.02,
+          "医疗健康": 42.37,
+          "经济": 50.36,
+          "战略运营": 50.21
         },
         "groups": {
           "Agent 任务": 0.4646,
@@ -4051,15 +2823,15 @@
         "cacheHit": 0.26,
         "blended3To1": 2.15,
         "cny": {
-          "input": 9.3871,
-          "output": 29.5024,
-          "cacheHit": 1.7433,
-          "blended3To1": 14.416
+          "input": 9.3853,
+          "output": 29.4967,
+          "cacheHit": 1.743,
+          "blended3To1": 14.4132
         }
       },
-      "costPerTask": 5.08249,
-      "costPerTaskCny": 34.0786,
-      "valueScore": 8.200704772660645
+      "costPerTask": 6.62437,
+      "costPerTaskCny": 44.4085,
+      "valueScore": 5.6110996215489175
     },
     {
       "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
@@ -4077,17 +2849,17 @@
       "contextWindowTokens": 983616,
       "releaseDate": "2026-11-16",
       "capability": {
-        "score": 42.79,
+        "score": 39.24,
         "benchmarks": {
           "Terminal-Bench": 0.4848
         },
         "domains": {
-          "工程": 49.98,
-          "金融会计": 54.11,
-          "法律": 49.57,
-          "医疗健康": 48.23,
-          "经济": 51.32,
-          "战略运营": 56.85
+          "工程": 45.93,
+          "金融会计": 54.69,
+          "法律": 50.16,
+          "医疗健康": 47.35,
+          "经济": 52.64,
+          "战略运营": 57.52
         },
         "groups": {
           "Agent 任务": 0.4848
@@ -4099,15 +2871,15 @@
         "cacheHit": 0.075,
         "blended3To1": 2.25,
         "cny": {
-          "input": 10.0576,
-          "output": 30.173,
-          "cacheHit": 0.5029,
-          "blended3To1": 15.0865
+          "input": 10.0557,
+          "output": 30.1671,
+          "cacheHit": 0.5028,
+          "blended3To1": 15.0836
         }
       },
-      "costPerTask": 3.26813,
-      "costPerTaskCny": 21.9131,
-      "valueScore": 13.093114410993442
+      "costPerTask": 3.71535,
+      "costPerTaskCny": 24.907,
+      "valueScore": 10.561589083128105
     },
     {
       "slug": "ff2f3f3d-783f-4e27-8a39-47237501a313",
@@ -4122,7 +2894,7 @@
       "contextWindowTokens": 1048576,
       "releaseDate": "2026-10-12",
       "capability": {
-        "score": 43.73,
+        "score": 39.88,
         "benchmarks": {
           "HLE": 0.5009,
           "SciCode": 0.603,
@@ -4130,12 +2902,12 @@
           "CritPT": 0.2829
         },
         "domains": {
-          "工程": 49.67,
-          "金融会计": 51.13,
-          "法律": 46.87,
-          "医疗健康": 48.7,
-          "经济": 49.52,
-          "战略运营": 54.48
+          "工程": 45.65,
+          "金融会计": 51.46,
+          "法律": 47.46,
+          "医疗健康": 45.81,
+          "经济": 51.86,
+          "战略运营": 50.26
         },
         "groups": {
           "编程": 0.603,
@@ -4150,15 +2922,15 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8204,
-          "output": 134.102,
-          "cacheHit": 1.341,
-          "blended3To1": 53.6408
+          "input": 26.8152,
+          "output": 134.076,
+          "cacheHit": 1.3408,
+          "blended3To1": 53.6304
         }
       },
-      "costPerTask": 6.95204,
-      "costPerTaskCny": 46.6141,
-      "valueScore": 6.290239987111696
+      "costPerTask": 7.82608,
+      "costPerTaskCny": 52.4645,
+      "valueScore": 5.095782307362051
     }
   ],
   "boards": {
@@ -4166,1493 +2938,1043 @@
       {
         "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
         "rank": 1,
-        "value": 64.77
+        "value": 61.62
       },
       {
         "slug": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
         "rank": 2,
-        "value": 64.03
+        "value": 61.46
       },
       {
         "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
         "rank": 3,
-        "value": 61.55
-      },
-      {
-        "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
-        "rank": 4,
-        "value": 60.13
+        "value": 59.1
       },
       {
         "slug": "2f3c4dc9-a450-4303-8697-0237257cf08f",
+        "rank": 4,
+        "value": 55.13
+      },
+      {
+        "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
         "rank": 5,
-        "value": 59.12
+        "value": 55.12
+      },
+      {
+        "slug": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
+        "rank": 6,
+        "value": 54.76
       },
       {
         "slug": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
-        "rank": 6,
-        "value": 57.26
+        "rank": 7,
+        "value": 53.81
       },
       {
         "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
-        "rank": 7,
-        "value": 54.73
+        "rank": 8,
+        "value": 51.96
       },
       {
         "slug": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
-        "rank": 8,
-        "value": 54.07
+        "rank": 9,
+        "value": 49.93
       },
       {
         "slug": "b0c462cf-f2d0-4126-9434-28db9502219f",
-        "rank": 9,
-        "value": 51.39
-      },
-      {
-        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
         "rank": 10,
-        "value": 50.51
-      },
-      {
-        "slug": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
-        "rank": 11,
-        "value": 46.7
+        "value": 46.99
       },
       {
         "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+        "rank": 11,
+        "value": 43.06
+      },
+      {
+        "slug": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
         "rank": 12,
-        "value": 46.55
+        "value": 42.71
       },
       {
         "slug": "ff2f3f3d-783f-4e27-8a39-47237501a313",
         "rank": 13,
-        "value": 43.73
+        "value": 39.88
       },
       {
         "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
         "rank": 14,
-        "value": 42.79
-      },
-      {
-        "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
-        "rank": 15,
-        "value": 41.68
-      },
-      {
-        "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
-        "rank": 16,
-        "value": 40.76
+        "value": 39.24
       },
       {
         "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
-        "rank": 17,
-        "value": 40.64
+        "rank": 15,
+        "value": 37.67
       },
       {
-        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
-        "rank": 18,
-        "value": 40.4
+        "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+        "rank": 16,
+        "value": 37.17
+      },
+      {
+        "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+        "rank": 17,
+        "value": 37.09
       },
       {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
+        "rank": 18,
+        "value": 36.67
+      },
+      {
+        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
         "rank": 19,
-        "value": 40.38
+        "value": 36.45
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
         "rank": 20,
-        "value": 38.02
+        "value": 34.83
       },
       {
         "slug": "7d064a11-6e78-4030-b535-cdf940615041",
         "rank": 21,
-        "value": 36.54
-      },
-      {
-        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
-        "rank": 22,
-        "value": 35.64
+        "value": 34.05
       },
       {
         "slug": "59627802-1546-422c-9a65-65b61c022d36",
+        "rank": 22,
+        "value": 34.01
+      },
+      {
+        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
         "rank": 23,
-        "value": 35.37
+        "value": 33.28
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
         "rank": 24,
-        "value": 34.57
+        "value": 32.22
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
         "rank": 25,
-        "value": 32.66
+        "value": 29.47
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
         "rank": 26,
-        "value": 31.29
+        "value": 28.91
       },
       {
         "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
         "rank": 27,
-        "value": 30.68
+        "value": 27.76
       },
       {
         "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
         "rank": 28,
-        "value": 29.94
+        "value": 27.43
       },
       {
-        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
+        "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
         "rank": 29,
-        "value": 29.06
+        "value": 25.9
       },
       {
-        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
+        "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
         "rank": 30,
-        "value": 28.47
+        "value": 24.4
       },
       {
         "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
         "rank": 31,
-        "value": 27.86
-      },
-      {
-        "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 32,
-        "value": 27.74
-      },
-      {
-        "slug": "127de816-57d3-4037-8484-480a613cd413",
-        "rank": 33,
-        "value": 26.83
-      },
-      {
-        "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
-        "rank": 34,
-        "value": 26.12
-      },
-      {
-        "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
-        "rank": 35,
-        "value": 24.88
+        "value": 24.39
       },
       {
         "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
-        "rank": 36,
-        "value": 24.71
+        "rank": 32,
+        "value": 23.92
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
-        "rank": 37,
-        "value": 24.45
+        "rank": 33,
+        "value": 22.71
       },
       {
         "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
-        "rank": 38,
-        "value": 24.3
-      },
-      {
-        "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
-        "rank": 39,
-        "value": 24.08
-      },
-      {
-        "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
-        "rank": 40,
-        "value": 23.08
-      },
-      {
-        "slug": "83173329-c09a-41f1-a028-a282a5f908d7",
-        "rank": 41,
-        "value": 23.06
+        "rank": 34,
+        "value": 22.25
       },
       {
         "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
-        "rank": 42,
-        "value": 20.13
-      },
-      {
-        "slug": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
-        "rank": 43,
-        "value": 17.79
+        "rank": 35,
+        "value": 19.01
       },
       {
         "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
-        "rank": 44,
-        "value": 17.66
-      },
-      {
-        "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
-        "rank": 45,
-        "value": 14.16
-      },
-      {
-        "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
-        "rank": 46,
-        "value": 13.72
+        "rank": 36,
+        "value": 15.4
       },
       {
         "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-        "rank": 47,
-        "value": 13.62
-      },
-      {
-        "slug": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
-        "rank": 48,
-        "value": 12.53
-      },
-      {
-        "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
-        "rank": 49,
-        "value": 11.76
-      },
-      {
-        "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
-        "rank": 50,
-        "value": 11.66
-      },
-      {
-        "slug": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
-        "rank": 51,
-        "value": 10.85
-      },
-      {
-        "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
-        "rank": 52,
-        "value": 6.31
+        "rank": 37,
+        "value": 12.51
       },
       {
         "slug": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
-        "rank": 53,
-        "value": 6.24
-      },
-      {
-        "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
-        "rank": 54,
-        "value": 5.99
-      },
-      {
-        "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
-        "rank": 55,
-        "value": 5.53
-      },
-      {
-        "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
-        "rank": 56,
-        "value": 4.65
-      },
-      {
-        "slug": "cd26a386-4873-46ff-b853-d239050025a2",
-        "rank": 57,
-        "value": 4.38
-      },
-      {
-        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
-        "rank": 58,
-        "value": 4.3
-      },
-      {
-        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
-        "rank": 59,
-        "value": 3.97
-      },
-      {
-        "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
-        "rank": 60,
-        "value": 3.82
+        "rank": 38,
+        "value": 5.91
       },
       {
         "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
-        "rank": 61,
-        "value": 3.37
-      },
-      {
-        "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
-        "rank": 62,
-        "value": 1.71
+        "rank": 39,
+        "value": 3.27
       }
     ],
     "all_value": [
       {
         "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
         "rank": 1,
-        "value": 528
+        "value": 421
       },
       {
         "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
         "rank": 2,
-        "value": 226
+        "value": 165
       },
       {
         "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
         "rank": 3,
-        "value": 221
+        "value": 163
       },
       {
         "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
         "rank": 4,
-        "value": 112
+        "value": 94.7487
       },
       {
         "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
         "rank": 5,
-        "value": 74.4703
+        "value": 59.1908
+      },
+      {
+        "slug": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
+        "rank": 6,
+        "value": 43.9149
       },
       {
         "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
-        "rank": 6,
-        "value": 51.542
-      },
-      {
-        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
         "rank": 7,
-        "value": 49.983
-      },
-      {
-        "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 8,
-        "value": 48.6389
+        "value": 39.8662
       },
       {
         "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
-        "rank": 9,
-        "value": 47.3947
+        "rank": 8,
+        "value": 38.6466
       },
       {
-        "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
+        "rank": 9,
+        "value": 38.1724
+      },
+      {
+        "slug": "44cb7922-27b5-4333-b054-108e6178a519",
         "rank": 10,
-        "value": 42.8199
+        "value": 37.0053
       },
       {
         "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
         "rank": 11,
-        "value": 35.6217
+        "value": 27.2863
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
         "rank": 12,
-        "value": 33.527
-      },
-      {
-        "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
-        "rank": 13,
-        "value": 31.6651
+        "value": 27.1132
       },
       {
         "slug": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
-        "rank": 14,
-        "value": 30.3895
+        "rank": 13,
+        "value": 24.7044
       },
       {
-        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
-        "rank": 15,
-        "value": 27.3366
+        "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
+        "rank": 14,
+        "value": 23.4861
       },
       {
         "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
+        "rank": 15,
+        "value": 19.0291
+      },
+      {
+        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
         "rank": 16,
-        "value": 25.3525
+        "value": 18.8911
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
         "rank": 17,
-        "value": 22.7046
+        "value": 16.4122
       },
       {
         "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
         "rank": 18,
-        "value": 17.3994
+        "value": 13.5399
       },
       {
         "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
         "rank": 19,
-        "value": 13.0931
+        "value": 10.5616
       },
       {
         "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
         "rank": 20,
-        "value": 12.6453
+        "value": 9.3738
       },
       {
-        "slug": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
+        "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
         "rank": 21,
-        "value": 10.8606
+        "value": 7.0938
       },
       {
         "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
         "rank": 22,
-        "value": 8.8871
+        "value": 6.9371
       },
       {
-        "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+        "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
         "rank": 23,
-        "value": 8.8615
-      },
-      {
-        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
-        "rank": 24,
-        "value": 7.1527
+        "value": 5.6111
       },
       {
         "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
-        "rank": 25,
-        "value": 3.7461
+        "rank": 24,
+        "value": 2.9447
       }
     ],
     "all_value_all": [
       {
         "slug": "bf9708d8-933d-44f6-affa-b696a7a650c9",
         "rank": 1,
-        "value": 1736
+        "value": 1847
       },
       {
         "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
         "rank": 2,
-        "value": 528
+        "value": 421
       },
       {
         "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
         "rank": 3,
-        "value": 432
+        "value": 330
       },
       {
         "slug": "c955b262-a17f-4f1a-b097-6860b866295b",
         "rank": 4,
-        "value": 412
+        "value": 320
       },
       {
         "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
         "rank": 5,
-        "value": 221
+        "value": 163
       },
       {
-        "slug": "127de816-57d3-4037-8484-480a613cd413",
+        "slug": "a862575e-913e-4fa0-b3db-910544ed70bc",
         "rank": 6,
-        "value": 209
+        "value": 139
       },
       {
-        "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
+        "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
         "rank": 7,
-        "value": 176
+        "value": 94.7487
       },
       {
         "slug": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
         "rank": 8,
-        "value": 149
+        "value": 93.1027
       },
       {
         "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
         "rank": 9,
-        "value": 116
-      },
-      {
-        "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
-        "rank": 10,
-        "value": 112
-      },
-      {
-        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
-        "rank": 11,
-        "value": 108
+        "value": 84.9436
       },
       {
         "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
-        "rank": 12,
-        "value": 74.4703
+        "rank": 10,
+        "value": 59.1908
       },
       {
         "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
+        "rank": 11,
+        "value": 53.6663
+      },
+      {
+        "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+        "rank": 12,
+        "value": 38.6466
+      },
+      {
+        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
         "rank": 13,
-        "value": 73.196
+        "value": 38.1724
       },
       {
         "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
         "rank": 14,
-        "value": 62.0935
-      },
-      {
-        "slug": "4151e667-9456-4c94-907f-2526f9dc88af",
-        "rank": 15,
-        "value": 59.0793
-      },
-      {
-        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
-        "rank": 16,
-        "value": 59.0614
-      },
-      {
-        "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
-        "rank": 17,
-        "value": 53.3357
-      },
-      {
-        "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
-        "rank": 18,
-        "value": 50.0645
-      },
-      {
-        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 19,
-        "value": 49.983
-      },
-      {
-        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-        "rank": 20,
-        "value": 49.8119
+        "value": 37.9189
       },
       {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 21,
-        "value": 48.6389
+        "rank": 15,
+        "value": 37.0053
+      },
+      {
+        "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
+        "rank": 16,
+        "value": 36.7435
+      },
+      {
+        "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+        "rank": 17,
+        "value": 33.7734
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 22,
-        "value": 47.5562
-      },
-      {
-        "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
-        "rank": 23,
-        "value": 47.3947
+        "rank": 18,
+        "value": 32.0521
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-        "rank": 24,
-        "value": 42.8199
-      },
-      {
-        "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
-        "rank": 25,
-        "value": 42.2328
+        "rank": 19,
+        "value": 28.1224
       },
       {
         "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-        "rank": 26,
-        "value": 35.6217
-      },
-      {
-        "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
-        "rank": 27,
-        "value": 34.5863
-      },
-      {
-        "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
-        "rank": 28,
-        "value": 34.3199
+        "rank": 20,
+        "value": 27.2863
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-        "rank": 29,
-        "value": 33.527
+        "rank": 21,
+        "value": 27.1132
+      },
+      {
+        "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
+        "rank": 22,
+        "value": 26.82
       },
       {
         "slug": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
-        "rank": 30,
-        "value": 30.3895
+        "rank": 23,
+        "value": 24.7044
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
-        "rank": 31,
-        "value": 27.3703
-      },
-      {
-        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
-        "rank": 32,
-        "value": 27.3366
-      },
-      {
-        "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-        "rank": 33,
-        "value": 26.7678
-      },
-      {
-        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
-        "rank": 34,
-        "value": 26.2601
+        "rank": 24,
+        "value": 22.3516
       },
       {
         "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
-        "rank": 35,
-        "value": 26.0346
-      },
-      {
-        "slug": "e94c7595-a320-4c88-8f07-d9fd50fc4595",
-        "rank": 36,
-        "value": 24.513
+        "rank": 25,
+        "value": 20.2172
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
-        "rank": 37,
-        "value": 24.0583
+        "rank": 26,
+        "value": 19.5727
       },
       {
-        "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
-        "rank": 38,
-        "value": 23.2627
+        "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+        "rank": 27,
+        "value": 18.8911
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 39,
-        "value": 22.7046
+        "rank": 28,
+        "value": 16.4122
       },
       {
-        "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
-        "rank": 40,
-        "value": 17.9525
-      },
-      {
-        "slug": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
-        "rank": 41,
-        "value": 17.878
+        "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
+        "rank": 29,
+        "value": 14.3302
       },
       {
         "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
-        "rank": 42,
-        "value": 17.3994
-      },
-      {
-        "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
-        "rank": 43,
-        "value": 16.8278
-      },
-      {
-        "slug": "27b24366-fd1a-44b7-8011-e24d7501318d",
-        "rank": 44,
-        "value": 16.3445
-      },
-      {
-        "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
-        "rank": 45,
-        "value": 14.0909
-      },
-      {
-        "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
-        "rank": 46,
-        "value": 13.8204
+        "rank": 30,
+        "value": 13.5399
       },
       {
         "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
-        "rank": 47,
-        "value": 13.0931
+        "rank": 31,
+        "value": 10.5616
       },
       {
         "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-        "rank": 48,
-        "value": 12.6453
+        "rank": 32,
+        "value": 9.3738
+      },
+      {
+        "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
+        "rank": 33,
+        "value": 8.8036
       },
       {
         "slug": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
-        "rank": 49,
-        "value": 11.4299
-      },
-      {
-        "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
-        "rank": 50,
-        "value": 11.0616
-      },
-      {
-        "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
-        "rank": 51,
-        "value": 10.609
-      },
-      {
-        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
-        "rank": 52,
-        "value": 8.8871
+        "rank": 34,
+        "value": 7.6606
       },
       {
         "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
-        "rank": 53,
-        "value": 8.8615
+        "rank": 35,
+        "value": 7.0938
+      },
+      {
+        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
+        "rank": 36,
+        "value": 6.9371
       },
       {
         "slug": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
-        "rank": 54,
-        "value": 8.3711
-      },
-      {
-        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
-        "rank": 55,
-        "value": 7.1527
-      },
-      {
-        "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
-        "rank": 56,
-        "value": 4.6957
-      },
-      {
-        "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
-        "rank": 57,
-        "value": 4.4751
+        "rank": 37,
+        "value": 6.5035
       }
     ],
     "domestic_capability": [
       {
-        "slug": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
+        "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
         "rank": 1,
-        "value": 46.7
+        "value": 43.06
       },
       {
-        "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
+        "slug": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
         "rank": 2,
-        "value": 46.55
+        "value": 42.71
       },
       {
         "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
         "rank": 3,
-        "value": 42.79
+        "value": 39.24
       },
       {
         "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
         "rank": 4,
-        "value": 40.64
+        "value": 37.67
       },
       {
         "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
         "rank": 5,
-        "value": 40.4
+        "value": 36.45
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
         "rank": 6,
-        "value": 34.57
+        "value": 32.22
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
         "rank": 7,
-        "value": 32.66
+        "value": 29.47
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
         "rank": 8,
-        "value": 31.29
+        "value": 28.91
       },
       {
         "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
         "rank": 9,
-        "value": 29.94
-      },
-      {
-        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
-        "rank": 10,
-        "value": 29.06
-      },
-      {
-        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-        "rank": 11,
-        "value": 28.47
-      },
-      {
-        "slug": "127de816-57d3-4037-8484-480a613cd413",
-        "rank": 12,
-        "value": 26.83
+        "value": 27.43
       },
       {
         "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
-        "rank": 13,
-        "value": 24.71
+        "rank": 10,
+        "value": 23.92
       },
       {
         "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
-        "rank": 14,
-        "value": 24.3
-      },
-      {
-        "slug": "83173329-c09a-41f1-a028-a282a5f908d7",
-        "rank": 15,
-        "value": 23.06
+        "rank": 11,
+        "value": 22.25
       }
     ],
     "domestic_value": [
       {
         "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
         "rank": 1,
-        "value": 432
-      },
-      {
-        "slug": "127de816-57d3-4037-8484-480a613cd413",
-        "rank": 2,
-        "value": 209
+        "value": 330
       },
       {
         "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
-        "rank": 3,
-        "value": 116
-      },
-      {
-        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
-        "rank": 4,
-        "value": 59.0614
-      },
-      {
-        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-        "rank": 5,
-        "value": 49.8119
+        "rank": 2,
+        "value": 84.9436
       },
       {
         "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
-        "rank": 6,
-        "value": 47.3947
+        "rank": 3,
+        "value": 38.6466
       },
       {
         "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
-        "rank": 7,
-        "value": 44.7386
+        "rank": 4,
+        "value": 33.7734
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-        "rank": 8,
-        "value": 42.8199
+        "rank": 5,
+        "value": 28.1224
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-        "rank": 9,
-        "value": 33.527
+        "rank": 6,
+        "value": 27.1132
       },
       {
         "slug": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
-        "rank": 10,
-        "value": 30.3895
+        "rank": 7,
+        "value": 24.7044
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
-        "rank": 11,
-        "value": 27.3703
+        "rank": 8,
+        "value": 22.3516
       },
       {
         "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
-        "rank": 12,
-        "value": 27.3366
+        "rank": 9,
+        "value": 18.8911
       },
       {
         "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
-        "rank": 13,
-        "value": 13.0931
+        "rank": 10,
+        "value": 10.5616
       },
       {
         "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-        "rank": 14,
-        "value": 12.6453
+        "rank": 11,
+        "value": 9.3738
       }
     ],
     "domestic_value_all": [
       {
         "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
         "rank": 1,
-        "value": 432
-      },
-      {
-        "slug": "127de816-57d3-4037-8484-480a613cd413",
-        "rank": 2,
-        "value": 209
+        "value": 330
       },
       {
         "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
-        "rank": 3,
-        "value": 116
-      },
-      {
-        "slug": "4151e667-9456-4c94-907f-2526f9dc88af",
-        "rank": 4,
-        "value": 59.0793
-      },
-      {
-        "slug": "d49c8680-e29b-400e-9511-824f7ddebe07",
-        "rank": 5,
-        "value": 59.0614
-      },
-      {
-        "slug": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-        "rank": 6,
-        "value": 49.8119
+        "rank": 2,
+        "value": 84.9436
       },
       {
         "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
-        "rank": 7,
-        "value": 47.3947
+        "rank": 3,
+        "value": 38.6466
+      },
+      {
+        "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+        "rank": 4,
+        "value": 33.7734
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-        "rank": 8,
-        "value": 42.8199
+        "rank": 5,
+        "value": 28.1224
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-        "rank": 9,
-        "value": 33.527
+        "rank": 6,
+        "value": 27.1132
       },
       {
         "slug": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
-        "rank": 10,
-        "value": 30.3895
+        "rank": 7,
+        "value": 24.7044
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
-        "rank": 11,
-        "value": 27.3703
+        "rank": 8,
+        "value": 22.3516
       },
       {
         "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
-        "rank": 12,
-        "value": 27.3366
-      },
-      {
-        "slug": "e94c7595-a320-4c88-8f07-d9fd50fc4595",
-        "rank": 13,
-        "value": 24.513
+        "rank": 9,
+        "value": 18.8911
       },
       {
         "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
-        "rank": 14,
-        "value": 13.0931
+        "rank": 10,
+        "value": 10.5616
       },
       {
         "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-        "rank": 15,
-        "value": 12.6453
+        "rank": 11,
+        "value": 9.3738
       }
     ],
     "overseas_capability": [
       {
         "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
         "rank": 1,
-        "value": 64.77
+        "value": 61.62
       },
       {
         "slug": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
         "rank": 2,
-        "value": 64.03
+        "value": 61.46
       },
       {
         "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
         "rank": 3,
-        "value": 61.55
-      },
-      {
-        "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
-        "rank": 4,
-        "value": 60.13
+        "value": 59.1
       },
       {
         "slug": "2f3c4dc9-a450-4303-8697-0237257cf08f",
+        "rank": 4,
+        "value": 55.13
+      },
+      {
+        "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
         "rank": 5,
-        "value": 59.12
+        "value": 55.12
+      },
+      {
+        "slug": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
+        "rank": 6,
+        "value": 54.76
       },
       {
         "slug": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
-        "rank": 6,
-        "value": 57.26
+        "rank": 7,
+        "value": 53.81
       },
       {
         "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
-        "rank": 7,
-        "value": 54.73
+        "rank": 8,
+        "value": 51.96
       },
       {
         "slug": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
-        "rank": 8,
-        "value": 54.07
+        "rank": 9,
+        "value": 49.93
       },
       {
         "slug": "b0c462cf-f2d0-4126-9434-28db9502219f",
-        "rank": 9,
-        "value": 51.39
-      },
-      {
-        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
         "rank": 10,
-        "value": 50.51
+        "value": 46.99
       },
       {
         "slug": "ff2f3f3d-783f-4e27-8a39-47237501a313",
         "rank": 11,
-        "value": 43.73
+        "value": 39.88
       },
       {
         "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
         "rank": 12,
-        "value": 41.68
+        "value": 37.17
       },
       {
         "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
         "rank": 13,
-        "value": 40.76
+        "value": 37.09
       },
       {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
         "rank": 14,
-        "value": 40.38
+        "value": 36.67
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
         "rank": 15,
-        "value": 38.02
+        "value": 34.83
       },
       {
         "slug": "7d064a11-6e78-4030-b535-cdf940615041",
         "rank": 16,
-        "value": 36.54
-      },
-      {
-        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
-        "rank": 17,
-        "value": 35.64
+        "value": 34.05
       },
       {
         "slug": "59627802-1546-422c-9a65-65b61c022d36",
+        "rank": 17,
+        "value": 34.01
+      },
+      {
+        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
         "rank": 18,
-        "value": 35.37
+        "value": 33.28
       },
       {
         "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
         "rank": 19,
-        "value": 30.68
-      },
-      {
-        "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
-        "rank": 20,
-        "value": 27.86
+        "value": 27.76
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 21,
-        "value": 27.74
+        "rank": 20,
+        "value": 25.9
       },
       {
         "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
-        "rank": 22,
-        "value": 26.12
+        "rank": 21,
+        "value": 24.4
       },
       {
-        "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
-        "rank": 23,
-        "value": 24.88
+        "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
+        "rank": 22,
+        "value": 24.39
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
-        "rank": 24,
-        "value": 24.45
-      },
-      {
-        "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
-        "rank": 25,
-        "value": 24.08
-      },
-      {
-        "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
-        "rank": 26,
-        "value": 23.08
+        "rank": 23,
+        "value": 22.71
       },
       {
         "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
-        "rank": 27,
-        "value": 20.13
-      },
-      {
-        "slug": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
-        "rank": 28,
-        "value": 17.79
+        "rank": 24,
+        "value": 19.01
       },
       {
         "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
-        "rank": 29,
-        "value": 17.66
-      },
-      {
-        "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
-        "rank": 30,
-        "value": 14.16
-      },
-      {
-        "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
-        "rank": 31,
-        "value": 13.72
+        "rank": 25,
+        "value": 15.4
       },
       {
         "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-        "rank": 32,
-        "value": 13.62
-      },
-      {
-        "slug": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
-        "rank": 33,
-        "value": 12.53
-      },
-      {
-        "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
-        "rank": 34,
-        "value": 11.76
-      },
-      {
-        "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
-        "rank": 35,
-        "value": 11.66
-      },
-      {
-        "slug": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
-        "rank": 36,
-        "value": 10.85
-      },
-      {
-        "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
-        "rank": 37,
-        "value": 6.31
+        "rank": 26,
+        "value": 12.51
       },
       {
         "slug": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
-        "rank": 38,
-        "value": 6.24
-      },
-      {
-        "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
-        "rank": 39,
-        "value": 5.99
-      },
-      {
-        "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
-        "rank": 40,
-        "value": 5.53
-      },
-      {
-        "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
-        "rank": 41,
-        "value": 4.65
-      },
-      {
-        "slug": "cd26a386-4873-46ff-b853-d239050025a2",
-        "rank": 42,
-        "value": 4.38
-      },
-      {
-        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
-        "rank": 43,
-        "value": 4.3
-      },
-      {
-        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
-        "rank": 44,
-        "value": 3.97
-      },
-      {
-        "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
-        "rank": 45,
-        "value": 3.82
+        "rank": 27,
+        "value": 5.91
       },
       {
         "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
-        "rank": 46,
-        "value": 3.37
-      },
-      {
-        "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
-        "rank": 47,
-        "value": 1.71
+        "rank": 28,
+        "value": 3.27
       }
     ],
     "overseas_value": [
       {
         "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
         "rank": 1,
-        "value": 528
+        "value": 421
       },
       {
         "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
         "rank": 2,
-        "value": 226
+        "value": 165
       },
       {
         "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
         "rank": 3,
-        "value": 221
+        "value": 163
       },
       {
         "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
         "rank": 4,
-        "value": 112
+        "value": 94.7487
       },
       {
         "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
         "rank": 5,
-        "value": 74.4703
+        "value": 59.1908
+      },
+      {
+        "slug": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
+        "rank": 6,
+        "value": 43.9149
       },
       {
         "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
-        "rank": 6,
-        "value": 51.542
+        "rank": 7,
+        "value": 39.8662
       },
       {
         "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 7,
-        "value": 49.983
+        "rank": 8,
+        "value": 38.1724
       },
       {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 8,
-        "value": 48.6389
+        "rank": 9,
+        "value": 37.0053
       },
       {
         "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-        "rank": 9,
-        "value": 35.6217
+        "rank": 10,
+        "value": 27.2863
       },
       {
         "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
-        "rank": 10,
-        "value": 31.6651
+        "rank": 11,
+        "value": 23.4861
       },
       {
         "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
-        "rank": 11,
-        "value": 25.3525
+        "rank": 12,
+        "value": 19.0291
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 12,
-        "value": 22.7046
+        "rank": 13,
+        "value": 16.4122
       },
       {
         "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
-        "rank": 13,
-        "value": 17.3994
-      },
-      {
-        "slug": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
         "rank": 14,
-        "value": 10.8606
-      },
-      {
-        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
-        "rank": 15,
-        "value": 8.8871
+        "value": 13.5399
       },
       {
         "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
-        "rank": 16,
-        "value": 8.8615
+        "rank": 15,
+        "value": 7.0938
       },
       {
-        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
+        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
+        "rank": 16,
+        "value": 6.9371
+      },
+      {
+        "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
         "rank": 17,
-        "value": 7.1527
+        "value": 5.6111
       },
       {
         "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
         "rank": 18,
-        "value": 3.7461
+        "value": 2.9447
       }
     ],
     "overseas_value_all": [
       {
         "slug": "bf9708d8-933d-44f6-affa-b696a7a650c9",
         "rank": 1,
-        "value": 1736
+        "value": 1847
       },
       {
         "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
         "rank": 2,
-        "value": 528
+        "value": 421
       },
       {
         "slug": "c955b262-a17f-4f1a-b097-6860b866295b",
         "rank": 3,
-        "value": 412
+        "value": 320
       },
       {
         "slug": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
         "rank": 4,
-        "value": 221
+        "value": 163
       },
       {
-        "slug": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
+        "slug": "a862575e-913e-4fa0-b3db-910544ed70bc",
         "rank": 5,
-        "value": 176
-      },
-      {
-        "slug": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
-        "rank": 6,
-        "value": 149
+        "value": 139
       },
       {
         "slug": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
-        "rank": 7,
-        "value": 112
+        "rank": 6,
+        "value": 94.7487
       },
       {
-        "slug": "3fd96175-4ef1-434c-8795-f873aec2abc1",
-        "rank": 8,
-        "value": 108
+        "slug": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
+        "rank": 7,
+        "value": 93.1027
       },
       {
         "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
-        "rank": 9,
-        "value": 74.4703
+        "rank": 8,
+        "value": 59.1908
       },
       {
         "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
+        "rank": 9,
+        "value": 53.6663
+      },
+      {
+        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
         "rank": 10,
-        "value": 73.196
+        "value": 38.1724
       },
       {
         "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
         "rank": 11,
-        "value": 62.0935
+        "value": 37.9189
       },
       {
-        "slug": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
+        "slug": "44cb7922-27b5-4333-b054-108e6178a519",
         "rank": 12,
-        "value": 53.3357
+        "value": 37.0053
       },
       {
         "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
         "rank": 13,
-        "value": 50.0645
-      },
-      {
-        "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 14,
-        "value": 49.983
-      },
-      {
-        "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 15,
-        "value": 48.6389
+        "value": 36.7435
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 16,
-        "value": 47.5562
-      },
-      {
-        "slug": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
-        "rank": 17,
-        "value": 42.2328
+        "rank": 14,
+        "value": 32.0521
       },
       {
         "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-        "rank": 18,
-        "value": 35.6217
-      },
-      {
-        "slug": "c76e1f60-9766-4ac5-8717-2837a05924af",
-        "rank": 19,
-        "value": 34.5863
+        "rank": 15,
+        "value": 27.2863
       },
       {
         "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
-        "rank": 20,
-        "value": 34.3199
-      },
-      {
-        "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-        "rank": 21,
-        "value": 26.7678
-      },
-      {
-        "slug": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
-        "rank": 22,
-        "value": 26.2601
+        "rank": 16,
+        "value": 26.82
       },
       {
         "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
-        "rank": 23,
-        "value": 26.0346
+        "rank": 17,
+        "value": 20.2172
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
-        "rank": 24,
-        "value": 24.0583
-      },
-      {
-        "slug": "29976311-665a-4b2f-ac72-557c33e0758e",
-        "rank": 25,
-        "value": 23.2627
+        "rank": 18,
+        "value": 19.5727
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 26,
-        "value": 22.7046
+        "rank": 19,
+        "value": 16.4122
       },
       {
-        "slug": "08242385-ee91-4de6-be7f-271a6d9780ce",
-        "rank": 27,
-        "value": 17.9525
-      },
-      {
-        "slug": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
-        "rank": 28,
-        "value": 17.878
+        "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
+        "rank": 20,
+        "value": 14.3302
       },
       {
         "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
-        "rank": 29,
-        "value": 17.3994
+        "rank": 21,
+        "value": 13.5399
       },
       {
-        "slug": "093b9df2-ebee-4309-943f-5a7e88360adf",
-        "rank": 30,
-        "value": 16.8278
-      },
-      {
-        "slug": "27b24366-fd1a-44b7-8011-e24d7501318d",
-        "rank": 31,
-        "value": 16.3445
-      },
-      {
-        "slug": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
-        "rank": 32,
-        "value": 14.0909
-      },
-      {
-        "slug": "2b17227e-a229-474f-a86d-0dacb76212ca",
-        "rank": 33,
-        "value": 13.8204
+        "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
+        "rank": 22,
+        "value": 8.8036
       },
       {
         "slug": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
-        "rank": 34,
-        "value": 11.4299
-      },
-      {
-        "slug": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
-        "rank": 35,
-        "value": 11.0616
-      },
-      {
-        "slug": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
-        "rank": 36,
-        "value": 10.609
-      },
-      {
-        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
-        "rank": 37,
-        "value": 8.8871
+        "rank": 23,
+        "value": 7.6606
       },
       {
         "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
-        "rank": 38,
-        "value": 8.8615
+        "rank": 24,
+        "value": 7.0938
+      },
+      {
+        "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
+        "rank": 25,
+        "value": 6.9371
       },
       {
         "slug": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
-        "rank": 39,
-        "value": 8.3711
-      },
-      {
-        "slug": "d366dfa1-d940-4788-aa73-d298c45699b3",
-        "rank": 40,
-        "value": 7.1527
-      },
-      {
-        "slug": "5b52def2-ac9b-4465-ad80-91ea8079e253",
-        "rank": 41,
-        "value": 4.6957
-      },
-      {
-        "slug": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
-        "rank": 42,
-        "value": 4.4751
+        "rank": 26,
+        "value": 6.5035
       }
     ]
   }
