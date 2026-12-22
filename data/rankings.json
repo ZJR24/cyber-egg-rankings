@@ -6,10 +6,10 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-12-21T00:34:50.220Z",
+    "fetchedAt": "2026-12-22T02:47:37.895Z",
     "fx": {
-      "usdCny": 6.7038,
-      "rateDate": "2026-12-18",
+      "usdCny": 6.7042,
+      "rateDate": "2026-12-21",
       "source": "frankfurter.app (ECB 参考汇率)"
     },
     "benchGroups": [
@@ -100,37 +100,75 @@
       "currency": "美元为源站原始口径，人民币按同步时抓取的美/中间价折算，仅便于预算感知，实际账单以厂商结算货币与当日汇率为准。"
     },
     "valueGate": {
-      "all": 30.81,
+      "all": 32.41,
       "domestic": 21.53,
-      "overseas": 30.81
+      "overseas": 32.41
     },
     "counts": {
-      "scraped": 309,
-      "excludedNoPrice": 2,
-      "variants": 92,
+      "scraped": 314,
+      "excludedNoPrice": 3,
+      "variants": 95,
       "models": 61,
-      "all": 39,
+      "all": 40,
       "domestic": 11,
-      "overseas": 28,
-      "withCostPerTask": 92,
+      "overseas": 29,
+      "withCostPerTask": 95,
       "withBenchmarks": 61,
-      "withDomains": 33,
+      "withDomains": 34,
       "withReleaseDate": 61
     },
     "completeness": {
       "models": 61,
       "benchmarks": 61,
-      "domains": 33,
+      "domains": 34,
       "groups": 61,
       "releaseDates": 61,
       "benchmarkPct": 100,
-      "domainPct": 54,
+      "domainPct": 56,
       "groupPct": 100,
       "releaseDatePct": 100
     },
     "degraded": null
   },
   "models": [
+    {
+      "slug": "0149249d-beff-42ff-86b7-0282a10d3560",
+      "displayName": "Muse Ember 1.1",
+      "aliases": [],
+      "variant": "High",
+      "creator": "Meta",
+      "creatorCn": "Meta",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1048576,
+      "releaseDate": "2026-12-08",
+      "capability": {
+        "score": 33.57,
+        "benchmarks": {
+          "Terminal-Bench": 0.4192
+        },
+        "domains": {},
+        "groups": {
+          "Agent 任务": 0.4192
+        }
+      },
+      "price": {
+        "input": 0.07,
+        "output": 0.35,
+        "cacheHit": 0.002,
+        "blended3To1": 0.14,
+        "cny": {
+          "input": 0.4693,
+          "output": 2.3465,
+          "cacheHit": 0.0134,
+          "blended3To1": 0.9386
+        }
+      },
+      "costPerTask": 0.063,
+      "costPerTaskCny": 0.4224,
+      "valueScore": 532.8571428571429
+    },
     {
       "slug": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
       "displayName": "MiniMax-M4",
@@ -170,14 +208,14 @@
         "cacheHit": 0.05,
         "blended3To1": 1.375,
         "cny": {
-          "input": 5.363,
-          "output": 20.7818,
+          "input": 5.3634,
+          "output": 20.783,
           "cacheHit": 0.3352,
-          "blended3To1": 9.2177
+          "blended3To1": 9.2183
         }
       },
       "costPerTask": 1.907,
-      "costPerTaskCny": 12.7841,
+      "costPerTaskCny": 12.7849,
       "valueScore": 22.396434189826955
     },
     {
@@ -215,14 +253,14 @@
         "cacheHit": 0.15,
         "blended3To1": 6,
         "cny": {
-          "input": 20.1114,
-          "output": 100.557,
+          "input": 20.1126,
+          "output": 100.563,
           "cacheHit": 1.0056,
-          "blended3To1": 40.2228
+          "blended3To1": 40.2252
         }
       },
       "costPerTask": 1.01644,
-      "costPerTaskCny": 6.814,
+      "costPerTaskCny": 6.8144,
       "valueScore": 38.172445004132065
     },
     {
@@ -256,14 +294,14 @@
         "cacheHit": 0.028,
         "blended3To1": 0.4925,
         "cny": {
-          "input": 1.8771,
-          "output": 7.5753,
+          "input": 1.8772,
+          "output": 7.5757,
           "cacheHit": 0.1877,
-          "blended3To1": 3.3016
+          "blended3To1": 3.3018
         }
       },
       "costPerTask": 1.29342,
-      "costPerTaskCny": 8.6708,
+      "costPerTaskCny": 8.6713,
       "valueScore": 22.351594996211595
     },
     {
@@ -302,14 +340,14 @@
         "cacheHit": 0.4,
         "blended3To1": 16,
         "cny": {
-          "input": 53.6304,
-          "output": 268.152,
-          "cacheHit": 2.6815,
-          "blended3To1": 107.2608
+          "input": 53.6336,
+          "output": 268.168,
+          "cacheHit": 2.6817,
+          "blended3To1": 107.2672
         }
       },
       "costPerTask": 0.40771,
-      "costPerTaskCny": 2.7332,
+      "costPerTaskCny": 2.7334,
       "valueScore": 94.74871845184077
     },
     {
@@ -342,15 +380,53 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8152,
-          "output": 134.076,
+          "input": 26.8168,
+          "output": 134.084,
           "cacheHit": 1.3408,
-          "blended3To1": 53.6304
+          "blended3To1": 53.6336
         }
       },
       "costPerTask": 7.52625,
-      "costPerTaskCny": 50.4545,
+      "costPerTaskCny": 50.4575,
       "valueScore": 7.093838232851685
+    },
+    {
+      "slug": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+      "displayName": "Claude Sonnet 5.6",
+      "aliases": [],
+      "variant": "Low, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": "2026-12-21",
+      "capability": {
+        "score": 45.92,
+        "benchmarks": {
+          "Terminal-Bench": 0.4596
+        },
+        "domains": {},
+        "groups": {
+          "Agent 任务": 0.4596
+        }
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cacheHit": 0.1,
+        "blended3To1": 4,
+        "cny": {
+          "input": 13.4084,
+          "output": 67.042,
+          "cacheHit": 0.6704,
+          "blended3To1": 26.8168
+        }
+      },
+      "costPerTask": 0.55618,
+      "costPerTaskCny": 3.7287,
+      "valueScore": 82.56319896436406
     },
     {
       "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
@@ -391,14 +467,14 @@
         "cacheHit": 0.1,
         "blended3To1": 1.425,
         "cny": {
-          "input": 6.7038,
-          "output": 18.1003,
+          "input": 6.7042,
+          "output": 18.1013,
           "cacheHit": 0.6704,
-          "blended3To1": 9.5529
+          "blended3To1": 9.5535
         }
       },
       "costPerTask": 1.92948,
-      "costPerTaskCny": 12.9348,
+      "costPerTaskCny": 12.9356,
       "valueScore": 18.89110019279806
     },
     {
@@ -440,13 +516,13 @@
         "blended3To1": 0.2375,
         "cny": {
           "input": 1.0056,
-          "output": 3.3519,
+          "output": 3.3521,
           "cacheHit": 0.2011,
           "blended3To1": 1.5922
         }
       },
       "costPerTask": 0.80806,
-      "costPerTaskCny": 5.4171,
+      "costPerTaskCny": 5.4174,
       "valueScore": 32.05207534094003
     },
     {
@@ -486,14 +562,14 @@
         "cacheHit": 0.4,
         "blended3To1": 16,
         "cny": {
-          "input": 53.6304,
-          "output": 268.152,
-          "cacheHit": 2.6815,
-          "blended3To1": 107.2608
+          "input": 53.6336,
+          "output": 268.168,
+          "cacheHit": 2.6817,
+          "blended3To1": 107.2672
         }
       },
       "costPerTask": 8.06472,
-      "costPerTaskCny": 54.0643,
+      "costPerTaskCny": 54.0675,
       "valueScore": 7.620847344979119
     },
     {
@@ -581,14 +657,14 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.4076,
-          "output": 40.2228,
-          "cacheHit": 3.3519,
-          "blended3To1": 20.1114
+          "input": 13.4084,
+          "output": 40.2252,
+          "cacheHit": 3.3521,
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 4.27615,
-      "costPerTaskCny": 28.6665,
+      "costPerTaskCny": 28.6682,
       "valueScore": 6.503513674684002
     },
     {
@@ -627,59 +703,15 @@
         "cacheHit": 0.0036,
         "blended3To1": 0.5437,
         "cny": {
-          "input": 2.9162,
-          "output": 5.8323,
+          "input": 2.9163,
+          "output": 5.8327,
           "cacheHit": 0.0241,
-          "blended3To1": 3.6449
+          "blended3To1": 3.6451
         }
       },
       "costPerTask": 0.32292,
-      "costPerTaskCny": 2.1648,
+      "costPerTaskCny": 2.1649,
       "valueScore": 84.94363929146539
-    },
-    {
-      "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
-      "displayName": "Claude Sonnet 5.5",
-      "aliases": [],
-      "variant": "High, Default Fallback",
-      "creator": "Anthropic",
-      "creatorCn": "Anthropic",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-28",
-      "capability": {
-        "score": 37.67,
-        "benchmarks": {
-          "HLE": 0.4583,
-          "SciCode": 0.537,
-          "Terminal-Bench": 0.4394,
-          "CritPT": 0.2457
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.537,
-          "数学推理": 0.4583,
-          "Agent 任务": 0.4394,
-          "自我批判": 0.2457
-        }
-      },
-      "price": {
-        "input": 2,
-        "output": 10,
-        "cacheHit": 0.1,
-        "blended3To1": 4,
-        "cny": {
-          "input": 13.4076,
-          "output": 67.038,
-          "cacheHit": 0.6704,
-          "blended3To1": 26.8152
-        }
-      },
-      "costPerTask": 1.9796,
-      "costPerTaskCny": 13.2708,
-      "valueScore": 19.029096787229744
     },
     {
       "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
@@ -715,14 +747,14 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.4076,
-          "output": 40.2228,
-          "cacheHit": 3.3519,
-          "blended3To1": 20.1114
+          "input": 13.4084,
+          "output": 40.2252,
+          "cacheHit": 3.3521,
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 11.31191,
-      "costPerTaskCny": 75.8328,
+      "costPerTaskCny": 75.8373,
       "valueScore": 2.944683965837777
     },
     {
@@ -763,14 +795,14 @@
         "cacheHit": 0.26,
         "blended3To1": 2.15,
         "cny": {
-          "input": 9.3853,
-          "output": 29.4967,
-          "cacheHit": 1.743,
-          "blended3To1": 14.4132
+          "input": 9.3859,
+          "output": 29.4985,
+          "cacheHit": 1.7431,
+          "blended3To1": 14.414
         }
       },
       "costPerTask": 3.46578,
-      "costPerTaskCny": 23.2339,
+      "costPerTaskCny": 23.2353,
       "valueScore": 7.660613195298028
     },
     {
@@ -825,8 +857,8 @@
       "valueScore": null
     },
     {
-      "slug": "2f3c4dc9-a450-4303-8697-0237257cf08f",
-      "displayName": "Claude Opus 5.5",
+      "slug": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+      "displayName": "Claude Sonnet 5.6",
       "aliases": [],
       "variant": "Max, Default Fallback",
       "creator": "Anthropic",
@@ -835,47 +867,39 @@
       "isReasoning": true,
       "isOpenWeights": false,
       "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-22",
+      "releaseDate": "2026-12-21",
       "capability": {
-        "score": 55.13,
+        "score": 59.14,
         "benchmarks": {
-          "HLE": 0.6135,
-          "SciCode": 0.669,
-          "MMMU-Pro": 0.8769,
-          "Terminal-Bench": 0.596,
-          "CritPT": 0.3171
+          "Terminal-Bench": 0.6263
         },
         "domains": {
-          "工程": 60.86,
-          "金融会计": 59.62,
-          "法律": 58.57,
-          "医疗健康": 55.56,
-          "经济": 62.31,
-          "战略运营": 60.54
+          "工程": 63.37,
+          "金融会计": 66.53,
+          "法律": 63.87,
+          "医疗健康": 63.43,
+          "经济": 64,
+          "战略运营": 68.48
         },
         "groups": {
-          "编程": 0.669,
-          "数学推理": 0.6135,
-          "Agent 任务": 0.596,
-          "多模态": 0.8769,
-          "自我批判": 0.3171
+          "Agent 任务": 0.6263
         }
       },
       "price": {
-        "input": 4,
-        "output": 20,
-        "cacheHit": 0.2,
-        "blended3To1": 8,
+        "input": 2,
+        "output": 10,
+        "cacheHit": 0.1,
+        "blended3To1": 4,
         "cny": {
-          "input": 26.8152,
-          "output": 134.076,
-          "cacheHit": 1.3408,
-          "blended3To1": 53.6304
+          "input": 13.4084,
+          "output": 67.042,
+          "cacheHit": 0.6704,
+          "blended3To1": 26.8168
         }
       },
-      "costPerTask": 12.22211,
-      "costPerTaskCny": 81.9346,
-      "valueScore": 4.510677779859615
+      "costPerTask": 7.88619,
+      "costPerTaskCny": 52.8706,
+      "valueScore": 7.499185284655835
     },
     {
       "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
@@ -907,59 +931,15 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8152,
-          "output": 134.076,
+          "input": 26.8168,
+          "output": 134.084,
           "cacheHit": 1.3408,
-          "blended3To1": 53.6304
+          "blended3To1": 53.6336
         }
       },
       "costPerTask": 5.20964,
-      "costPerTaskCny": 34.9244,
+      "costPerTaskCny": 34.9265,
       "valueScore": 6.937139610414539
-    },
-    {
-      "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
-      "displayName": "Claude Haiku 5.5",
-      "aliases": [],
-      "variant": "Xhigh",
-      "creator": "Anthropic",
-      "creatorCn": "Anthropic",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-10-07",
-      "capability": {
-        "score": 31.21,
-        "benchmarks": {
-          "HLE": 0.4268,
-          "SciCode": 0.5174,
-          "Terminal-Bench": 0.2929,
-          "CritPT": 0.2257
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.5174,
-          "数学推理": 0.4268,
-          "Agent 任务": 0.2929,
-          "自我批判": 0.2257
-        }
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.5,
-        "cacheHit": 0.01,
-        "blended3To1": 0.2,
-        "cny": {
-          "input": 0.6704,
-          "output": 3.3519,
-          "cacheHit": 0.067,
-          "blended3To1": 1.3408
-        }
-      },
-      "costPerTask": 1.32887,
-      "costPerTaskCny": 8.9085,
-      "valueScore": 23.48611978598358
     },
     {
       "slug": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
@@ -996,60 +976,14 @@
         "blended3To1": 0.2,
         "cny": {
           "input": 0.6704,
-          "output": 3.3519,
+          "output": 3.3521,
           "cacheHit": 0.067,
           "blended3To1": 1.3408
         }
       },
       "costPerTask": 0.18442,
-      "costPerTaskCny": 1.2363,
+      "costPerTaskCny": 1.2364,
       "valueScore": 93.10270035787876
-    },
-    {
-      "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-      "displayName": "Claude Opus 5.5",
-      "aliases": [],
-      "variant": "Low, Default Fallback",
-      "creator": "Anthropic",
-      "creatorCn": "Anthropic",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-22",
-      "capability": {
-        "score": 31.77,
-        "benchmarks": {
-          "HLE": 0.4833,
-          "SciCode": 0.5856,
-          "MMMU-Pro": 0.8468,
-          "Terminal-Bench": 0.3131,
-          "CritPT": 0.1771
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.5856,
-          "数学推理": 0.4833,
-          "Agent 任务": 0.3131,
-          "多模态": 0.8468,
-          "自我批判": 0.1771
-        }
-      },
-      "price": {
-        "input": 4,
-        "output": 20,
-        "cacheHit": 0.2,
-        "blended3To1": 8,
-        "cny": {
-          "input": 26.8152,
-          "output": 134.076,
-          "cacheHit": 1.3408,
-          "blended3To1": 53.6304
-        }
-      },
-      "costPerTask": 1.16432,
-      "costPerTaskCny": 7.8054,
-      "valueScore": 27.28631304108836
     },
     {
       "slug": "44cb7922-27b5-4333-b054-108e6178a519",
@@ -1088,14 +1022,14 @@
         "cacheHit": 0.025,
         "blended3To1": 0.3075,
         "cny": {
-          "input": 1.4078,
-          "output": 4.0223,
+          "input": 1.4079,
+          "output": 4.0225,
           "cacheHit": 0.1676,
-          "blended3To1": 2.0614
+          "blended3To1": 2.0615
         }
       },
       "costPerTask": 0.99094,
-      "costPerTaskCny": 6.6431,
+      "costPerTaskCny": 6.6435,
       "valueScore": 37.00526772559388
     },
     {
@@ -1129,14 +1063,14 @@
         "blended3To1": 0.1537,
         "cny": {
           "input": 0.7039,
-          "output": 2.0111,
+          "output": 2.0113,
           "cacheHit": 0.0838,
           "blended3To1": 1.0304
         }
       },
-      "costPerTask": 0.56225,
-      "costPerTaskCny": 3.7692,
-      "valueScore": 59.190751445086704
+      "costPerTask": 0.5769,
+      "costPerTaskCny": 3.8677,
+      "valueScore": 57.6876408389669
     },
     {
       "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
@@ -1179,14 +1113,14 @@
         "cacheHit": 0.2,
         "blended3To1": 16,
         "cny": {
-          "input": 53.6304,
-          "output": 268.152,
+          "input": 53.6336,
+          "output": 268.168,
           "cacheHit": 1.3408,
-          "blended3To1": 107.2608
+          "blended3To1": 107.2672
         }
       },
       "costPerTask": 32.62961,
-      "costPerTaskCny": 218.7424,
+      "costPerTaskCny": 218.7554,
       "valueScore": 1.8884687864795195
     },
     {
@@ -1230,14 +1164,14 @@
         "cacheHit": 0.5,
         "blended3To1": 3,
         "cny": {
-          "input": 13.4076,
-          "output": 40.2228,
-          "cacheHit": 3.3519,
-          "blended3To1": 20.1114
+          "input": 13.4084,
+          "output": 40.2252,
+          "cacheHit": 3.3521,
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 14.88607,
-      "costPerTaskCny": 99.7932,
+      "costPerTaskCny": 99.7992,
       "valueScore": 2.2846862872470703
     },
     {
@@ -1246,7 +1180,7 @@
       "aliases": [
         "月之暗面"
       ],
-      "variant": null,
+      "variant": "Max",
       "creator": "Kimi",
       "creatorCn": "月之暗面",
       "region": "cn",
@@ -1285,14 +1219,14 @@
         "cacheHit": 0.2,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4076,
-          "output": 67.038,
+          "input": 13.4084,
+          "output": 67.042,
           "cacheHit": 1.3408,
-          "blended3To1": 26.8152
+          "blended3To1": 26.8168
         }
       },
       "costPerTask": 4.59364,
-      "costPerTaskCny": 30.7948,
+      "costPerTaskCny": 30.7967,
       "valueScore": 9.373829903954164
     },
     {
@@ -1331,20 +1265,20 @@
         }
       },
       "price": {
-        "input": 0.4,
-        "output": 1.2,
+        "input": 0.35,
+        "output": 1.1,
         "cacheHit": 0.04,
-        "blended3To1": 0.6,
+        "blended3To1": 0.5375,
         "cny": {
-          "input": 2.6815,
-          "output": 8.0446,
+          "input": 2.3465,
+          "output": 7.3746,
           "cacheHit": 0.2682,
-          "blended3To1": 4.0223
+          "blended3To1": 3.6035
         }
       },
-      "costPerTask": 0.40613,
-      "costPerTaskCny": 2.7226,
-      "valueScore": 37.918892965306675
+      "costPerTask": 0.5013,
+      "costPerTaskCny": 3.3608,
+      "valueScore": 30.72012766806304
     },
     {
       "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
@@ -1390,14 +1324,58 @@
         "blended3To1": 0.2,
         "cny": {
           "input": 0.6704,
-          "output": 3.3519,
+          "output": 3.3521,
           "cacheHit": 0.067,
           "blended3To1": 1.3408
         }
       },
       "costPerTask": 0.26957,
-      "costPerTaskCny": 1.8071,
+      "costPerTaskCny": 1.8073,
       "valueScore": 90.4774270133917
+    },
+    {
+      "slug": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "displayName": "SubQ Savant 1.5",
+      "aliases": [],
+      "variant": null,
+      "creator": "Subquadratic",
+      "creatorCn": null,
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 4194304,
+      "releaseDate": "2026-12-21",
+      "capability": {
+        "score": 37.42,
+        "benchmarks": {
+          "Terminal-Bench": 0.4596
+        },
+        "domains": {
+          "工程": 39.62,
+          "金融会计": 45.83,
+          "法律": 41.16,
+          "经济": 44.05,
+          "战略运营": 54.77
+        },
+        "groups": {
+          "Agent 任务": 0.4596
+        }
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheHit": 0.01,
+        "blended3To1": 0.2,
+        "cny": {
+          "input": 0.6704,
+          "output": 3.3521,
+          "cacheHit": 0.067,
+          "blended3To1": 1.3408
+        }
+      },
+      "costPerTask": 0.9073,
+      "costPerTaskCny": 6.0827,
+      "valueScore": 41.243249200925824
     },
     {
       "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
@@ -1428,13 +1406,13 @@
         "blended3To1": 0.1112,
         "cny": {
           "input": 0.5028,
-          "output": 1.4748,
+          "output": 1.4749,
           "cacheHit": 0.1006,
           "blended3To1": 0.7455
         }
       },
       "costPerTask": 1.04792,
-      "costPerTaskCny": 7.025,
+      "costPerTaskCny": 7.0255,
       "valueScore": 28.12237575387434
     },
     {
@@ -1473,9 +1451,9 @@
         "blended3To1": 0.14,
         "cny": {
           "input": 0.4693,
-          "output": 2.3463,
+          "output": 2.3465,
           "cacheHit": 0.0134,
-          "blended3To1": 0.9385
+          "blended3To1": 0.9386
         }
       },
       "costPerTask": 0.08817,
@@ -1517,14 +1495,14 @@
         "cacheHit": 0.15,
         "blended3To1": 6,
         "cny": {
-          "input": 20.1114,
-          "output": 100.557,
+          "input": 20.1126,
+          "output": 100.563,
           "cacheHit": 1.0056,
-          "blended3To1": 40.2228
+          "blended3To1": 40.2252
         }
       },
       "costPerTask": 7.52099,
-      "costPerTaskCny": 50.4192,
+      "costPerTaskCny": 50.4222,
       "valueScore": 7.858008054790659
     },
     {
@@ -1569,13 +1547,13 @@
         "blended3To1": 0.2,
         "cny": {
           "input": 0.6704,
-          "output": 3.3519,
+          "output": 3.3521,
           "cacheHit": 0.067,
           "blended3To1": 1.3408
         }
       },
       "costPerTask": 2.28063,
-      "costPerTaskCny": 15.2889,
+      "costPerTaskCny": 15.2898,
       "valueScore": 14.930085108062245
     },
     {
@@ -1615,14 +1593,14 @@
         "cacheHit": 0.006,
         "blended3To1": 0.525,
         "cny": {
-          "input": 2.0111,
-          "output": 8.0446,
+          "input": 2.0113,
+          "output": 8.045,
           "cacheHit": 0.0402,
-          "blended3To1": 3.5195
+          "blended3To1": 3.5197
         }
       },
       "costPerTask": 0.97473,
-      "costPerTaskCny": 6.5344,
+      "costPerTaskCny": 6.5348,
       "valueScore": 38.6465995711633
     },
     {
@@ -1653,14 +1631,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0557,
-          "output": 50.2785,
+          "input": 10.0563,
+          "output": 50.2815,
           "cacheHit": 0.5028,
-          "blended3To1": 20.1114
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 0.4105,
-      "costPerTaskCny": 2.7519,
+      "costPerTaskCny": 2.7521,
       "valueScore": 53.666260657734476
     },
     {
@@ -1698,14 +1676,14 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8152,
-          "output": 134.076,
+          "input": 26.8168,
+          "output": 134.084,
           "cacheHit": 1.3408,
-          "blended3To1": 53.6304
+          "blended3To1": 53.6336
         }
       },
       "costPerTask": 8.79981,
-      "costPerTaskCny": 58.9922,
+      "costPerTaskCny": 58.9957,
       "valueScore": 6.2637716041596345
     },
     {
@@ -1736,14 +1714,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0557,
-          "output": 50.2785,
+          "input": 10.0563,
+          "output": 50.2815,
           "cacheHit": 0.5028,
-          "blended3To1": 20.1114
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 0.90903,
-      "costPerTaskCny": 6.094,
+      "costPerTaskCny": 6.0943,
       "valueScore": 43.914942301134175
     },
     {
@@ -1781,15 +1759,104 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4076,
-          "output": 67.038,
+          "input": 13.4084,
+          "output": 67.042,
           "cacheHit": 0.6704,
-          "blended3To1": 26.8152
+          "blended3To1": 26.8168
         }
       },
       "costPerTask": 1.1421,
-      "costPerTaskCny": 7.6564,
+      "costPerTaskCny": 7.6569,
       "valueScore": 47.11496366342703
+    },
+    {
+      "slug": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "displayName": "Claude Opus 5.6",
+      "aliases": [],
+      "variant": "Max, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": "2026-12-21",
+      "capability": {
+        "score": 64.82,
+        "benchmarks": {
+          "Terminal-Bench": 0.7323
+        },
+        "domains": {
+          "工程": 69.32,
+          "金融会计": 70.46,
+          "法律": 69.24,
+          "医疗健康": 69.94,
+          "经济": 68.52,
+          "战略运营": 74.24
+        },
+        "groups": {
+          "Agent 任务": 0.7323
+        }
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.8168,
+          "output": 134.084,
+          "cacheHit": 1.3408,
+          "blended3To1": 53.6336
+        }
+      },
+      "costPerTask": 11.55782,
+      "costPerTaskCny": 77.4859,
+      "valueScore": 5.60832406111187
+    },
+    {
+      "slug": "a4420f12-6102-455f-a699-d3fd4487be86",
+      "displayName": "Claude Opus 5.6",
+      "aliases": [],
+      "variant": "Low, Default Fallback",
+      "creator": "Anthropic",
+      "creatorCn": "Anthropic",
+      "region": "overseas",
+      "isReasoning": true,
+      "isOpenWeights": false,
+      "contextWindowTokens": 1000000,
+      "releaseDate": "2026-12-21",
+      "capability": {
+        "score": 58.71,
+        "benchmarks": {
+          "Terminal-Bench": 0.6465
+        },
+        "domains": {
+          "工程": 63.67,
+          "金融会计": 64.36,
+          "法律": 64.99,
+          "经济": 63.35,
+          "战略运营": 65.73
+        },
+        "groups": {
+          "Agent 任务": 0.6465
+        }
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cacheHit": 0.2,
+        "blended3To1": 8,
+        "cny": {
+          "input": 26.8168,
+          "output": 134.084,
+          "cacheHit": 1.3408,
+          "blended3To1": 53.6336
+        }
+      },
+      "costPerTask": 1.44315,
+      "costPerTaskCny": 9.6752,
+      "valueScore": 40.68184180438624
     },
     {
       "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
@@ -1822,13 +1889,13 @@
         "blended3To1": 0.1228,
         "cny": {
           "input": 0.4693,
-          "output": 1.8838,
+          "output": 1.8839,
           "cacheHit": 0.0201,
-          "blended3To1": 0.8232
+          "blended3To1": 0.8233
         }
       },
       "costPerTask": 0.06746,
-      "costPerTaskCny": 0.4522,
+      "costPerTaskCny": 0.4523,
       "valueScore": 329.8250815297954
     },
     {
@@ -1859,14 +1926,14 @@
         "cacheHit": 0.1,
         "blended3To1": 4,
         "cny": {
-          "input": 13.4076,
-          "output": 67.038,
+          "input": 13.4084,
+          "output": 67.042,
           "cacheHit": 0.6704,
-          "blended3To1": 26.8152
+          "blended3To1": 26.8168
         }
       },
       "costPerTask": 0.22012,
-      "costPerTaskCny": 1.4756,
+      "costPerTaskCny": 1.4757,
       "valueScore": 163.13828820643283
     },
     {
@@ -1897,14 +1964,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0557,
-          "output": 50.2785,
+          "input": 10.0563,
+          "output": 50.2815,
           "cacheHit": 0.5028,
-          "blended3To1": 20.1114
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 0.14992,
-      "costPerTaskCny": 1.005,
+      "costPerTaskCny": 1.0051,
       "valueScore": 139.27427961579508
     },
     {
@@ -1950,110 +2017,15 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.7038,
-          "output": 33.519,
+          "input": 6.7042,
+          "output": 33.521,
           "cacheHit": 0.3352,
-          "blended3To1": 13.4076
+          "blended3To1": 13.4084
         }
       },
       "costPerTask": 1.08236,
-      "costPerTaskCny": 7.2559,
+      "costPerTaskCny": 7.2564,
       "valueScore": 43.414390775712334
-    },
-    {
-      "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
-      "displayName": "Claude Sonnet 5.5",
-      "aliases": [],
-      "variant": "Max, Default Fallback",
-      "creator": "Anthropic",
-      "creatorCn": "Anthropic",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-28",
-      "capability": {
-        "score": 51.96,
-        "benchmarks": {
-          "HLE": 0.5496,
-          "SciCode": 0.61,
-          "Terminal-Bench": 0.6364,
-          "CritPT": 0.3143
-        },
-        "domains": {
-          "工程": 55.07,
-          "金融会计": 55.76,
-          "法律": 53.27,
-          "医疗健康": 52.06,
-          "经济": 56.79,
-          "战略运营": 58.55
-        },
-        "groups": {
-          "编程": 0.61,
-          "数学推理": 0.5496,
-          "Agent 任务": 0.6364,
-          "自我批判": 0.3143
-        }
-      },
-      "price": {
-        "input": 2,
-        "output": 10,
-        "cacheHit": 0.1,
-        "blended3To1": 4,
-        "cny": {
-          "input": 13.4076,
-          "output": 67.038,
-          "cacheHit": 0.6704,
-          "blended3To1": 26.8152
-        }
-      },
-      "costPerTask": 12.24818,
-      "costPerTaskCny": 82.1093,
-      "valueScore": 4.242262932125426
-    },
-    {
-      "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
-      "displayName": "Claude Sonnet 5.5",
-      "aliases": [],
-      "variant": "Low, Default Fallback",
-      "creator": "Anthropic",
-      "creatorCn": "Anthropic",
-      "region": "overseas",
-      "isReasoning": true,
-      "isOpenWeights": false,
-      "contextWindowTokens": 1000000,
-      "releaseDate": "2026-09-28",
-      "capability": {
-        "score": 23.09,
-        "benchmarks": {
-          "HLE": 0.3624,
-          "SciCode": 0.4907,
-          "Terminal-Bench": 0.2071,
-          "CritPT": 0.1143
-        },
-        "domains": {},
-        "groups": {
-          "编程": 0.4907,
-          "数学推理": 0.3624,
-          "Agent 任务": 0.2071,
-          "自我批判": 0.1143
-        }
-      },
-      "price": {
-        "input": 2,
-        "output": 10,
-        "cacheHit": 0.1,
-        "blended3To1": 4,
-        "cny": {
-          "input": 13.4076,
-          "output": 67.038,
-          "cacheHit": 0.6704,
-          "blended3To1": 26.8152
-        }
-      },
-      "costPerTask": 0.62841,
-      "costPerTaskCny": 4.2127,
-      "valueScore": 36.743527314969526
     },
     {
       "slug": "bf9708d8-933d-44f6-affa-b696a7a650c9",
@@ -2092,7 +2064,7 @@
         "blended3To1": 0.2,
         "cny": {
           "input": 0.6704,
-          "output": 3.3519,
+          "output": 3.3521,
           "cacheHit": 0.067,
           "blended3To1": 1.3408
         }
@@ -2137,10 +2109,10 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.7038,
-          "output": 33.519,
+          "input": 6.7042,
+          "output": 33.521,
           "cacheHit": 0.3352,
-          "blended3To1": 13.4076
+          "blended3To1": 13.4084
         }
       },
       "costPerTask": 0.20367,
@@ -2183,13 +2155,13 @@
         "blended3To1": 0.175,
         "cny": {
           "input": 0.6704,
-          "output": 2.6815,
+          "output": 2.6817,
           "cacheHit": 0.067,
           "blended3To1": 1.1732
         }
       },
       "costPerTask": 1.16029,
-      "costPerTaskCny": 7.7784,
+      "costPerTaskCny": 7.7788,
       "valueScore": 19.572693033638142
     },
     {
@@ -2228,10 +2200,10 @@
         "cacheHit": 0.05,
         "blended3To1": 2,
         "cny": {
-          "input": 6.7038,
-          "output": 33.519,
+          "input": 6.7042,
+          "output": 33.521,
           "cacheHit": 0.3352,
-          "blended3To1": 13.4076
+          "blended3To1": 13.4084
         }
       },
       "costPerTask": 0.07827,
@@ -2258,13 +2230,7 @@
           "Terminal-Bench": 0.5455,
           "CritPT": 0.2943
         },
-        "domains": {
-          "工程": 57.82,
-          "金融会计": 58.55,
-          "法律": 57.78,
-          "经济": 60.38,
-          "战略运营": 60.77
-        },
+        "domains": {},
         "groups": {
           "编程": 0.5775,
           "数学推理": 0.5973,
@@ -2278,14 +2244,14 @@
         "cacheHit": 0.2,
         "blended3To1": 16,
         "cny": {
-          "input": 53.6304,
-          "output": 268.152,
+          "input": 53.6336,
+          "output": 268.168,
           "cacheHit": 1.3408,
-          "blended3To1": 107.2608
+          "blended3To1": 107.2672
         }
       },
       "costPerTask": 3.74007,
-      "costPerTaskCny": 25.0727,
+      "costPerTaskCny": 25.0742,
       "valueScore": 13.539853532153142
     },
     {
@@ -2323,14 +2289,14 @@
         "cacheHit": 0.03,
         "blended3To1": 1.5,
         "cny": {
-          "input": 6.7038,
-          "output": 20.1114,
+          "input": 6.7042,
+          "output": 20.1126,
           "cacheHit": 0.2011,
-          "blended3To1": 10.0557
+          "blended3To1": 10.0563
         }
       },
       "costPerTask": 2.1222,
-      "costPerTaskCny": 14.2268,
+      "costPerTaskCny": 14.2277,
       "valueScore": 16.412213740458014
     },
     {
@@ -2370,14 +2336,14 @@
         "cacheHit": 0.042,
         "blended3To1": 1.2508,
         "cny": {
-          "input": 5.591,
-          "output": 16.7662,
+          "input": 5.5913,
+          "output": 16.7672,
           "cacheHit": 0.2816,
-          "blended3To1": 8.3851
+          "blended3To1": 8.3856
         }
       },
       "costPerTask": 1.18835,
-      "costPerTaskCny": 7.9665,
+      "costPerTaskCny": 7.9669,
       "valueScore": 27.113224218454157
     },
     {
@@ -2409,13 +2375,13 @@
         "blended3To1": 0.2375,
         "cny": {
           "input": 1.0056,
-          "output": 3.3519,
+          "output": 3.3521,
           "cacheHit": 0.1006,
           "blended3To1": 1.5922
         }
       },
       "costPerTask": 0.7088,
-      "costPerTaskCny": 4.7517,
+      "costPerTaskCny": 4.7519,
       "valueScore": 26.819977426636573
     },
     {
@@ -2446,14 +2412,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0557,
-          "output": 50.2785,
+          "input": 10.0563,
+          "output": 50.2815,
           "cacheHit": 0.5028,
-          "blended3To1": 20.1114
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 3.60609,
-      "costPerTaskCny": 24.1745,
+      "costPerTaskCny": 24.1759,
       "valueScore": 13.846021591252576
     },
     {
@@ -2496,14 +2462,14 @@
         "cacheHit": 0.003,
         "blended3To1": 0.135,
         "cny": {
-          "input": 0.4022,
-          "output": 2.4134,
+          "input": 0.4023,
+          "output": 2.4135,
           "cacheHit": 0.0201,
-          "blended3To1": 0.905
+          "blended3To1": 0.9051
         }
       },
       "costPerTask": 0.70825,
-      "costPerTaskCny": 4.748,
+      "costPerTaskCny": 4.7482,
       "valueScore": 33.7733851041299
     },
     {
@@ -2548,13 +2514,13 @@
         "blended3To1": 0.2375,
         "cny": {
           "input": 1.0056,
-          "output": 3.3519,
+          "output": 3.3521,
           "cacheHit": 0.2682,
           "blended3To1": 1.5922
         }
       },
       "costPerTask": 0.87298,
-      "costPerTaskCny": 5.8523,
+      "costPerTaskCny": 5.8526,
       "valueScore": 14.33022520561754
     },
     {
@@ -2599,14 +2565,14 @@
         "cacheHit": 0.03,
         "blended3To1": 0.475,
         "cny": {
-          "input": 2.0111,
-          "output": 6.7038,
+          "input": 2.0113,
+          "output": 6.7042,
           "cacheHit": 0.2011,
-          "blended3To1": 3.1843
+          "blended3To1": 3.1845
         }
       },
       "costPerTask": 1.37309,
-      "costPerTaskCny": 9.2049,
+      "costPerTaskCny": 9.2055,
       "valueScore": 20.217174402260596
     },
     {
@@ -2643,14 +2609,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0557,
-          "output": 50.2785,
+          "input": 10.0563,
+          "output": 50.2815,
           "cacheHit": 0.5028,
-          "blended3To1": 20.1114
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 3.79974,
-      "costPerTaskCny": 25.4727,
+      "costPerTaskCny": 25.4742,
       "valueScore": 14.411512366635613
     },
     {
@@ -2683,14 +2649,14 @@
         "cacheHit": 0.07,
         "blended3To1": 1.05,
         "cny": {
-          "input": 4.6927,
-          "output": 14.078,
+          "input": 4.6929,
+          "output": 14.0788,
           "cacheHit": 0.4693,
-          "blended3To1": 7.039
+          "blended3To1": 7.0394
         }
       },
       "costPerTask": 2.77158,
-      "costPerTaskCny": 18.5801,
+      "costPerTaskCny": 18.5812,
       "valueScore": 8.803642687564492
     },
     {
@@ -2721,14 +2687,14 @@
         "cacheHit": 0.075,
         "blended3To1": 3,
         "cny": {
-          "input": 10.0557,
-          "output": 50.2785,
+          "input": 10.0563,
+          "output": 50.2815,
           "cacheHit": 0.5028,
-          "blended3To1": 20.1114
+          "blended3To1": 20.1126
         }
       },
       "costPerTask": 0.90252,
-      "costPerTaskCny": 6.0503,
+      "costPerTaskCny": 6.0507,
       "valueScore": 39.866152550635995
     },
     {
@@ -2767,14 +2733,14 @@
         "cacheHit": 0.05,
         "blended3To1": 1.375,
         "cny": {
-          "input": 5.363,
-          "output": 20.7818,
+          "input": 5.3634,
+          "output": 20.783,
           "cacheHit": 0.3352,
-          "blended3To1": 9.2177
+          "blended3To1": 9.2183
         }
       },
       "costPerTask": 1.49285,
-      "costPerTaskCny": 10.0078,
+      "costPerTaskCny": 10.0084,
       "valueScore": 24.704424423083367
     },
     {
@@ -2816,14 +2782,14 @@
         "cacheHit": 0.26,
         "blended3To1": 2.15,
         "cny": {
-          "input": 9.3853,
-          "output": 29.4967,
-          "cacheHit": 1.743,
-          "blended3To1": 14.4132
+          "input": 9.3859,
+          "output": 29.4985,
+          "cacheHit": 1.7431,
+          "blended3To1": 14.414
         }
       },
       "costPerTask": 6.62437,
-      "costPerTaskCny": 44.4085,
+      "costPerTaskCny": 44.4111,
       "valueScore": 5.6110996215489175
     },
     {
@@ -2864,14 +2830,14 @@
         "cacheHit": 0.075,
         "blended3To1": 2.25,
         "cny": {
-          "input": 10.0557,
-          "output": 30.1671,
+          "input": 10.0563,
+          "output": 30.1689,
           "cacheHit": 0.5028,
-          "blended3To1": 15.0836
+          "blended3To1": 15.0845
         }
       },
       "costPerTask": 3.71535,
-      "costPerTaskCny": 24.907,
+      "costPerTaskCny": 24.9084,
       "valueScore": 10.561589083128105
     },
     {
@@ -2915,58 +2881,58 @@
         "cacheHit": 0.2,
         "blended3To1": 8,
         "cny": {
-          "input": 26.8152,
-          "output": 134.076,
+          "input": 26.8168,
+          "output": 134.084,
           "cacheHit": 1.3408,
-          "blended3To1": 53.6304
+          "blended3To1": 53.6336
         }
       },
       "costPerTask": 7.82608,
-      "costPerTaskCny": 52.4645,
+      "costPerTaskCny": 52.4676,
       "valueScore": 5.095782307362051
     }
   ],
   "boards": {
     "all_capability": [
       {
-        "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
+        "slug": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
         "rank": 1,
+        "value": 64.82
+      },
+      {
+        "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
+        "rank": 2,
         "value": 61.62
       },
       {
         "slug": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
-        "rank": 2,
+        "rank": 3,
         "value": 61.46
       },
       {
+        "slug": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+        "rank": 4,
+        "value": 59.14
+      },
+      {
         "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
-        "rank": 3,
+        "rank": 5,
         "value": 59.1
       },
       {
-        "slug": "2f3c4dc9-a450-4303-8697-0237257cf08f",
-        "rank": 4,
-        "value": 55.13
-      },
-      {
         "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
-        "rank": 5,
+        "rank": 6,
         "value": 55.12
       },
       {
         "slug": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
-        "rank": 6,
+        "rank": 7,
         "value": 54.76
       },
       {
         "slug": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
-        "rank": 7,
-        "value": 53.81
-      },
-      {
-        "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
         "rank": 8,
-        "value": 51.96
+        "value": 53.81
       },
       {
         "slug": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
@@ -3004,131 +2970,136 @@
         "value": 37.67
       },
       {
-        "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+        "slug": "73d020ae-d00f-4285-b185-d163d464b33c",
         "rank": 16,
+        "value": 37.42
+      },
+      {
+        "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+        "rank": 17,
         "value": 37.17
       },
       {
         "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
-        "rank": 17,
+        "rank": 18,
         "value": 37.09
       },
       {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 18,
+        "rank": 19,
         "value": 36.67
       },
       {
         "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
-        "rank": 19,
+        "rank": 20,
         "value": 36.45
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 20,
+        "rank": 21,
         "value": 34.83
       },
       {
         "slug": "7d064a11-6e78-4030-b535-cdf940615041",
-        "rank": 21,
+        "rank": 22,
         "value": 34.05
       },
       {
         "slug": "59627802-1546-422c-9a65-65b61c022d36",
-        "rank": 22,
+        "rank": 23,
         "value": 34.01
       },
       {
         "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
-        "rank": 23,
+        "rank": 24,
         "value": 33.28
       },
       {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-        "rank": 24,
+        "rank": 25,
         "value": 32.22
       },
       {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-        "rank": 25,
+        "rank": 26,
         "value": 29.47
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
-        "rank": 26,
+        "rank": 27,
         "value": 28.91
       },
       {
         "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
-        "rank": 27,
+        "rank": 28,
         "value": 27.76
       },
       {
         "slug": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
-        "rank": 28,
+        "rank": 29,
         "value": 27.43
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 29,
+        "rank": 30,
         "value": 25.9
       },
       {
         "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
-        "rank": 30,
+        "rank": 31,
         "value": 24.4
       },
       {
         "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
-        "rank": 31,
+        "rank": 32,
         "value": 24.39
       },
       {
         "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
-        "rank": 32,
+        "rank": 33,
         "value": 23.92
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
-        "rank": 33,
+        "rank": 34,
         "value": 22.71
       },
       {
         "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
-        "rank": 34,
+        "rank": 35,
         "value": 22.25
       },
       {
         "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
-        "rank": 35,
+        "rank": 36,
         "value": 19.01
       },
       {
         "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
-        "rank": 36,
+        "rank": 37,
         "value": 15.4
       },
       {
         "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-        "rank": 37,
+        "rank": 38,
         "value": 12.51
       },
       {
         "slug": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
-        "rank": 38,
+        "rank": 39,
         "value": 5.91
       },
       {
         "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
-        "rank": 39,
+        "rank": 40,
         "value": 3.27
       }
     ],
     "all_value": [
       {
-        "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+        "slug": "0149249d-beff-42ff-86b7-0282a10d3560",
         "rank": 1,
-        "value": 421
+        "value": 533
       },
       {
         "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
@@ -3146,69 +3117,69 @@
         "value": 94.7487
       },
       {
-        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "slug": "16a28c51-9618-4dda-9924-da1c3a9aa219",
         "rank": 5,
-        "value": 59.1908
+        "value": 82.5632
+      },
+      {
+        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "rank": 6,
+        "value": 57.6876
       },
       {
         "slug": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
-        "rank": 6,
+        "rank": 7,
         "value": 43.9149
       },
       {
+        "slug": "73d020ae-d00f-4285-b185-d163d464b33c",
+        "rank": 8,
+        "value": 41.2432
+      },
+      {
+        "slug": "a4420f12-6102-455f-a699-d3fd4487be86",
+        "rank": 9,
+        "value": 40.6818
+      },
+      {
         "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
-        "rank": 7,
+        "rank": 10,
         "value": 39.8662
       },
       {
         "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
-        "rank": 8,
+        "rank": 11,
         "value": 38.6466
       },
       {
         "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 9,
+        "rank": 12,
         "value": 38.1724
       },
       {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 10,
+        "rank": 13,
         "value": 37.0053
       },
       {
-        "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-        "rank": 11,
-        "value": 27.2863
-      },
-      {
-        "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-        "rank": 12,
-        "value": 27.1132
-      },
-      {
         "slug": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
-        "rank": 13,
+        "rank": 14,
         "value": 24.7044
       },
       {
-        "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
-        "rank": 14,
-        "value": 23.4861
-      },
-      {
-        "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
-        "rank": 15,
-        "value": 19.0291
-      },
-      {
         "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
-        "rank": 16,
+        "rank": 15,
         "value": 18.8911
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 17,
+        "rank": 16,
         "value": 16.4122
+      },
+      {
+        "slug": "7d064a11-6e78-4030-b535-cdf940615041",
+        "rank": 17,
+        "value": 14.9301
       },
       {
         "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
@@ -3253,9 +3224,9 @@
         "value": 1847
       },
       {
-        "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+        "slug": "0149249d-beff-42ff-86b7-0282a10d3560",
         "rank": 2,
-        "value": 421
+        "value": 533
       },
       {
         "slug": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
@@ -3293,143 +3264,148 @@
         "value": 84.9436
       },
       {
-        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "slug": "16a28c51-9618-4dda-9924-da1c3a9aa219",
         "rank": 10,
-        "value": 59.1908
+        "value": 82.5632
+      },
+      {
+        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "rank": 11,
+        "value": 57.6876
       },
       {
         "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
-        "rank": 11,
+        "rank": 12,
         "value": 53.6663
       },
       {
+        "slug": "73d020ae-d00f-4285-b185-d163d464b33c",
+        "rank": 13,
+        "value": 41.2432
+      },
+      {
+        "slug": "a4420f12-6102-455f-a699-d3fd4487be86",
+        "rank": 14,
+        "value": 40.6818
+      },
+      {
         "slug": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
-        "rank": 12,
+        "rank": 15,
         "value": 38.6466
       },
       {
         "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 13,
+        "rank": 16,
         "value": 38.1724
       },
       {
-        "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
-        "rank": 14,
-        "value": 37.9189
-      },
-      {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 15,
+        "rank": 17,
         "value": 37.0053
       },
       {
-        "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
-        "rank": 16,
-        "value": 36.7435
-      },
-      {
         "slug": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
-        "rank": 17,
+        "rank": 18,
         "value": 33.7734
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 18,
+        "rank": 19,
         "value": 32.0521
       },
       {
+        "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "rank": 20,
+        "value": 30.7201
+      },
+      {
         "slug": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-        "rank": 19,
+        "rank": 21,
         "value": 28.1224
       },
       {
-        "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-        "rank": 20,
-        "value": 27.2863
-      },
-      {
         "slug": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-        "rank": 21,
+        "rank": 22,
         "value": 27.1132
       },
       {
         "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
-        "rank": 22,
+        "rank": 23,
         "value": 26.82
       },
       {
         "slug": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
-        "rank": 23,
+        "rank": 24,
         "value": 24.7044
       },
       {
         "slug": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
-        "rank": 24,
+        "rank": 25,
         "value": 22.3516
       },
       {
         "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
-        "rank": 25,
+        "rank": 26,
         "value": 20.2172
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
-        "rank": 26,
+        "rank": 27,
         "value": 19.5727
       },
       {
         "slug": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
-        "rank": 27,
+        "rank": 28,
         "value": 18.8911
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 28,
+        "rank": 29,
         "value": 16.4122
       },
       {
         "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-        "rank": 29,
+        "rank": 30,
         "value": 14.3302
       },
       {
         "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
-        "rank": 30,
+        "rank": 31,
         "value": 13.5399
       },
       {
         "slug": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
-        "rank": 31,
+        "rank": 32,
         "value": 10.5616
       },
       {
         "slug": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-        "rank": 32,
+        "rank": 33,
         "value": 9.3738
       },
       {
         "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
-        "rank": 33,
+        "rank": 34,
         "value": 8.8036
       },
       {
         "slug": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
-        "rank": 34,
+        "rank": 35,
         "value": 7.6606
       },
       {
         "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
-        "rank": 35,
+        "rank": 36,
         "value": 7.0938
       },
       {
         "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
-        "rank": 36,
+        "rank": 37,
         "value": 6.9371
       },
       {
         "slug": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
-        "rank": 37,
+        "rank": 38,
         "value": 6.5035
       }
     ],
@@ -3606,44 +3582,44 @@
     ],
     "overseas_capability": [
       {
-        "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
+        "slug": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
         "rank": 1,
+        "value": 64.82
+      },
+      {
+        "slug": "593f2d23-247b-41c9-a679-cebd225f0a9a",
+        "rank": 2,
         "value": 61.62
       },
       {
         "slug": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
-        "rank": 2,
+        "rank": 3,
         "value": 61.46
       },
       {
+        "slug": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+        "rank": 4,
+        "value": 59.14
+      },
+      {
         "slug": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
-        "rank": 3,
+        "rank": 5,
         "value": 59.1
       },
       {
-        "slug": "2f3c4dc9-a450-4303-8697-0237257cf08f",
-        "rank": 4,
-        "value": 55.13
-      },
-      {
         "slug": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
-        "rank": 5,
+        "rank": 6,
         "value": 55.12
       },
       {
         "slug": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
-        "rank": 6,
+        "rank": 7,
         "value": 54.76
       },
       {
         "slug": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
-        "rank": 7,
-        "value": 53.81
-      },
-      {
-        "slug": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
         "rank": 8,
-        "value": 51.96
+        "value": 53.81
       },
       {
         "slug": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
@@ -3661,96 +3637,101 @@
         "value": 39.88
       },
       {
-        "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+        "slug": "73d020ae-d00f-4285-b185-d163d464b33c",
         "rank": 12,
+        "value": 37.42
+      },
+      {
+        "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+        "rank": 13,
         "value": 37.17
       },
       {
         "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
-        "rank": 13,
+        "rank": 14,
         "value": 37.09
       },
       {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 14,
+        "rank": 15,
         "value": 36.67
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 15,
+        "rank": 16,
         "value": 34.83
       },
       {
         "slug": "7d064a11-6e78-4030-b535-cdf940615041",
-        "rank": 16,
+        "rank": 17,
         "value": 34.05
       },
       {
         "slug": "59627802-1546-422c-9a65-65b61c022d36",
-        "rank": 17,
+        "rank": 18,
         "value": 34.01
       },
       {
         "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
-        "rank": 18,
+        "rank": 19,
         "value": 33.28
       },
       {
         "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
-        "rank": 19,
+        "rank": 20,
         "value": 27.76
       },
       {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 20,
+        "rank": 21,
         "value": 25.9
       },
       {
         "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
-        "rank": 21,
+        "rank": 22,
         "value": 24.4
       },
       {
         "slug": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
-        "rank": 22,
+        "rank": 23,
         "value": 24.39
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
-        "rank": 23,
+        "rank": 24,
         "value": 22.71
       },
       {
         "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
-        "rank": 24,
+        "rank": 25,
         "value": 19.01
       },
       {
         "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
-        "rank": 25,
+        "rank": 26,
         "value": 15.4
       },
       {
         "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-        "rank": 26,
+        "rank": 27,
         "value": 12.51
       },
       {
         "slug": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
-        "rank": 27,
+        "rank": 28,
         "value": 5.91
       },
       {
         "slug": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
-        "rank": 28,
+        "rank": 29,
         "value": 3.27
       }
     ],
     "overseas_value": [
       {
-        "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+        "slug": "0149249d-beff-42ff-86b7-0282a10d3560",
         "rank": 1,
-        "value": 421
+        "value": 533
       },
       {
         "slug": "c441e158-a87d-4116-911b-93325e4b4f1c",
@@ -3768,44 +3749,44 @@
         "value": 94.7487
       },
       {
-        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "slug": "16a28c51-9618-4dda-9924-da1c3a9aa219",
         "rank": 5,
-        "value": 59.1908
+        "value": 82.5632
+      },
+      {
+        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "rank": 6,
+        "value": 57.6876
       },
       {
         "slug": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
-        "rank": 6,
+        "rank": 7,
         "value": 43.9149
       },
       {
+        "slug": "73d020ae-d00f-4285-b185-d163d464b33c",
+        "rank": 8,
+        "value": 41.2432
+      },
+      {
+        "slug": "a4420f12-6102-455f-a699-d3fd4487be86",
+        "rank": 9,
+        "value": 40.6818
+      },
+      {
         "slug": "f0537484-af30-4a8a-bf34-368c552e5cfd",
-        "rank": 7,
+        "rank": 10,
         "value": 39.8662
       },
       {
         "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 8,
+        "rank": 11,
         "value": 38.1724
       },
       {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 9,
-        "value": 37.0053
-      },
-      {
-        "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-        "rank": 10,
-        "value": 27.2863
-      },
-      {
-        "slug": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
-        "rank": 11,
-        "value": 23.4861
-      },
-      {
-        "slug": "268525e2-f873-4178-bc07-e6a0ee1f002d",
         "rank": 12,
-        "value": 19.0291
+        "value": 37.0053
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
@@ -3813,28 +3794,33 @@
         "value": 16.4122
       },
       {
-        "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
+        "slug": "7d064a11-6e78-4030-b535-cdf940615041",
         "rank": 14,
+        "value": 14.9301
+      },
+      {
+        "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
+        "rank": 15,
         "value": 13.5399
       },
       {
         "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
-        "rank": 15,
+        "rank": 16,
         "value": 7.0938
       },
       {
         "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
-        "rank": 16,
+        "rank": 17,
         "value": 6.9371
       },
       {
         "slug": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
-        "rank": 17,
+        "rank": 18,
         "value": 5.6111
       },
       {
         "slug": "272f5f03-aea9-4675-a244-2b753b618cdf",
-        "rank": 18,
+        "rank": 19,
         "value": 2.9447
       }
     ],
@@ -3845,9 +3831,9 @@
         "value": 1847
       },
       {
-        "slug": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+        "slug": "0149249d-beff-42ff-86b7-0282a10d3560",
         "rank": 2,
-        "value": 421
+        "value": 533
       },
       {
         "slug": "c955b262-a17f-4f1a-b097-6860b866295b",
@@ -3875,98 +3861,103 @@
         "value": 93.1027
       },
       {
-        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "slug": "16a28c51-9618-4dda-9924-da1c3a9aa219",
         "rank": 8,
-        "value": 59.1908
+        "value": 82.5632
+      },
+      {
+        "slug": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "rank": 9,
+        "value": 57.6876
       },
       {
         "slug": "88c68c50-03c1-458a-9292-bd398c27adc5",
-        "rank": 9,
+        "rank": 10,
         "value": 53.6663
       },
       {
+        "slug": "73d020ae-d00f-4285-b185-d163d464b33c",
+        "rank": 11,
+        "value": 41.2432
+      },
+      {
+        "slug": "a4420f12-6102-455f-a699-d3fd4487be86",
+        "rank": 12,
+        "value": 40.6818
+      },
+      {
         "slug": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-        "rank": 10,
+        "rank": 13,
         "value": 38.1724
       },
       {
-        "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
-        "rank": 11,
-        "value": 37.9189
-      },
-      {
         "slug": "44cb7922-27b5-4333-b054-108e6178a519",
-        "rank": 12,
+        "rank": 14,
         "value": 37.0053
       },
       {
-        "slug": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
-        "rank": 13,
-        "value": 36.7435
-      },
-      {
         "slug": "19496b81-9f41-4214-a77a-1df803b3c5ae",
-        "rank": 14,
+        "rank": 15,
         "value": 32.0521
       },
       {
-        "slug": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-        "rank": 15,
-        "value": 27.2863
+        "slug": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "rank": 16,
+        "value": 30.7201
       },
       {
         "slug": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
-        "rank": 16,
+        "rank": 17,
         "value": 26.82
       },
       {
         "slug": "e2ed7885-d46b-4da7-a873-f12f88af0081",
-        "rank": 17,
+        "rank": 18,
         "value": 20.2172
       },
       {
         "slug": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
-        "rank": 18,
+        "rank": 19,
         "value": 19.5727
       },
       {
         "slug": "d17d37b6-218d-4933-a82e-02a44da5d142",
-        "rank": 19,
+        "rank": 20,
         "value": 16.4122
       },
       {
         "slug": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-        "rank": 20,
+        "rank": 21,
         "value": 14.3302
       },
       {
         "slug": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
-        "rank": 21,
+        "rank": 22,
         "value": 13.5399
       },
       {
         "slug": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
-        "rank": 22,
+        "rank": 23,
         "value": 8.8036
       },
       {
         "slug": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
-        "rank": 23,
+        "rank": 24,
         "value": 7.6606
       },
       {
         "slug": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
-        "rank": 24,
+        "rank": 25,
         "value": 7.0938
       },
       {
         "slug": "38a98e3d-779b-49ec-b005-230a3a72088a",
-        "rank": 25,
+        "rank": 26,
         "value": 6.9371
       },
       {
         "slug": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
-        "rank": 26,
+        "rank": 27,
         "value": 6.5035
       }
     ]
