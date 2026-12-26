@@ -6,7 +6,7 @@
       "https://artificialanalysis.ai/leaderboards/models",
       "https://artificialanalysis.ai/models/0121d27b-5b8a-4901-8684-80589cc6d40d"
     ],
-    "fetchedAt": "2026-12-25T01:31:34.606Z",
+    "fetchedAt": "2026-12-26T01:28:10.323Z",
     "fx": {
       "usdCny": 6.6791,
       "rateDate": "2026-12-24",
@@ -105,8 +105,8 @@
       "overseas": 32.62
     },
     "counts": {
-      "scraped": 314,
-      "excludedNoPrice": 1,
+      "scraped": 315,
+      "excludedNoPrice": 2,
       "variants": 98,
       "models": 63,
       "all": 42,
@@ -114,17 +114,17 @@
       "overseas": 30,
       "withCostPerTask": 98,
       "withBenchmarks": 63,
-      "withDomains": 36,
+      "withDomains": 35,
       "withReleaseDate": 63
     },
     "completeness": {
       "models": 63,
       "benchmarks": 63,
-      "domains": 36,
+      "domains": 35,
       "groups": 63,
       "releaseDates": 63,
       "benchmarkPct": 100,
-      "domainPct": 57,
+      "domainPct": 56,
       "groupPct": 100,
       "releaseDatePct": 100
     },
@@ -448,14 +448,7 @@
           "MMMU-Pro": 0.7601,
           "Terminal-Bench": 0.4545
         },
-        "domains": {
-          "工程": 43.24,
-          "金融会计": 52.08,
-          "法律": 47.8,
-          "医疗健康": 45.21,
-          "经济": 50.35,
-          "战略运营": 53.28
-        },
+        "domains": {},
         "groups": {
           "Agent 任务": 0.4545,
           "多模态": 0.7601
